@@ -120,3 +120,7 @@ Create ppcoin.conf in the wallet directory.
 
     # Allow direct connections for the 'pay via IP address' feature.
     #allowreceivebyip=1
+
+### Mining
+You should be able to use most bitcoin miners. RPC port default is 9902 for ppcoind.
+Note: ppcoin does _not_ support merge mining with bitcoin
