@@ -1,1 +1,3 @@
-Welcome to the bitcoin wiki!
+Welcome to ppcoin wiki!
+
+[[Installation]]
