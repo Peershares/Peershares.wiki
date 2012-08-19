@@ -1,13 +1,17 @@
 ### Sample ppcoin configuration
-    # bitcoin.conf configuration file. Lines beginning with # are comments.
+    # ppcoin.conf configuration file. Lines beginning with # are comments.
 
     # Network-related settings:
 
     # Run on the test network instead of the real bitcoin network.
     #testnet=0
 
-    # Connect via a socks4 proxy
+    # Connect via a socks4 proxy - default none
     #proxy=127.0.0.1:9050
+    # Accepting incoming connections
+    #listen=1
+    # UPnP
+    #upnp=1
  
     ##############################################################
     ##            Quick Primer on addnode vs connect            ##
@@ -41,10 +45,6 @@
     #connect=69.164.218.197
     #connect=10.0.0.1:8333
 
-    # Do not use Internet Relay Chat (irc.lfnet.org #bitcoin channel) to
-    # find other peers.
-    #noirc=0
-
     # Maximum number of inbound+outbound connections.
     #maxconnections=
 
@@ -69,14 +69,14 @@
     #rpcallowip=192.168.1.*
  
     # Listen for RPC connections on this TCP port:
-    #rpcport=8332
+    #rpcport=9902
 
-    # You can use Bitcoin or bitcoind to send commands to Bitcoin/bitcoind
+    # You can use ppcoind to send commands to ppcoind
     # running on another host using this option:
     #rpcconnect=127.0.0.1
 
     # Use Secure Sockets Layer (also known as TLS or HTTPS) to communicate
-    # with Bitcoin -server or bitcoind
+    # with ppcoind
     #rpcssl=1
 
     # OpenSSL settings used when rpcssl=1
@@ -87,7 +87,7 @@
 
     # Miscellaneous options
 
-    # Set gen=1 to attempt to generate bitcoins
+    # Set gen=1 to attempt to generate ppcoins using built-in CPU mining
     #gen=0
  
     # Use SSE instructions to try to generate bitcoins faster.
@@ -97,18 +97,9 @@
     # both prior transactions and several dozen future transactions.
     #keypool=100
  
-    # Pay an optional transaction fee every time you send bitcoins.  Transactions with fees
-    # are more likely than free transactions to be included in generated blocks, so may
-    # be validated sooner.
-    #paytxfee=0.00
+    # Pay transaction fee amount per kilo-byte. Default 0.01 (1 cent)
+    # Minimum required 0.01 (1 cent)
+    #paytxfee=0.01
 
     # Allow direct connections for the 'pay via IP address' feature.
     #allowreceivebyip=1
-
-    # User interface options
-
-    # Start Bitcoin minimized
-    #min=1
-
-    # Minimize to the system tray
-    #minimizetotray=1
