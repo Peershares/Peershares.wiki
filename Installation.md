@@ -20,14 +20,14 @@ Create ppcoin.conf in the wallet directory.
 
     # Network-related settings:
 
-    # Run on the test network instead of the real bitcoin network.
+    # Run on the test network instead of the real ppcoin network (test network will be available later).
     #testnet=0
 
     # Connect via a socks4 proxy - default none
     #proxy=127.0.0.1:9050
     # Accepting incoming connections
     #listen=1
-    # UPnP
+    # Enable UPnP negotiation with router/firewall to accept incoming connections
     #upnp=1
  
     ##############################################################
@@ -66,16 +66,13 @@ Create ppcoin.conf in the wallet directory.
     #maxconnections=
 
 
-    # JSON-RPC options (for controlling a running Bitcoin/bitcoind process)
- 
-    # server=1 tells Bitcoin-QT to accept JSON-RPC commands.
-    #server=0
+    # JSON-RPC options (for controlling a running ppcoind process)
 
     # You must set rpcuser and rpcpassword to secure the JSON-RPC api
     #rpcuser=Ulysseys
     #rpcpassword=YourSuperGreatPasswordNumber_DO_NOT_USE_THIS_OR_YOU_WILL_GET_ROBBED_385593
 
-    # How many seconds bitcoin will wait for a complete RPC HTTP request.
+    # How many seconds ppcoin will wait for a complete RPC HTTP request.
     # after the HTTP connection is established. 
     #rpctimeout=30
  
@@ -107,7 +104,7 @@ Create ppcoin.conf in the wallet directory.
     # Set gen=1 to attempt to generate ppcoins using built-in CPU mining
     #gen=0
  
-    # Use SSE instructions to try to generate bitcoins faster.
+    # Use SSE instructions to try to generate ppcoins faster with built-in CPU mining
     #4way=1
 
     # Pre-generate this many public/private key pairs, so wallet backups will be valid for
@@ -117,9 +114,6 @@ Create ppcoin.conf in the wallet directory.
     # Pay transaction fee amount per kilo-byte. Default 0.01 (1 cent)
     # Minimum required 0.01 (1 cent)
     #paytxfee=0.01
-
-    # Allow direct connections for the 'pay via IP address' feature.
-    #allowreceivebyip=1
 
 ### Mining
 You should be able to use most bitcoin miners. RPC port default is 9902 for ppcoind.
