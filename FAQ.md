@@ -8,7 +8,7 @@ Stake/Proof-of-Stake is term referring to the use of currency itself (ownership)
 
 The 'stake' field in the getinfo output shows the currency amount you currently staked to protect the network. This amount is subject to the holding period of 520-block maturity window before you can use it again (it would return to your balance once matured).
 
-### Why is it energy-efficient when there is still mining?
+### How is it energy-efficient when there is still mining?
 
 The energy efficiency we refer to is long-term energy efficiency, as in long term we do not require the use of energy to sustain the network.
 
