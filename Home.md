@@ -1,5 +1,5 @@
 Welcome to ppcoin wiki!
 
-[[Installation]]
+### [[Installation]]
 
-[[FAQ]]
+### [[FAQ]]
