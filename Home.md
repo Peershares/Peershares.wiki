@@ -7,3 +7,5 @@ Welcome to ppcoin wiki!
 ### [[FAQ]]
 
 ### [[Versions and Alerts]]
+
+### [[Weekly Updates]]
