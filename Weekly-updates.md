@@ -1,0 +1,1 @@
+### [Weekly Update #1 (August 26, 2012)](https://bitcointalk.org/index.php?topic=101820.220)
