@@ -9,3 +9,5 @@ Welcome to ppcoin wiki!
 ### [[Versions and Alerts]]
 
 ### [[Weekly Updates]]
+
+### [[List of Services on Market]]
