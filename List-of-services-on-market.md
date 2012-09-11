@@ -4,7 +4,7 @@
 
 ### Mining Pools
 
-[Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)
+[Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)  
 [NothinG - NothinG's Pool](http://46.166.138.142/)
 
 ### Forums
