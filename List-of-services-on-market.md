@@ -9,6 +9,10 @@
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
 [NothinG - NothinG's Pool](http://46.166.138.142/)
 
+### Explorers
+
+[dreamwatcher - PPC Block Explorer](http://ppcexplore.org/)
+
 ### Forums
 
 [FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
