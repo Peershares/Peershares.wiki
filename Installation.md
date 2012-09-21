@@ -6,13 +6,13 @@ If you use linux you can use this command to verify hash of the executables:
 Then compare to the hash value in gitian.sigs assert files.
 
 ### Linux
-Unpack ppcoin-0.1.0-linux.tar.gz  
+Unpack ppcoin-0.2.0-linux.tar.gz  
 Run one of bin/32/ppcoind and bin/64/ppcoind depending on your system (32 bits or 64 bits)  
 You wallet is located in ~/.ppcoin  
 Create ppcoin.conf in the wallet directory.  
 
 ### Windows
-Run the setup file ppcoin-0.1.0-win32-setup.exe  
+Run the setup file ppcoin-0.2.0-win32-setup.exe  
 Default installation location is C:\Program Files\PPCoin  
 Run daemon\ppcoind.exe  
 You wallet is located in the user AppData (or Application Data) directory (this is a windows hidden directory)  
