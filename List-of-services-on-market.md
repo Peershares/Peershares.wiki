@@ -9,9 +9,10 @@
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
 [NothinG - NothinG's Pool](http://46.166.138.142/)
 
-### Explorers
+### Explorers and Charts
 
 [dreamwatcher - PPC Block Explorer](http://ppcexplore.org/)
+[AndyRossy - PPC Price Chart](http://www.proofofstake.com/)
 
 ### Forums
 
