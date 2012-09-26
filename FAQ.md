@@ -16,7 +16,7 @@ Currently proof-of-work remains the most practical way of providing initial mint
 
 ### Why do you need central checkpointing?
 
-Decentralization is a hard problem. In our first release we still rely on a centrally broadcasted checkpointing mechanism to fully protect the network. We are actively considering/reviewing proposals to possibly substitute this part of the design and weaken/eliminate central checkpoint in the future to make ppcoin approach the level of decentralization of Bitcoin.
+As of our v0.2 centrally broadcasted checkpointing is no longer a critical part of the protocol. It's main purpose now is to defend the network during the initial growth period and help ensure a smooth upgrade path if critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level of Bitcoin as the ppcoin network matures.
 
 ### When can I start generating proof-of-stake blocks?
 
