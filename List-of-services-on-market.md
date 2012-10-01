@@ -12,7 +12,7 @@
 ### Explorers and Charts
 
 [dreamwatcher - PPC Block Explorer](http://ppcexplore.org/)  
-[AndyRossy - PPC Price Chart](http://www.proofofstake.com/)
+[AndyRossy - PPC Charts](http://www.proofofstake.com/)
 
 ### Forums
 
