@@ -1,3 +1,4 @@
+### [Weekly Update #7 (October 7, 2012)](https://bitcointalk.org/index.php?topic=114994.msg1252091#msg1252091)
 ### [Weekly Update #6 (September 30, 2012)](https://bitcointalk.org/index.php?topic=101820.msg1233906#msg1233906)
 ### [Weekly Update #5 (September 23, 2012)](https://bitcointalk.org/index.php?topic=101820.msg1215432#msg1215432)
 ### [Weekly Update #4 (September 16, 2012)](https://bitcointalk.org/index.php?topic=101820.msg1196648#msg1196648)
