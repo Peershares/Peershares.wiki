@@ -17,3 +17,7 @@
 ### Forums
 
 [FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
+
+### Shops
+
+[SRoulette - SatoshiRoulette - recreational gambling](http://satoshiroulette.com/index_new.php?mode=PPC)
