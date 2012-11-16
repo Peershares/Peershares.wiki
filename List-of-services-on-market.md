@@ -1,7 +1,7 @@
 ### Exchanges
 
 [Chris Double (doublec) - Bitparking PPC Exchange](https://ppcexchange.bitparking.com/)  
-[Mugen - CryptoCoin Exchange](http://exchange.zapto.org/ccexchange/1-4)
+[Mugen - CryptoCoin Exchange](http://exchange.zapto.org/ccexchange/1-4)  
 [Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 
 ### Mining Pools
