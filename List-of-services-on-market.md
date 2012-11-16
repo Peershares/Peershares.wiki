@@ -15,6 +15,10 @@
 [dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)
 
+### Faucets (Free ppcoins)
+
+[lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)
+
 ### Forums
 
 [FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
