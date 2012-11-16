@@ -2,6 +2,7 @@
 
 [Chris Double (doublec) - Bitparking PPC Exchange](https://ppcexchange.bitparking.com/)  
 [Mugen - CryptoCoin Exchange](http://exchange.zapto.org/ccexchange/1-4)
+[Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 
 ### Mining Pools
 
@@ -11,7 +12,7 @@
 
 ### Explorers and Charts
 
-[dreamwatcher - PPC Block Explorer](http://ppcexplore.org/)  
+[dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.org:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)
 
 ### Forums
