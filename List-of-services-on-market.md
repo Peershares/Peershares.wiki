@@ -12,7 +12,7 @@
 
 ### Explorers and Charts
 
-[dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.org:2750/)  
+[dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)
 
 ### Forums
