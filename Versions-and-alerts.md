@@ -1,4 +1,11 @@
-Version 0.1 is now desupported. Users are required to upgrade to 0.2.0 by September 10, 2012.
+### Release Notes and Discussions
+[Main Discussion](https://bitcointalk.org/index.php?topic=101820.0)  
+[0.2.2](https://bitcointalk.org/index.php?topic=124083.0;all)  
+[0.2.1](https://bitcointalk.org/index.php?topic=112139.0;all)  
+[0.2.0](https://bitcointalk.org/index.php?topic=105173.0;all)  
+[Pre-release](https://bitcointalk.org/index.php?topic=99735.0;all)  
+
+Version 0.1 has been desupported as of September 10, 2012.
 
 ### Alerts History
 
