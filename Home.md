@@ -8,6 +8,6 @@ Welcome to ppcoin wiki!
 
 ### [[Versions and Alerts]]
 
-### [[Weekly Updates]]
+### [Weekly Updates](https://bitcointalk.org/index.php?topic=114994.0;all)
 
 ### [[List of Services on Market]]
