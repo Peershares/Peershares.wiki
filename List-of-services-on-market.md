@@ -13,7 +13,8 @@
 ### Explorers and Charts
 
 [dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
-[AndyRossy - PPC Charts](http://www.proofofstake.com/)
+[AndyRossy - PPC Charts](http://www.proofofstake.com/)  
+[Cryptocoin Charts for altcoins (PPC/LTC/DVC/...)](http://www.cryptocoincharts.info/)
 
 ### Faucets (Free ppcoins)
 
