@@ -4,6 +4,10 @@
 [Mugen - CryptoCoin Exchange](http://exchange.zapto.org/ccexchange/1-4)  
 [Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 
+### Payment Providers
+
+[Christian Eisenberg - Cryptocoin Send](http://www.cryptocoinsend.com/)
+
 ### Mining Pools
 
 [Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)  
