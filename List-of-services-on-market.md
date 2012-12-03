@@ -4,9 +4,9 @@
 [Mugen - CryptoCoin Exchange](http://exchange.zapto.org/ccexchange/1-4)  
 [Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 
-### Payment Providers
+### Payment Processors
 
-[Christian Eisenberg - Cryptocoin Send](http://www.cryptocoinsend.com/)
+[Christian Eisenberg (xchrix) - Cryptocoin Send](http://www.cryptocoinsend.com/)
 
 ### Mining Pools
 
@@ -18,7 +18,7 @@
 
 [dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)  
-[Cryptocoin Charts for altcoins (PPC/LTC/DVC/...)](http://www.cryptocoincharts.info/)
+[Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)
 
 ### Faucets (Free ppcoins)
 
