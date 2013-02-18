@@ -1,5 +1,6 @@
 ### Release Notes and Discussions
-[Main Discussion](https://bitcointalk.org/index.php?topic=101820.0)  
+[Main Discussion](https://bitcointalk.org/index.php?topic=101820.0)
+[0.3.0](https://bitcointalk.org/index.php?topic=144964.0;all)
 [0.2.2](https://bitcointalk.org/index.php?topic=124083.0;all)  
 [0.2.1](https://bitcointalk.org/index.php?topic=112139.0;all)  
 [0.2.0](https://bitcointalk.org/index.php?topic=105173.0;all)  
