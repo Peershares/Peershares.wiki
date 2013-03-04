@@ -16,7 +16,7 @@
 
 ### Explorers and Charts
 
-[dreamwatcher - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
+[Robert VanHazinga (dreamwatcher) - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)  
 [Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)  
 [dust - Mining Info and Market Cap](http://dustcoin.com/mining)
