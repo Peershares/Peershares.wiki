@@ -6,8 +6,8 @@
 [0.2.0](https://bitcointalk.org/index.php?topic=105173.0;all)  
 [Pre-release](https://bitcointalk.org/index.php?topic=99735.0;all)  
 
-Versions 0.2.0 - 0.2.2 have been deprecated as of March 20, 2013  
-Version 0.1 has been deprecated as of September 10, 2012.
+Versions 0.2.0 - 0.2.2 were deprecated as of March 20, 2013  
+Version 0.1 was deprecated as of September 10, 2012.
 
 ### Alerts History
 
