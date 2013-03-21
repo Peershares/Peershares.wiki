@@ -28,7 +28,7 @@
 
 ### Forums
 
-[FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
+[FuzzyBear - PPCoin Talk](http://new.ppcointalk.org/)
 
 ### Shops
 
