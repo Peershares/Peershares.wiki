@@ -1,0 +1,40 @@
+The Age of the Internet has finally brought upon us a new phenomenon known as 'cryptocurrency'. Satoshi Nakamoto introduced his work 'Bitcoin' to the world in 2009, while opening a new era in the financial history of human civilization.
+
+
+
+```
+Timeline of Pre-Cryptocurrency Events
+
+Name      Year    Creator          Innovations
+-------------------------------------------------------------
+ecash     1993    David Chaum      anonymous Internet payment
+e-gold    1996    Douglas Jackson  digital gold payment
+napster   1999    Shawn Fanning    peer-to-peer file sharing
+```
+
+```
+Timeline of Cryptocurrencies and Various Forks/Clones
+
+Name       Symbol  Release   Author         Innovations
+---------------------------------------------------------------------------
+bitcoin    BTC     2009/01   satoshi        decentralization, proof-of-work
+namecoin   NMC     2011/04   vinced         decentralized dns
+multicoin          2011/06   sacarlson
+devcoin    DVC     2011/08   Unthinkingbit
+ixcoin     IXC     2011/08   Nasakioto
+solidcoin  SC      2011/08   CoinHunter
+geist geld GG      2011/09   Lolcust
+tenebrix   TBX     2011/09   Lolcust        scrypt proof-of-work
+rucoin     RUC     2011/10
+fairbrix   FBX     2011/10   coblee
+litecoin   LTC     2011/10   coblee
+liquidcoin LQC     2012/01   Nicksasa
+timekoin           2012/06   knightmb
+bbqcoin            2012/07   Cubox
+ppcoin     PPC     2012/08   Sunny King     proof-of-stake
+qubic              2012/09   Come-from-Beyond
+terracoin  TRC     2012/10
+freicoin   FRC     2012/12   maaku, jtimon
+ripple     XRP     2013/01   jed/OpenCoin
+novacoin   NVC     2013/02   Balthazar
+```
