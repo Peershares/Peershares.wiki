@@ -11,3 +11,5 @@ Welcome to ppcoin wiki!
 ### [Weekly Updates](https://bitcointalk.org/index.php?topic=114994.0;all)
 
 ### [[List of Services on Market]]
+
+### [[History of CryptoCurrency]]
