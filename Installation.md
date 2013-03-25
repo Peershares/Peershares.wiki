@@ -1,6 +1,6 @@
 ### Builds
 Release builds are built using the same tools as Bitcoin, gitian signatures are published in our gitian.sigs github repository.  
-You can download builds via the link to our sourceforge page.  
+You can download builds via the link to our [sourceforge](https://sourceforge.net/projects/ppcoin/files/) page.  
 If you use linux you can use this command to verify hash of the executables:  
     `openssl dgst -sha256 <executable_file_name>`  
 Then compare to the hash value in gitian.sigs assert files.
