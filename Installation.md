@@ -16,7 +16,7 @@ Create ppcoin.conf in the wallet directory (required for daemon mode).
 Run the setup file ppcoin-0.3.0-win32-setup.exe  
 Default installation location is C:\Program Files\PPCoin  
 Run ppcoin-qt (GUI mode) or daemon\ppcoind (daemon mode)  
-You wallet is located in the user AppData (or Application Data) directory (this is a windows hidden directory)  
+You wallet is located in the user AppData foler. To locate it, type '%appdata%' in Windows Explorer, then look for 'PPCoin' folder.  
 Optionally create ppcoin.conf in the wallet directory. Add server=1 to ppcoin.conf to use RPC query capability
 
 ### Sample ppcoin configuration
