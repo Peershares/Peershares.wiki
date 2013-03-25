@@ -24,7 +24,7 @@ Optionally create ppcoin.conf in the wallet directory. Add server=1 to ppcoin.co
 
     # Network-related settings:
 
-    # Run on the test network instead of the real ppcoin network (test network will be available later).
+    # Run on the test network instead of the production ppcoin network.
     #testnet=0
 
     # Connect via a socks4 proxy - default none
@@ -73,7 +73,7 @@ Optionally create ppcoin.conf in the wallet directory. Add server=1 to ppcoin.co
     # JSON-RPC options (for controlling a running ppcoind process)
 
     #Server mode allows Qt to accept JSON-RPC commands
-    #server=1
+    #server=0
 
     # You must set rpcuser and rpcpassword to secure the JSON-RPC api
     #rpcuser=Ulysseys
