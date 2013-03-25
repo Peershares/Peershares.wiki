@@ -1,22 +1,23 @@
 ### Builds
-Release builds are built using the same tools as Bitcoin, gitian signatures are published in our gitian.sigs github repository.  
+Release builds are built using the same tools as Bitcoin, gitian signatures are published in our [gitian.sigs](https://github.com/ppcoin/gitian.sigs) github repository.  
 You can download builds via the link to our [sourceforge](https://sourceforge.net/projects/ppcoin/files/) page.  
 If you use linux you can use this command to verify hash of the executables:  
     `openssl dgst -sha256 <executable_file_name>`  
 Then compare to the hash value in gitian.sigs assert files.
 
 ### Linux
-Unpack ppcoin-0.2.0-linux.tar.gz  
-Run one of bin/32/ppcoind and bin/64/ppcoind depending on your system (32 bits or 64 bits)  
+Unpack ppcoin-0.3.0-linux.tar.gz  
+GUI mode: run one of bin/32/ppcoin-qt or bin/64/ppcoin-qt depending on your system (32 bits or 64 bits)  
+Daemon mode: run one of bin/32/ppcoind and bin/64/ppcoind depending on your system (32 bits or 64 bits)  
 You wallet is located in ~/.ppcoin  
-Create ppcoin.conf in the wallet directory.  
+Create ppcoin.conf in the wallet directory (required for daemon mode).  
 
 ### Windows
-Run the setup file ppcoin-0.2.0-win32-setup.exe  
+Run the setup file ppcoin-0.3.0-win32-setup.exe  
 Default installation location is C:\Program Files\PPCoin  
-Run daemon\ppcoind.exe  
+Run ppcoin-qt (GUI mode) or daemon\ppcoind (daemon mode)  
 You wallet is located in the user AppData (or Application Data) directory (this is a windows hidden directory)  
-Create ppcoin.conf in the wallet directory.  
+Optionally create ppcoin.conf in the wallet directory. Add server=1 to ppcoin.conf to use RPC query capability
 
 ### Sample ppcoin configuration
     # ppcoin.conf configuration file. Lines beginning with # are comments.
@@ -70,6 +71,9 @@ Create ppcoin.conf in the wallet directory.
 
 
     # JSON-RPC options (for controlling a running ppcoind process)
+
+    #Server mode allows Qt to accept JSON-RPC commands
+    #server=1
 
     # You must set rpcuser and rpcpassword to secure the JSON-RPC api
     #rpcuser=Ulysseys
