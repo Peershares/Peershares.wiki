@@ -29,7 +29,8 @@
 
 ### Forums
 
-[FuzzyBear - PPCoin Talk](http://new.ppcointalk.org/)
+[FuzzyBear - PPCoin Talk](http://new.ppcointalk.org/)  
+[bitcointalk altcoin subforum](https://bitcointalk.org/index.php?board=67.0)
 
 ### Shops
 
