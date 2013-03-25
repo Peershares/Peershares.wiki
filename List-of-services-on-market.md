@@ -12,8 +12,7 @@
 
 [Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)  
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
-[NothinG - NothinG's Pool](http://46.166.138.142/)  
-[vpool ppc pool](http://ppc.vpool.us/)
+[vpoolserver - VPool PPC Pool](http://ppc.vpool.us/)
 
 ### Explorers and Charts
 
