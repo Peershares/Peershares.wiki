@@ -24,6 +24,7 @@
 
 ### Faucets (Free ppcoins)
 
+[official faucet](http://ppcoin.org/faucet)  
 [lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)
 
 ### Forums
