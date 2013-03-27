@@ -5,11 +5,12 @@ The Age of the Internet has finally brought upon us a new phenomenon known as 'c
 ```
 Timeline of Pre-Cryptocurrency Events
 
-Name      Year    Creator          Innovations
+Name        Year    Creator          Innovations
 -------------------------------------------------------------
-ecash     1993    David Chaum      anonymous Internet payment
-e-gold    1996    Douglas Jackson  digital gold payment
-napster   1999    Shawn Fanning    peer-to-peer file sharing
+ecash       1993    David Chaum      anonymous Internet payment
+e-gold      1996    Douglas Jackson  digital gold payment
+napster     1999    Shawn Fanning    peer-to-peer file sharing
+second life 2003    Philip Rosedale  virtual economy & currency
 ```
 
 ```
