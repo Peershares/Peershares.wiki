@@ -30,6 +30,7 @@ tenebrix   TBX     2011/09   ArtForz, Lolcust  scrypt proof-of-work
 rucoin     RUC     2011/10
 fairbrix   FBX     2011/10   coblee
 litecoin   LTC     2011/10   coblee
+coiledcoin CLC     2012/01   makomk
 liquidcoin LQC     2012/01   Nicksasa
 timekoin           2012/06   knightmb
 bbqcoin            2012/07   Cubox
