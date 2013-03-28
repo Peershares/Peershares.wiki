@@ -10,6 +10,7 @@ Name        Year    Creator          Innovations
 ecash       1993    David Chaum      anonymous Internet payment
 e-gold      1996    Douglas Jackson  digital gold payment
 napster     1999    Shawn Fanning    peer-to-peer file sharing
+tor         2002    Roger Dingledine anonymity network
 second life 2003    Philip Rosedale  virtual economy & currency
 ```
 
