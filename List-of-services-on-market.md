@@ -20,8 +20,8 @@
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)  
 [Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)  
 [dust - Mining Info and Market Cap](http://dustcoin.com/mining)  
-[sal002 - Mining comparison](http://www.coinchoose.com/)
-[biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
+[sal002 - Mining comparison](http://www.coinchoose.com/)  
+[Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
 
 ### Faucets (Free ppcoins)
 
