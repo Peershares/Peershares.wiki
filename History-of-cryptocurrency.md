@@ -16,23 +16,23 @@ second life 2003    Philip Rosedale  virtual economy & currency
 ```
 Timeline of Cryptocurrencies and Various Forks/Clones
 
-Name       Symbol  Release   Author         Innovations
----------------------------------------------------------------------------
-bitcoin    BTC     2009/01   satoshi        decentralization, proof-of-work
-namecoin   NMC     2011/04   vinced         decentralized dns
+Name       Symbol  Release   Author            Innovations
+------------------------------------------------------------------------------
+bitcoin    BTC     2009/01   satoshi           decentralization, proof-of-work
+namecoin   NMC     2011/04   vinced            decentralized dns
 multicoin          2011/06   sacarlson
 devcoin    DVC     2011/08   Unthinkingbit
 ixcoin     IXC     2011/08   Nasakioto
 solidcoin  SC      2011/08   CoinHunter
 geist geld GG      2011/09   Lolcust
-tenebrix   TBX     2011/09   Lolcust        scrypt proof-of-work
+tenebrix   TBX     2011/09   ArtForz, Lolcust  scrypt proof-of-work
 rucoin     RUC     2011/10
 fairbrix   FBX     2011/10   coblee
 litecoin   LTC     2011/10   coblee
 liquidcoin LQC     2012/01   Nicksasa
 timekoin           2012/06   knightmb
 bbqcoin            2012/07   Cubox
-ppcoin     PPC     2012/08   Sunny King     proof-of-stake
+ppcoin     PPC     2012/08   Sunny King        proof-of-stake
 qubic              2012/09   Come-from-Beyond
 terracoin  TRC     2012/10
 freicoin   FRC     2012/12   maaku, jtimon
