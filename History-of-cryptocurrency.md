@@ -9,17 +9,19 @@ Name        Year    Creator          Innovations
 ---------------------------------------------------------------
 ecash       1993    David Chaum      anonymous Internet payment
 e-gold      1996    Douglas Jackson  digital gold payment
+hashcash    1997    Adam Back        anti-spam proof-of-work
 napster     1999    Shawn Fanning    peer-to-peer file sharing
 tor         2002    Roger Dingledine anonymity network
 second life 2003    Philip Rosedale  virtual economy & currency
+rpow        2004    Hal Finney       proof-of-work token money
 ```
 
 ```
 Timeline of Cryptocurrencies and Various Forks/Clones
 
 Name       Symbol  Release   Author            Innovations
-------------------------------------------------------------------------------
-bitcoin    BTC     2009/01   satoshi           decentralization, proof-of-work
+----------------------------------------------------------------------------
+bitcoin    BTC     2009/01   satoshi           decentralized ledger currency
 namecoin   NMC     2011/04   vinced            decentralized dns
 multicoin          2011/06   sacarlson
 devcoin    DVC     2011/08   Unthinkingbit
