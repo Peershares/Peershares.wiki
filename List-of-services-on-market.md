@@ -26,7 +26,8 @@
 ### Faucets (Free ppcoins)
 
 [Sunny King - official faucet](http://ppcoin.org/faucet)  
-[lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)
+[lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)  
+[kingmidas - PPC faucet](http://coinofmidas.com/ppcoin/index.php)
 
 ### Forums
 
