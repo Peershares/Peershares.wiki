@@ -42,4 +42,5 @@ terracoin  TRC     2012/10
 freicoin   FRC     2012/12   maaku, jtimon
 ripple     XRP     2013/01   jed/OpenCoin
 novacoin   NVC     2013/02   Balthazar
+bytecoin   BTE     2013/04   bryanmills
 ```
