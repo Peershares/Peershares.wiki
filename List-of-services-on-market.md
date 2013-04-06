@@ -1,8 +1,10 @@
 ### Exchanges
 
-[Chris Double (doublec) - Bitparking PPC Exchange](https://ppcexchange.bitparking.com/)  
+[BTC-E Exchange](https://btc-e.com/exchange/ppc_btc)  
+[Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)  
+[Chris Double (doublec) - Bitparking PPC Exchange](https://ppcexchange.bitparking.com/)(closing)  
 [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)  
-[Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
+
 
 ### Payment Processors
 
