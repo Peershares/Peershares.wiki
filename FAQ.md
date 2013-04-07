@@ -30,9 +30,11 @@ Yes. Encrypted wallet is supported but there is some difference from Bitcoin. If
 
 ### Is there a cap on total money supply like Bitcoin's 21 million?
 
-There is no hard cap other than a 2 billion coin max put into the code for now. But that should not be interpreted as an approachable cap, as it might never get anywhere close to that. It should not be considered a hard cap either as it may get lifted but that's likely not needed in a very very long time. Due to the nature of the mint rate design it's not possible to predict a final limit as it depends heavily on market participation, as well as the influences between proof-of-stake minting and fee destruction (there may not even be a mathematical limit if minting continues to outpace fee destruction). What we do know is that the proof-of-work minting would slow down exponentially according to Moore's Law (we are aware that Moore's Law eventually would stop to apply), and proof-of-stake minting introduces at most 1% annual inflation. So generally speaking it is still a very low future-inflation design comparable to Bitcoin.
+Unlike bitcoin, ppcoin does not have a fixed money supply cap. However this does not mean that ppcoin is significantly more inflationary than Bitcoin. The minting design attempts to better mimick gold than Bitcoin does in our opinion. Gold does not have a known money supply cap either, but we know it's reliably scarce. For many years annual inflation of gold is around 1-3%. In ppcoin there are two types of minting, proof-of-work and proof-of-stake. The proof-of-work minting rate is regulated by Moore's Law, which dictates that our ability in proof-of-work grows exponentially. We are aware that Moore's Law eventually has to end, but by that time inflation in ppcoin is likely already approaching gold's level. The proof-of-stake minting introduces at most 1% annual inflation. Meanwhile ppcoin's transaction fees are destroyed to counterbalance these inflationary forces. So overall ppcoin's minting design is still a very low future-inflation design comparable to Bitcoin.
 
-In 0.2 release a 'moneysupply' stat is included in the getinfo output so everyone can see how many coins are in the market.
+There is a 2-billion coin max value in the source code, however that is only used for consistency checking and is not meant to be part of the minting design.
+
+Since 0.2 release a 'moneysupply' stat is included in the getinfo output so everyone can see how many coins are in the market.
 
 ### How do I generate a vanity address containing some pattern like in a bitcoin vanity address?
 
