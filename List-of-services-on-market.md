@@ -12,9 +12,8 @@
 
 ### Mining Pools
 
-[Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)  
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
-[vpoolserver - VPool PPC Pool](http://ppc.vpool.us/)
+[Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)(closing)
 
 ### Explorers, Charts and Tickers
 
