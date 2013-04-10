@@ -13,6 +13,7 @@
 ### Mining Pools
 
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
+[Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)
 [Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)(closing)
 
 ### Explorers, Charts and Tickers
