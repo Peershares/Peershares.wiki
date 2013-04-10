@@ -7,6 +7,7 @@ Timeline of Pre-Cryptocurrency Events
 
 Name        Year    Creator          Innovations
 ---------------------------------------------------------------
+rsa         1977    Ron Rivest       public key cryptography
 ecash       1993    David Chaum      anonymous Internet payment
 e-gold      1996    Douglas Jackson  digital gold payment
 hashcash    1997    Adam Back        anti-spam proof-of-work
