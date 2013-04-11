@@ -14,6 +14,7 @@
 
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
 [Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)  
+[chemicstry - D7 Pool](http://ppcoin.d7.lt/)  
 [Chris Double (doublec) - Bitparking PPC Pool](http://ppcpool.bitparking.com/)(closing)
 
 ### Explorers, Charts and Tickers
