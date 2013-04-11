@@ -22,8 +22,8 @@
 [Robert VanHazinga (dreamwatcher) - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
 [AndyRossy - PPC Charts](http://www.proofofstake.com/)  
 [Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)  
-[dust - Mining Info and Market Cap](http://dustcoin.com/mining)  
-[sal002 - Mining comparison](http://www.coinchoose.com/)  
+[dust - Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining)  
+[sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)  
 [Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
 
 ### Faucets (Free ppcoins)
