@@ -14,4 +14,4 @@ Welcome to ppcoin wiki!
 
 ### [[History of CryptoCurrency]]
 
-### [[Public Statements]]
+### [[Press and Public Statements]]
