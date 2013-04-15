@@ -1,0 +1,1 @@
+* Statement Regarding flibbr's Accusation of Large Premine at PPCoin's Launch (https://bitcointalk.org/index.php?topic=101820.msg1847081#msg1847081)
