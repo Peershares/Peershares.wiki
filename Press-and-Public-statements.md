@@ -1,6 +1,6 @@
 ### Public Statements
 * 15-APR-2013 - Statement Regarding flibbr's Accusation of Large Premine at PPCoin's Launch (https://bitcointalk.org/index.php?topic=101820.msg1847081#msg1847081)
-* (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
+* 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
 * 15-APR-2013 - MIT Technology Review - Bitcoin Isn't the Only Cryptocurrency in Town (http://www.technologyreview.com/news/513661/bitcoin-isnt-the-only-cryptocurrency-in-town/)
