@@ -3,4 +3,5 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* 16-APR-2013 - Neue Zürcher Zeitung - Three Alternatives to Bitcoin (http://www.nzz.ch/aktuell/digital/drei-alternativen-zu-bitcoin-1.18065217)
 * 15-APR-2013 - MIT Technology Review - Bitcoin Isn't the Only Cryptocurrency in Town (http://www.technologyreview.com/news/513661/bitcoin-isnt-the-only-cryptocurrency-in-town/)
