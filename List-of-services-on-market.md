@@ -21,7 +21,8 @@
 [Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)  
 [dust - Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining)  
 [sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)  
-[Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
+[Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)  
+[Mahn - Tiny PPCBTC ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh)
 
 ### Faucets (Free ppcoins)
 
