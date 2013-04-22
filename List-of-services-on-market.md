@@ -3,7 +3,8 @@
 [BTC-E Exchange](https://btc-e.com/exchange/ppc_btc)  
 [Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)   
 [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)  
-[btcto - Toronto Bitcoin Exchange](https://btcto.com/)(Under Testing, not alive yet)
+[btcto - Toronto Bitcoin Exchange](https://btcto.com/)(Under Testing, not alive yet)  
+[cetoc - Cryptocurrency Trading Path Finder Tool](http://ctpathfinder.com/)
 
 ### Payment Processors
 
