@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* 23-APR-2013 - t3n - 3 Bitcoin-Alternativen: Litecoin, PPCoin und Namecoin im Überblick (http://t3n.de/news/3-bitcoin-alternativen-litecoin-459549/)
 * 17-APR-2013 - Geek Park - 防贬值、抑通胀、低能耗——PPCoin 能超越 Bitcoin 吗？ (http://www.geekpark.net/read/view/176900)
 * 16-APR-2013 - Neue Zürcher Zeitung - Drei Alternativen zu Bitcoin (http://www.nzz.ch/aktuell/digital/drei-alternativen-zu-bitcoin-1.18065217)
 * 15-APR-2013 - Gold Resource - Gold vs Bitcoin (http://goldresource.net/gold-vs-bitcoin)
