@@ -43,7 +43,7 @@
 
 ### Shops
 
-[SRoulette - SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC)
+[SRoulette - SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC)  
 [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
 
 ### Charitable Organizations
