@@ -45,6 +45,6 @@ ripple      XRP     2013/01   jed/OpenCoin
 novacoin    NVC     2013/02   Balthazar
 bytecoin    BTE     2013/04   bryanmills
 mincoin             2013/04
-feathercoin         2013/04   bushstar
+feathercoin FTC     2013/04   bushstar
 smallchange         2013/04   lightenup
 ```
