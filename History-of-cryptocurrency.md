@@ -48,4 +48,5 @@ mincoin             2013/04
 feathercoin FTC     2013/04   bushstar
 smallchange         2013/04   lightenup
 chncoin             2013/05
+bitbar              2013/05
 ```
