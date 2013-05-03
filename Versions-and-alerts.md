@@ -19,6 +19,6 @@ ID minVer maxVer Priority Description
 * [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
 
 ### Proposals
-* [Cold-Locked Transaction for Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
+* [Cold-Locked Transaction for Online Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
 * [Auxiliary Transaction for Database Applications](https://bitcointalk.org/index.php?topic=113615.0)
 * [Reorganization Based on Difficulty Sum for Double-Spending Protection - Implemented in v0.2](https://bitcointalk.org/index.php?topic=102342.0)
