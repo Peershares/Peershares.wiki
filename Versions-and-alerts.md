@@ -20,3 +20,4 @@ ID minVer maxVer Priority Description
 
 ### Proposals
 * [Cold-Locked Transaction for Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
+* [Reorganization Based on Difficulty Sum - Implemented since v0.2](https://bitcointalk.org/index.php?topic=102342.0)
