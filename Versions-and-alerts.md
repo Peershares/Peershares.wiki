@@ -16,9 +16,9 @@ ID minVer maxVer Priority Description
 2  60002  60002   900  Upgrade to v0.3.0 required before protocol switch on March 20, 2013  
 
 ### Disclosures
-* [Stake Generation Vulnerability in v0.2 - Resolved](https://bitcointalk.org/index.php?topic=131940.0)
+* [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
 
 ### Proposals
 * [Cold-Locked Transaction for Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
 * [Auxiliary Transaction for Database Applications](https://bitcointalk.org/index.php?topic=113615.0)
-* [Reorganization Based on Difficulty Sum for Double-Spending Protection - Implemented since v0.2](https://bitcointalk.org/index.php?topic=102342.0)
+* [Reorganization Based on Difficulty Sum for Double-Spending Protection - Implemented in v0.2](https://bitcointalk.org/index.php?topic=102342.0)
