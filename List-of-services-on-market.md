@@ -27,7 +27,8 @@
 [sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)  
 [Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)  
 [Mahn - Tiny PPCBTC ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh)  
-[Simon De Schutter (SimonDS) - CCTicker for iphone](https://itunes.apple.com/us/app/ccticker/id636162322)
+[Simon De Schutter (SimonDS) - CCTicker for iphone](https://itunes.apple.com/us/app/ccticker/id636162322)  
+[asmartgoat - PPC Ticker for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/)
 
 ### Faucets (Free ppcoins)
 
