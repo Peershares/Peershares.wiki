@@ -14,3 +14,9 @@ Version 0.1 was deprecated as of September 10, 2012.
 ID minVer maxVer Priority Description  
 1  60001  60001  2500  Upgrade to v0.2.0 required before network protocol switch on September 10, 2012  
 2  60002  60002   900  Upgrade to v0.3.0 required before protocol switch on March 20, 2013  
+
+### Disclosures
+* [Stake Generation Vulnerability in v0.2 - Resolved](https://bitcointalk.org/index.php?topic=131940.0)
+
+### Proposals
+* [Cold-Locked Transaction for Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
