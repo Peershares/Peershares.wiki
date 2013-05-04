@@ -16,7 +16,8 @@
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
 [chemicstry - D7 Pool](http://ppcoin.d7.lt/)  
 [Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)  
-[TheSeven - TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/)
+[TheSeven - TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/)  
+[Hynodeva Mining Pool](https://hynodeva.com/)
 
 ### Explorers, Charts and Tickers
 
