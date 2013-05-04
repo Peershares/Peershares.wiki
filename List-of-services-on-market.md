@@ -14,10 +14,10 @@
 ### Mining Pools
 
 [coinotron - Coinotron PPC Pool](http://coinotron.com/)  
-[chemicstry - D7 Pool](http://ppcoin.d7.lt/)  
-[Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)  
+[chemicstry - D7 Pool](http://ppcoin.d7.lt/)   
 [TheSeven - TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/)  
-[Hynodeva Mining Pool](https://hynodeva.com/)
+[hynodeva - Hynodeva Pool](https://hynodeva.com/)  
+[Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)
 
 ### Explorers, Charts and Tickers
 
