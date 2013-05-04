@@ -1,6 +1,8 @@
-The Age of the Internet has finally brought upon us a new phenomenon known as 'cryptocurrency'. Satoshi Nakamoto introduced his work 'Bitcoin' to the world in 2009, while opening a new era in the financial history of human civilization.
+The Age of the Internet has finally brought upon us a new phenomenon known as _cryptocurrency_. Satoshi Nakamoto introduced his groundbreaking work _Bitcoin_ to the world in 2009, marking the start of a new era in the financial history of human civilization.
 
+The main breakthrough of Bitcoin is the introduction of _decentralized_ ledger. The term _cryptocurrency_ thus refers to the new class of virtual currencies with high degree of _decentralization_ (also known as _peer-to-peer_ in Internet terminology), thus much more resistant to shutdown attempts.
 
+Satoshi Nakamoto, a mysterious genius whose identity remains unknown to this day, was motivated by the vision that cryptocurrency would one day bring freedom back to the world. Before the birth of bitcoin, the world witnessed the shutdown of e-gold, an early Internet digital currency backed by gold. This event has shown that gold alone could not bring back the monetary integrity and freedom once enjoyed by our ancestors. Now bitcoin, referred to in some circles as 'gold 2.0', is now poised to lead a revolution in not only our money, but potentially even more profound changes for a free society.
 
 ```
 Timeline of Pre-Cryptocurrency Events
