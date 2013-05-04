@@ -12,6 +12,6 @@ Welcome to ppcoin wiki!
 
 ### [[List of Services on Market]]
 
-### [[History of CryptoCurrency]]
+### [[History of Cryptocurrency]]
 
 ### [[Press and Public Statements]]
