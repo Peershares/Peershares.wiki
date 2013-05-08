@@ -1,11 +1,12 @@
-### Exchanges
+### Exchanges and Converters
 
 * [BTC-E Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex - Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 * [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
-* [Crypto Street (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/)(Private Beta)
+* [Crypto Street Exchange(USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/)(Private Beta)
 * [btcto - Toronto Bitcoin Exchange (CAD)](https://btcto.com/)(Under Testing, not alive yet)
+* [buyppcoin.org](http://www.buyppcoin.org/)
 * [Cetoc - Cryptocurrency Trading Path Finder Tool](http://ctpathfinder.com/)
 
 ### Payment Processors
