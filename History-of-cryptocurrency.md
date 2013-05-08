@@ -49,6 +49,7 @@ bytecoin    BTE     2013/04   bryanmills
 mincoin             2013/04
 feathercoin FTC     2013/04   bushstar
 smallchange         2013/04   lightenup
-chncoin             2013/05
-bitbar              2013/05
+chncoin     CNC     2013/05
+bitbar      BTB     2013/05
+yacoin      YAC     2013/05   pocopoco
 ```
