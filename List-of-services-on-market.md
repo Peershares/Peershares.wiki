@@ -2,8 +2,8 @@
 
 * [BTC-E Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex - Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
-* [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
+* [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
 * [Crypto Street Exchange(USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/)(Private Beta)
 * [btcto - Toronto Bitcoin Exchange (CAD)](https://btcto.com/)(Under Testing, not alive yet)
 * [buyppcoin.org](http://www.buyppcoin.org/)
@@ -23,27 +23,27 @@
 
 ### Explorers, Charts and Tickers
 
-[Robert VanHazinga (dreamwatcher) - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)  
-[AndyRossy - PPC Charts](http://www.proofofstake.com/)  
-[Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)  
-[dust - Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining)  
-[sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)  
-[Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)  
-[Mahn - Tiny PPCBTC ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh)  
-[Simon De Schutter (SimonDS) - CCTicker for iphone](https://itunes.apple.com/us/app/ccticker/id636162322)  
-[asmartgoat - PPC Ticker for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/)
+* [Robert VanHazinga (dreamwatcher) - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)
+* [AndyRossy - PPC Charts](http://www.proofofstake.com/)
+* [Christian Eisenberg (xchrix) - Cryptocoin Charts](http://www.cryptocoincharts.info/)
+* [dust - Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining)
+* [sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)
+* [Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
+* [Mahn - Tiny PPCBTC ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh)
+* [Simon De Schutter (SimonDS) - CCTicker for iphone](https://itunes.apple.com/us/app/ccticker/id636162322)
+* [asmartgoat - PPC Ticker for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/)
 
 ### Faucets (Free ppcoins)
 
-[Sunny King - official faucet](http://ppcoin.org/faucet)  
-[lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)  
-[kingmidas - PPC faucet](http://coinofmidas.com/ppcoin/index.php)
+* [Sunny King - official faucet](http://ppcoin.org/faucet)
+* [lightlord - faucet](https://bitcointalk.org/index.php?topic=124369.0;all)
+* [kingmidas - PPC faucet](http://coinofmidas.com/ppcoin/index.php)
 
 ### Forums
 
-[FuzzyBear - PPCoin Talk](http://ppcointalk.org/)  
-[bitcointalk altcoin subforum](https://bitcointalk.org/index.php?board=67.0)  
-[reddit ppcoin discussion](http://www.reddit.com/r/ppcoin)
+* [FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
+* [bitcointalk altcoin subforum](https://bitcointalk.org/index.php?board=67.0)
+* [reddit ppcoin discussion](http://www.reddit.com/r/ppcoin)
 
 ### Shops
 
@@ -53,6 +53,6 @@
 
 ### Charitable Organizations
 
-[Holy Angels Church - Chicago USA](http://holyangels.com/donate)  
-[AnonPaste - Anonymous & PLF](http://www.anonpaste.me/)  
-[AnonBox - Anonymous](http://www.anonbox.tk/)
+* [Holy Angels Church - Chicago USA](http://holyangels.com/donate)
+* [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/)
+* [AnonBox - Anonymous](http://www.anonbox.tk/)
