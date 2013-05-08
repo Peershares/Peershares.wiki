@@ -1,11 +1,12 @@
 ### Exchanges
 
-[BTC-E Exchange](https://btc-e.com/exchange/ppc_btc)  
-[Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)   
-[Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)  
-[Bter Exchange](https://bter.com/trade/ppc_btc)  
-[btcto - Toronto Bitcoin Exchange](https://btcto.com/)(Under Testing, not alive yet)  
-[Cetoc - Cryptocurrency Trading Path Finder Tool](http://ctpathfinder.com/)
+* [BTC-E Exchange](https://btc-e.com/exchange/ppc_btc)
+* [Vircurex - Vircurex Exchange](https://vircurex.com/welcome/index?base=btc&alt=ppc)
+* [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
+* [Bter Exchange](https://bter.com/trade/ppc_btc)
+* [Crypto Street (private beta)](https://www.crypto.st/)
+* [btcto - Toronto Bitcoin Exchange](https://btcto.com/)(Under Testing, not alive yet)
+* [Cetoc - Cryptocurrency Trading Path Finder Tool](http://ctpathfinder.com/)
 
 ### Payment Processors
 
