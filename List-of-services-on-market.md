@@ -21,7 +21,7 @@
 * [hynodeva - Hynodeva Pool](https://hynodeva.com/)
 * [Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)
 
-### Explorers, Charts and Tickers
+### Explorers, Charts, Rankings and Tickers
 
 * [Robert VanHazinga (dreamwatcher) - PPC Block Explorer](http://cryptocoinexplorer.com:2750/)
 * [AndyRossy - PPC Charts](http://www.proofofstake.com/)
