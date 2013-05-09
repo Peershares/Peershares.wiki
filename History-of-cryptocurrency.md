@@ -52,4 +52,5 @@ smallchange         2013/04   lightenup
 chncoin     CNC     2013/05
 bitbar      BTB     2013/05
 yacoin      YAC     2013/05   pocopoco
+royalcoin           2013/05
 ```
