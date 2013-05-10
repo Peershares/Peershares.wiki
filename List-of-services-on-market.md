@@ -18,6 +18,7 @@
 * [coinotron - Coinotron PPC Pool](http://coinotron.com/)
 * [chemicstry - D7 Pool](http://ppcoin.d7.lt/)
 * [TheSeven - TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/)
+* [Fixx - Fixx PPCoin Pool](http://ppc.fixx.ru/)
 * [hynodeva - Hynodeva Pool](https://hynodeva.com/)
 * [Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)
 
