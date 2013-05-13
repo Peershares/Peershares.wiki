@@ -21,6 +21,7 @@
 * [Fixx - Fixx PPCoin Pool](http://ppc.fixx.ru/)
 * [hynodeva - Hynodeva Pool](https://hynodeva.com/)
 * [Vuxil - Vuxil's PPC Pool](http://vuxilspool.com/)
+* [vPool](http://ppc.vpool.us/)
 
 ### Explorers, Charts, Rankings and Tickers
 
