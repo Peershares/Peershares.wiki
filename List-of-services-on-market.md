@@ -59,3 +59,4 @@
 * [Holy Angels Church - Chicago USA](http://holyangels.com/donate)
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/)
 * [AnonBox - Anonymous](http://www.anonbox.tk/)
+* [Voluntary Virtues - Michael Shanklin](http://voluntaryvirtues.com/)
