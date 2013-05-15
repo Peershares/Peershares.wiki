@@ -53,4 +53,5 @@ chncoin     CNC     2013/05
 bitbar      BTB     2013/05
 yacoin      YAC     2013/05   pocopoco
 royalcoin           2013/05
+franko              2013/05
 ```
