@@ -10,9 +10,10 @@
 * [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoin using Amazon Gift cards or PayPal)
 * [Cetoc - Cryptocurrency Trading Path Finder Tool](http://ctpathfinder.com/)
 
-### Payment Processors
+### Other Wallets and Payment Services
 
 * [Christian Eisenberg (xchrix) - Cryptocoin Send](http://www.cryptocoinsend.com/)
+* [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
 
 ### Mining Pools
 
