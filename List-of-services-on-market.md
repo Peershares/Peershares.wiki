@@ -13,7 +13,7 @@
 ### Other Wallets and Payment Services
 
 * [Christian Eisenberg (xchrix) - Cryptocoin Send](http://www.cryptocoinsend.com/)
-* [cadmium - Reddit cointip Bot](https://bitcointalk.org/index.php?topic=201018.0)
+* [cadmium - Reddit Cointip Bot for bitcointalk](https://bitcointalk.org/index.php?topic=201018.0)
 * [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
 
 ### Mining Pools
