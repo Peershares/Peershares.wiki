@@ -3,6 +3,7 @@
 * [BTC-E Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex - Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
+* [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/)(Private Beta)
 * [Coin Market (USD)](http://coinmkt.com/)(Launching soon)
