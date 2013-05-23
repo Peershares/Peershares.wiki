@@ -54,10 +54,16 @@ bitbar      BTB     2013/05
 yacoin      YAC     2013/05   pocopoco
 royalcoin           2013/05
 franko              2013/05   defaced
+gamecoin            2013/05
+powercoin           2013/05   NWO
+elacoin             2013/05   Milkshake
 worldcoin           2013/05
 gldcoin             2013/05
 doubloons           2013/05   shakezula
+sunrisecoin         2013/05   JohnDorien
+supercoin           2013/05
 bitgem              2013/05   mineral
+digitalcoin         2013/05   baritus
 nibble              2013/05   hyoshi
 phenixcoin          2013/05   JohnCar
 ```
