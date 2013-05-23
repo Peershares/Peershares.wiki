@@ -53,5 +53,11 @@ chncoin     CNC     2013/05
 bitbar      BTB     2013/05
 yacoin      YAC     2013/05   pocopoco
 royalcoin           2013/05
-franko              2013/05
+franko              2013/05   defaced
+worldcoin           2013/05
+gldcoin             2013/05
+doubloons           2013/05   shakezula
+bitgem              2013/05   mineral
+nibble              2013/05   hyoshi
+phenixcoin          2013/05   JohnCar
 ```
