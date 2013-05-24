@@ -16,6 +16,7 @@
 * [Christian Eisenberg (xchrix) - Cryptocoin Send](http://www.cryptocoinsend.com/)
 * [cadmium - Reddit Cointip Bot for bitcointalk](https://bitcointalk.org/index.php?topic=201018.0)
 * [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
+* [dudeami - DudeAmI's Escrow/Exchange](http://escrow.dudeami.com/)
 
 ### Mining Pools
 
