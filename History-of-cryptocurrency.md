@@ -66,4 +66,7 @@ bitgem              2013/05   mineral
 digitalcoin         2013/05   baritus
 nibble              2013/05   hyoshi
 phenixcoin          2013/05   JohnCar
+luckycoin           2013/05
+uscoin              2013/05
+dragoncoin          2013/05   zhaojundong
 ```
