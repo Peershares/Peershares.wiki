@@ -60,6 +60,7 @@
 * [SRoulette - SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC)
 * [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
 * [Petr1fied - Crypto Blackjack](http://cryptoblackjack.kicks-ass.net/index.php?coin_type=10)
+* [CoinWin - PPCoin Simple Lottery](http://ppc.coinwin.net)
 
 ### Charitable Organizations
 
