@@ -69,4 +69,5 @@ phenixcoin          2013/05   JohnCar
 luckycoin           2013/05
 uscoin              2013/05
 dragoncoin          2013/05   zhaojundong
+memecoin            2013/05   muddafudda
 ```
