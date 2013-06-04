@@ -25,3 +25,6 @@ ID minVer maxVer Priority Description
 * [Cold-Locked Transaction for Online Stake Safety](https://bitcointalk.org/index.php?topic=194054.0)
 * [Auxiliary Transaction for Database Applications](https://bitcointalk.org/index.php?topic=113615.0)
 * [Reorganization Based on Difficulty Sum for Double-Spending Protection - Implemented in v0.2](https://bitcointalk.org/index.php?topic=102342.0)
+
+### Patches
+* [getrawtransaction (Andy Rossy)](https://bitcointalk.org/index.php?topic=117744.msg1267745#msg1267745)
