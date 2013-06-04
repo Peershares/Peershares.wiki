@@ -5,6 +5,7 @@
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
+* [neotrix - Crypto Trade](https://www.crypto-trade.com)
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/)(Private Beta)
 * [Coin Market (USD)](http://coinmkt.com/)(Launching soon)
 * [btcto - Toronto Bitcoin Exchange (CAD)](https://btcto.com/)(Under Testing, not alive yet)
