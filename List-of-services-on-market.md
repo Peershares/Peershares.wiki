@@ -37,6 +37,7 @@
 * [dust - Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining)
 * [Gliss - Cryptocurrency Market Capitalizations](http://coinmarketcap.com/)
 * [sal002 - Coinchoose mining comparison](http://www.coinchoose.com/)
+* [canoe - Crypto Meter](http://cryptometer.org/)
 * [Crypto Track Portfolio Manager](http://cryptotrack.com)
 * [Tritonio - Biticker chrome extension](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl)
 * [Mahn - Tiny PPCBTC ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh)
