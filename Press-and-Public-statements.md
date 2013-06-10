@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [09-JUN-2013 - Tom's Hardware - All About Bitcoin Mining: Road To Riches Or Fool's Gold?](http://www.tomshardware.com/reviews/bitcoin-mining-make-money,3514-9.html)
 * [07-MAY-2013 - BTC Pedia - How To Mine PPCoin (PPC) With Your PC] (http://www.btcpedia.com/mine-ppcoin-with-pc/)
 * [07-MAY-2013 - Wired UK - Wary of Bitcoin? A guide to some other cryptocurrencies](http://www.wired.co.uk/news/archive/2013-05/7/alternative-cryptocurrencies-guide/viewall)
 * [06-MAY-2013 - Techcitement - Digging Deeper Into The Bitcoin Mine](http://techcitement.com/software/digging-deeper-into-the-bitcoin-mine/)
