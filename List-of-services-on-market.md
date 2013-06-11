@@ -63,6 +63,7 @@
 * [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
 * [Petr1fied - Crypto Blackjack](http://cryptoblackjack.kicks-ass.net/index.php?coin_type=10)
 * [CoinWin - PPCoin Simple Lottery](http://ppc.coinwin.net)
+* [fendlestick - Coin Gas Steam Codes](http://www.coingas.com)
 
 ### Charitable Organizations
 
