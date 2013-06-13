@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [13-JUN-2013 - Mercator Advisory Group - Alternative Currencies: Is There Staying Power?](http://www.researchandmarkets.com/research/s5f5c3/alternative)
 * [10-JUN-2013 - The Daily Dot - Beyond Bitcoin: A guide to the new digital currencies](http://www.dailydot.com/business/digital-currency-bitcoin-litecoin-ven-webmoney/)
 * [09-JUN-2013 - Tom's Hardware - All About Bitcoin Mining: Road To Riches Or Fool's Gold?](http://www.tomshardware.com/reviews/bitcoin-mining-make-money,3514-9.html)
 * [07-MAY-2013 - BTC Pedia - How To Mine PPCoin (PPC) With Your PC] (http://www.btcpedia.com/mine-ppcoin-with-pc/)
