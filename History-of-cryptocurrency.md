@@ -70,4 +70,5 @@ luckycoin           2013/05
 uscoin              2013/05
 dragoncoin          2013/05   zhaojundong
 memecoin            2013/05   muddafudda
+onecoin             2013/06   cre8r
 ```
