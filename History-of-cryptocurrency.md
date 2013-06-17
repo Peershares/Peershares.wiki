@@ -76,8 +76,8 @@ ezcoin               2013/05
 fastcoin     FST     2013/05
 megacoin     MEC     2013/05   kimoto
 infinitecoin         2013/06   fisheater
-stablecoin           2013/06   artos
 anoncoin             2013/06   meeh
+stablecoin           2013/06   artos
 realcoin             2013/06   dolfcao
 noirbits             2013/06   barwizi
 zenithcoin           2013/06   solracx
