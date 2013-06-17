@@ -46,32 +46,34 @@ freicoin     FRC     2012/12   maaku, jtimon
 ripple       XRP     2013/01   jed/OpenCoin
 novacoin     NVC     2013/02   Balthazar
 bytecoin     BTE     2013/04   bryanmills
-mincoin              2013/04
+mincoin      MNC     2013/04
 feathercoin  FTC     2013/04   bushstar
 smallchange          2013/04   lightenup
 chncoin      CNC     2013/05
 bitbar       BTB     2013/05
 yacoin       YAC     2013/05   pocopoco
-royalcoin            2013/05
-franko               2013/05   defaced
+royalcoin    RYC     2013/05
+franko       FRK     2013/05   defaced
 gamecoin             2013/05
 powercoin            2013/05   NWO
-elacoin              2013/05   Milkshake
-worldcoin            2013/05
-gldcoin              2013/05
-doubloons            2013/05   shakezula
+elacoin      ELC     2013/05   Milkshake
+worldcoin    WDC     2013/05
+gldcoin      GLD     2013/05
+doubloons    DBL     2013/05   shakezula
 sunrisecoin          2013/05   JohnDorien
 supercoin            2013/05
 bitgem               2013/05   mineral
-digitalcoin          2013/05   baritus
-nibble               2013/05   hyoshi
-phenixcoin           2013/05   JohnCar
-luckycoin            2013/05
+digitalcoin  DGC     2013/05   baritus
+nibble       NBL     2013/05   hyoshi
+phenixcoin   PXC     2013/05   JohnCar
+luckycoin    LKY     2013/05
 uscoin               2013/05
 dragoncoin           2013/05   zhaojundong
-memecoin             2013/05   muddafudda
+memecoin     MEM     2013/05   muddafudda
+hypercoin    HYC     2013/05   zacho56
 americancoin AMC     2013/05
-megacoin             2013/05   kimoto
+fastcoin     FST     2013/05
+megacoin     MEC     2013/05   kimoto
 anoncoin             2013/06   meeh
 realcoin             2013/06   dolfcao
 noirbits             2013/06   barwizi
