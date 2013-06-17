@@ -72,6 +72,7 @@ dragoncoin           2013/05   zhaojundong
 memecoin     MEM     2013/05   muddafudda
 hypercoin    HYC     2013/05   zacho56
 americancoin AMC     2013/05
+ezcoin               2013/05
 fastcoin     FST     2013/05
 megacoin     MEC     2013/05   kimoto
 anoncoin             2013/06   meeh
