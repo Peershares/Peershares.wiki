@@ -22,60 +22,61 @@ rpow        2004    Hal Finney       proof-of-work token money
 ```
 Timeline of Cryptocurrencies and Various Forks/Clones
 
-Name        Symbol  Release   Author            Innovations
------------------------------------------------------------------------------
-bitcoin     BTC     2009/01   satoshi           decentralized ledger currency
-namecoin    NMC     2011/04   vinced            decentralized dns
-multicoin           2011/06   sacarlson
-devcoin     DVC     2011/08   Unthinkingbit
-ixcoin      IXC     2011/08   Nasakioto
-solidcoin   SC      2011/08   CoinHunter
-geist geld  GG      2011/09   Lolcust
-tenebrix    TBX     2011/09   ArtForz, Lolcust  scrypt proof-of-work
-rucoin      RUC     2011/10
-fairbrix    FBX     2011/10   coblee
-litecoin    LTC     2011/10   coblee
-coiledcoin  CLC     2012/01   makomk
-liquidcoin  LQC     2012/01   Nicksasa
-timekoin            2012/06   knightmb
-bbqcoin             2012/07   Cubox
-ppcoin      PPC     2012/08   Sunny King        proof-of-stake
-qubic               2012/09   Come-from-Beyond
-terracoin   TRC     2012/10
-freicoin    FRC     2012/12   maaku, jtimon
-ripple      XRP     2013/01   jed/OpenCoin
-novacoin    NVC     2013/02   Balthazar
-bytecoin    BTE     2013/04   bryanmills
-mincoin             2013/04
-feathercoin FTC     2013/04   bushstar
-smallchange         2013/04   lightenup
-chncoin     CNC     2013/05
-bitbar      BTB     2013/05
-yacoin      YAC     2013/05   pocopoco
-royalcoin           2013/05
-franko              2013/05   defaced
-gamecoin            2013/05
-powercoin           2013/05   NWO
-elacoin             2013/05   Milkshake
-worldcoin           2013/05
-gldcoin             2013/05
-doubloons           2013/05   shakezula
-sunrisecoin         2013/05   JohnDorien
-supercoin           2013/05
-bitgem              2013/05   mineral
-digitalcoin         2013/05   baritus
-nibble              2013/05   hyoshi
-phenixcoin          2013/05   JohnCar
-luckycoin           2013/05
-uscoin              2013/05
-dragoncoin          2013/05   zhaojundong
-memecoin            2013/05   muddafudda
-megacoin            2013/05   kimoto
-anoncoin            2013/06   meeh
-realcoin            2013/06   dolfcao
-noirbits            2013/06   barwizi
-zenithcoin          2013/06   solracx
-argentum            2013/06   AlphaC
-onecoin             2013/06   cre8r
-emerald             2013/06   picasso
+Name         Symbol  Release   Author            Innovations
+------------------------------------------------------------------------------
+bitcoin      BTC     2009/01   satoshi           decentralized ledger currency
+namecoin     NMC     2011/04   vinced            decentralized dns
+multicoin            2011/06   sacarlson
+devcoin      DVC     2011/08   Unthinkingbit
+ixcoin       IXC     2011/08   Nasakioto
+solidcoin    SC      2011/08   CoinHunter
+geist geld   GG      2011/09   Lolcust
+tenebrix     TBX     2011/09   ArtForz, Lolcust  scrypt proof-of-work
+rucoin       RUC     2011/10
+fairbrix     FBX     2011/10   coblee
+litecoin     LTC     2011/10   coblee
+coiledcoin   CLC     2012/01   makomk
+liquidcoin   LQC     2012/01   Nicksasa
+timekoin             2012/06   knightmb
+bbqcoin              2012/07   Cubox
+ppcoin       PPC     2012/08   Sunny King        proof-of-stake
+qubic                2012/09   Come-from-Beyond
+terracoin    TRC     2012/10
+freicoin     FRC     2012/12   maaku, jtimon
+ripple       XRP     2013/01   jed/OpenCoin
+novacoin     NVC     2013/02   Balthazar
+bytecoin     BTE     2013/04   bryanmills
+mincoin              2013/04
+feathercoin  FTC     2013/04   bushstar
+smallchange          2013/04   lightenup
+chncoin      CNC     2013/05
+bitbar       BTB     2013/05
+yacoin       YAC     2013/05   pocopoco
+royalcoin            2013/05
+franko               2013/05   defaced
+gamecoin             2013/05
+powercoin            2013/05   NWO
+elacoin              2013/05   Milkshake
+worldcoin            2013/05
+gldcoin              2013/05
+doubloons            2013/05   shakezula
+sunrisecoin          2013/05   JohnDorien
+supercoin            2013/05
+bitgem               2013/05   mineral
+digitalcoin          2013/05   baritus
+nibble               2013/05   hyoshi
+phenixcoin           2013/05   JohnCar
+luckycoin            2013/05
+uscoin               2013/05
+dragoncoin           2013/05   zhaojundong
+memecoin             2013/05   muddafudda
+americancoin AMC     2013/05
+megacoin             2013/05   kimoto
+anoncoin             2013/06   meeh
+realcoin             2013/06   dolfcao
+noirbits             2013/06   barwizi
+zenithcoin           2013/06   solracx
+argentum             2013/06   AlphaC
+onecoin              2013/06   cre8r
+emerald              2013/06   picasso
 ```
