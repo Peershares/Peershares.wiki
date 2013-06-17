@@ -70,5 +70,12 @@ luckycoin           2013/05
 uscoin              2013/05
 dragoncoin          2013/05   zhaojundong
 memecoin            2013/05   muddafudda
+megacoin            2013/05   kimoto
+anoncoin            2013/06   meeh
+realcoin            2013/06   dolfcao
+noirbits            2013/06   barwizi
+zenithcoin          2013/06   solracx
+argentum            2013/06   AlphaC
 onecoin             2013/06   cre8r
+emerald             2013/06   picasso
 ```
