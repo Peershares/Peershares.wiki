@@ -3,6 +3,7 @@
 * [BTC-E Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex - Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
+* [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Mugen - CryptoCoin Exchange](https://cryptonit.net/exchange/1/4)
 * [neotrix - Crypto Trade](https://www.crypto-trade.com)
