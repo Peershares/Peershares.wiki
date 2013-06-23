@@ -56,7 +56,8 @@
 
 * [FuzzyBear - PPCoin Talk](http://ppcointalk.org/)
 * [bitcointalk altcoin subforum](https://bitcointalk.org/index.php?board=67.0)
-* [reddit ppcoin discussion](http://www.reddit.com/r/ppcoin)
+* [Reddit ppcoin discussion](http://www.reddit.com/r/ppcoin)
+* [cryptocointalk ppcoin subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
 
 ### Shops
 
