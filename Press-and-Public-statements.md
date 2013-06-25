@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [25-JUN-2013 - The Guardian - Bitcoin's successors: from Litecoin to Freicoin and onwards](http://www.guardian.co.uk/technology/2013/jun/25/bitcoin-successors-litecoin-freicoin)
 * [24-JUN-2013 - The Mises Circle - The Proof-of-Work Concept](http://themisescircle.org/blog/2013/06/24/the-proof-of-work-concept/)
 * [13-JUN-2013 - Mercator Advisory Group - Alternative Currencies: Is There Staying Power?](http://www.researchandmarkets.com/research/s5f5c3/alternative)
 * [10-JUN-2013 - The Daily Dot - Beyond Bitcoin: A guide to the new digital currencies](http://www.dailydot.com/business/digital-currency-bitcoin-litecoin-ven-webmoney/)
