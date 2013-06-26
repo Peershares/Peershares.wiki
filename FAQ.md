@@ -38,6 +38,6 @@ Since 0.2 release a 'moneysupply' stat is included in the `ppcoin getinfo` outpu
 
 ### How do I generate a vanity address containing some pattern like in a Bitcoin vanity address?
 
-`vanitygen -X 55 <pattern>`
-Once the key is generated you can use `ppcoind importprivkey <privkey>` to import it into your wallet.
+`vanitygen -X 55 <pattern>`  
+Once the key is generated you can use `ppcoind importprivkey <privkey>` to import it into your wallet.  
 *(courtesy of dreamwatcher)*
