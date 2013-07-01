@@ -59,7 +59,7 @@
 * [Reddit ppcoin discussion](http://www.reddit.com/r/ppcoin)
 * [cryptocointalk ppcoin subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
 
-### Shops
+### Shops, Retail Products and Services
 
 * [SpendPPC - Shopping Portal](http://spendppc.com/)
 * [SRoulette - SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC)
