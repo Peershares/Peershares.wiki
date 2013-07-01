@@ -67,6 +67,7 @@
 * [Petr1fied - Crypto Blackjack](http://cryptoblackjack.kicks-ass.net/index.php?coin_type=10)
 * [CoinWin - PPCoin Simple Lottery](http://ppc.coinwin.net)
 * [fendlestick - Coin Gas Steam Codes](http://www.coingas.com)
+* [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/)
 
 ### Charitable Organizations
 
