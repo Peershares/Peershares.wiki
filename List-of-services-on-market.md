@@ -2,11 +2,11 @@
 
 * [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
+* [Crypto-Trade](https://www.crypto-trade.com) by neotrix
+* [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
 * [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
-* [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
-* [Crypto-Trade](https://www.crypto-trade.com) by neotrix
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Launching soon)
 * [Toronto Bitcoin Exchange (CAD)](https://btcto.com/) (Under testing)
@@ -23,8 +23,8 @@
 
 ### Mining Pools
 
-* [Coinotron PPC Pool](http://coinotron.com/) by coinotron
 * [D7 Pool](http://ppcoin.d7.lt/) by chemicstry
+* [Coinotron PPC Pool](http://coinotron.com/) by coinotron
 * [TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/) by TheSeven
 * [Fixx PPCoin Pool](http://ppc.fixx.ru/) by Fixx
 * [Hynodeva Pool](https://hynodeva.com/) by hynodeva
