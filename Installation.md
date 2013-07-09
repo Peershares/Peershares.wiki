@@ -75,7 +75,7 @@ You have to set `rpcpassword` to something secure. If you run `ppcoind` without 
 
     ### Network-related settings
 
-    # Run on the test network instead of the production PPCoin network.
+    # Run on the test network instead of the production PPCoin network
     #testnet=0
 
     # Connect via a SOCKS4 proxy (default: none)
@@ -122,21 +122,21 @@ You have to set `rpcpassword` to something secure. If you run `ppcoind` without 
     #connect=69.164.218.197
     #connect=10.0.0.1:8333
 
-    # Maximum number of inbound+outbound connections.
+    # Maximum number of inbound+outbound connections
     #maxconnections=
 
 
-    ### JSON-RPC options (for controlling a running ppcoind process)
+    ### JSON-RPC options (for controlling a running PPCoin-Qt/ppcoind process)
 
-    # Server mode allows Qt to accept JSON-RPC commands
+    # Enable JSON-RPC commands with PPCoin-Qt
     #server=0
 
     # You must set rpcuser and rpcpassword to secure the JSON-RPC API
     #rpcuser=Ulysseys
     #rpcpassword=YourSuperGreatPasswordNumber_DO_NOT_USE_THIS_OR_YOU_WILL_GET_ROBBED_385593
 
-    # How many seconds PPCoin will wait for a complete RPC HTTP request.
-    # after the HTTP connection is established. 
+    # How many seconds PPCoin will wait for a complete RPC HTTP request
+    # after the HTTP connection is established.
     #rpctimeout=30
  
     # By default, only RPC connections from localhost are allowed.  Specify
@@ -167,16 +167,21 @@ You have to set `rpcpassword` to something secure. If you run `ppcoind` without 
     # Set gen=1 to attempt to generate PPCoins using built-in CPU mining
     #gen=0
  
-    # Use SSE instructions to try speeding up PPCoin generation with built-in CPU mining
+    # Use SSE instructions to try speeding up PPCoin generation
+    # with built-in CPU mining.
     #4way=1
 
-    # Pre-generate this many public/private key pairs, so wallet backups will be valid for
-    # both prior transactions and several dozen future transactions.
+    # Pre-generate this many public/private key pairs, so wallet backups will be
+    # valid for both prior transactions and several dozen future transactions.
     #keypool=100
  
     # Pay transaction fee amount per kilobyte. Default 0.01 (1 cent)
     # Minimum required 0.01 (1 cent)
     #paytxfee=0.01
+
+    # Reserve amount of PPCoins to not use in proof-of-stake
+    # (stake is withheld from spending for 520 blocks)
+    #reservebalance=0
 
 ## Mining
 
