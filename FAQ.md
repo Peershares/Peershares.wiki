@@ -22,7 +22,7 @@ As of our v0.2 centrally broadcasted checkpointing is no longer a critical part 
 
 After 30 days the network would start seeing proof-of-stake blocks. If you have balance `ppcoind` would automatically try to generate stake for you. If you find a stake the reward is 1 cent per coin-year consumed (can be roughly understood as 1% interest annually). The reward amount is added to your stake amount and is shown together in the 'stake' field of the `ppcoin getinfo` output.
 
-Because stake is withheld from spending for 520 blocks, if you need to keep your balance to spend soon we provide a configuration option 'reservebalance' to help you keep your balance from being used by stake. You can add a line 'reservebalance=10000' to ppcoin.conf and restart your `ppcoind`. This way `ppcoind` would try to keep your balance above 10 000 coins when generating stakes.
+Because stake is withheld from spending for 520 blocks, if you need to keep your balance to spend soon we provide a configuration option 'reservebalance' to help you keep your balance from being used by stake. You can add a line 'reservebalance=10000' to `[[ppcoin.conf|Installation#sample-ppcoin-configuration]]` and restart your `ppcoind`. This way `ppcoind` would try to keep your balance above 10 000 coins when generating stakes.
 
 ### Can I encrypt my wallet?
 
