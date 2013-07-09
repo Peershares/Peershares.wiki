@@ -34,6 +34,7 @@
 ### Explorers, Charts, Rankings and Tickers
 
 * [PPC Block Explorer](http://ppc.cryptocoinexplorer.com/) by Robert VanHazinga (dreamwatcher)
+* [PPCoin Block Chain Viewer](http://blockexplorer.ppcointalk.org/) by FuzzyBear
 * [PPC Charts](http://www.proofofstake.com/) by AndyRossy *(2013-07-04: down?)*
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
 * [Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining) by dust
