@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [15-JUL-2013 - CoinDesk - Bitcoin developer Jeff Garzik on altcoins, ASICs and bitcoin usability](http://www.coindesk.com/bitcoin-developer-jeff-garzik-on-altcoins-asics-and-bitcoin-usability/)
 * [26-JUN-2013 - Bitcoin Magazine - Coinsetter: Will a Better Virtual Currency Make Bitcoin Obsolete?](http://bitcoinmagazine.com/coinsetter-will-a-better-virtual-currency-make-bitcoin-obsolete/)
 * [25-JUN-2013 - The Guardian - Bitcoin's successors: from Litecoin to Freicoin and onwards](http://www.guardian.co.uk/technology/2013/jun/25/bitcoin-successors-litecoin-freicoin)
 * [24-JUN-2013 - The Mises Circle - The Proof-of-Work Concept](http://themisescircle.org/blog/2013/06/24/the-proof-of-work-concept/)
