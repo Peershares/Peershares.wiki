@@ -2,10 +2,10 @@
 
 * [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
-* [Crypto-Trade](https://www.crypto-trade.com) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
 * [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
+* [Crypto-Trade](https://www.crypto-trade.com/trade/ppc_btc) by neotrix
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Launching soon)
