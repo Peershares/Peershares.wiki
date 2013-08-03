@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [02-AUG-2013 - Coder Blog - Technical Basis of Digital Currencies](http://www.coderblog.de/technical-basis-of-digital-currencies/)
 * [29-JUL-2013 - Make Tech Easier - 4 Popular Bitcoin Alternatives and How They Compare to Bitcoin](http://www.maketecheasier.com/4-popular-bitcoin-alternatives/2013/07/29)
 * [15-JUL-2013 - CoinDesk - Bitcoin developer Jeff Garzik on altcoins, ASICs and bitcoin usability](http://www.coindesk.com/bitcoin-developer-jeff-garzik-on-altcoins-asics-and-bitcoin-usability/)
 * [26-JUN-2013 - Bitcoin Magazine - Coinsetter: Will a Better Virtual Currency Make Bitcoin Obsolete?](http://bitcoinmagazine.com/coinsetter-will-a-better-virtual-currency-make-bitcoin-obsolete/)
