@@ -6,7 +6,7 @@ PPCoin is a cryptocurrency project forked from [Bitcoin](https://en.wikipedia.or
 
 Stake or proof-of-stake is referring to the use of currency itself (ownership) to achieve certain goals. In PPCoin proof-of-stake is used to provide minting and transaction processing in place of proof-of-work. Please refer to our [design paper](http://www.ppcoin.org/static/ppcoin-paper.pdf) for details of this approach and our implementation.
 
-The 'stake' field in the `ppcoin getinfo` output shows the currency amount you've currently staked to protect the network. This amount is subject to the holding period of the 520 block maturity window before you can use it again (i.e. returns to your balance after 520 new blocks).
+The 'stake' field in the `ppcoin getinfo` output shows the currency amount you've currently staked to protect the network. This amount is subject to the holding period of the 520-block maturity window before you can use it again (i.e. returns to your balance after 520 new blocks).
 
 ### How is it energy efficient when there is still mining?
 
@@ -32,7 +32,7 @@ Yes. Encrypted wallet is supported but there is some difference from Bitcoin. If
 
 Unlike Bitcoin, PPCoin does not have a fixed money supply cap. This however does not mean that PPCoin is significantly more inflationary than Bitcoin. The minting design attempts to better mimick gold than Bitcoin does. Gold does not have a known money supply cap either, but we know it's reliably scarce. For many years annual inflation of gold is around 1-3%. In PPCoin there are two types of minting, proof-of-work and proof-of-stake. The proof-of-work minting rate is regulated by [Moore's Law](https://en.wikipedia.org/wiki/Moore's_law), which dictates that our ability in proof-of-work grows exponentially. We are aware that Moore's Law eventually has to end, but by that time inflation in PPCoin is likely already approaching gold's level. The proof-of-stake minting introduces at most 1% annual inflation. Meanwhile, PPCoin's transaction fees are destroyed to counterbalance these inflationary forces. So overall PPCoin's minting design is still a very low future-inflation design comparable to Bitcoin.
 
-There is a 2 billion coins max value in the source code, but that is only used for consistency checking and is not meant to be part of the minting design.
+There is a 2-billion coins max value in the source code, but that is only used for consistency checking and is not meant to be part of the minting design.
 
 Since 0.2 release a 'moneysupply' stat is included in the `ppcoin getinfo` output so everyone can see how many coins are in the market.
 
