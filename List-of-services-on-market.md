@@ -15,6 +15,7 @@
 
 ### Other Wallets and Payment Services
 
+* [Coin Payments](https://coinpayments.net/) by pr0d1gy
 * [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
 * [Reddit Cointip Bot for BitcoinTalk](https://bitcointalk.org/index.php?topic=201018.0) by cadmium
 * [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
