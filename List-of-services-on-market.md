@@ -13,9 +13,13 @@
 * [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
 * [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
 
-### Other Wallets and Payment Services
+### Payment Processors
 
 * [Coin Payments](https://coinpayments.net/) by pr0d1gy
+
+### Other Wallet and Financial Services
+
+* [Visa4Crypto Debit Card](http://www.visa4crypto.com/) by hendo420
 * [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
 * [Reddit Cointip Bot for BitcoinTalk](https://bitcointalk.org/index.php?topic=201018.0) by cadmium
 * [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
