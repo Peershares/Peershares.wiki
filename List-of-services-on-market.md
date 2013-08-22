@@ -1,11 +1,11 @@
 ### Exchanges and Converters
 
 * [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
-* [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=ppc)
+* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=ppc) [EUR](https://vircurex.com/welcome/index?base=eur&alt=ppc) [BTC](https://vircurex.com/welcome/index?base=btc&alt=ppc) [XPM](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
 * [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
-* [Crypto-Trade](https://www.crypto-trade.com/trade/ppc_btc) by neotrix
+* Crypto-Trade (USD) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Launching soon)
