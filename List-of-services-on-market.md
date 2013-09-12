@@ -8,7 +8,7 @@
 * [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
-* [Coin Market (USD)](http://coinmkt.com/) (Launching soon)
+* [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
 * [Toronto Bitcoin Exchange (CAD)](https://btcto.com/) (Under testing)
 * [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
 * [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
@@ -77,6 +77,7 @@
 
 ### Charitable Organizations
 
+* [Sean's Outpost](http://seansoutpost.com/donate/)
 * [Holy Angels Church - Chicago USA](http://holyangels.com/donate)
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/) *(2013-07-04: down?)*
 * [AnonBox - Anonymous](http://www.anonbox.tk/)
