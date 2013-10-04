@@ -14,6 +14,8 @@ The energy efficiency we refer to is long-term energy efficiency, as in the long
 
 Currently, proof-of-work remains the most practical way of providing initial minting of a cryptocurrency, so we decided to keep it as part of our hybrid design.
 
+From an environmental standpoint, PPCoin attempts to provide superior benefits over traditional currencies by entirely eliminating the need for conventional mining of the planet's limited natural resources. Overall, PPCoin aims to leave behind a smaller environmental footprint than would traditional "stores-of-value" such as gold & silver, all the while functioning to keep the same purpose & fundamental "save-haven" attributes.
+
 ### Why do you need central checkpointing?
 
 As of our v0.2 centrally broadcasted checkpointing is no longer a critical part of the protocol. It's main purpose now is to defend the network during the initial growth period and help ensure a smooth upgrade path if a critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level like Bitcoin as the PPCoin network matures.
