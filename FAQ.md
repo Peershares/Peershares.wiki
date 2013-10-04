@@ -14,7 +14,7 @@ The energy efficiency we refer to is long-term energy efficiency, as in the long
 
 Currently, proof-of-work remains the most practical way of providing initial minting of a cryptocurrency, so we decided to keep it as part of our hybrid design.
 
-From an environmental standpoint, PPCoin attempts to provide superior benefits over traditional currencies by entirely eliminating the need for conventional mining of the planet's limited natural resources. Overall, PPCoin aims to leave behind a smaller environmental footprint than would traditional "stores-of-value" such as gold & silver, all the while functioning to keep the same purpose & fundamental "save-haven" attributes.
+From an environmental standpoint, PPCoin attempts to provide superior benefits over traditional currencies by entirely eliminating the need for conventional mining of the planet's limited natural resources. Overall, PPCoin aims to leave behind a smaller environmental footprint than would traditional "stores-of-value" such as gold & silver, all the while functioning to keep the same purpose & fundamental "safe-haven" attributes.
 
 ### Why do you need central checkpointing?
 
