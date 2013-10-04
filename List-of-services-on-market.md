@@ -5,7 +5,7 @@
 * Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
-* [btcltc (CNY)](https://btcltc.com/?t=ppc_btc)
+* [btcltc](https://btcltc.com/)
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
@@ -41,8 +41,9 @@
 * [PPC Block Explorer](http://ppc.cryptocoinexplorer.com/) by Robert VanHazinga (dreamwatcher)
 * [PPCoin Block Chain Viewer](http://blockexplorer.ppcointalk.org/) by FuzzyBear
 * [PPCoin Hashrate,Difficulty, & Price Charts] (http://bitinfocharts.com/comparison/hashrate-ppc.html)
-* [PPC Charts](http://www.proofofstake.com/) by AndyRossy *(2013-07-04: down?)*
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
+* [BitInfo Charts](http://bitinfocharts.com/)
+* [PPC Charts](http://www.proofofstake.com/) by AndyRossy *(2013-07-04: down?)*
 * [Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining) by dust
 * [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
 * [CoinChoose Mining Comparison](http://www.coinchoose.com/) by sal002
