@@ -22,6 +22,8 @@ From an environmental standpoint, PPCoin attempts to provide superior benefits o
 
 As of our v0.2 centrally broadcasted checkpointing is no longer a critical part of the protocol. It's main purpose now is to defend the network during the initial growth period and help ensure a smooth upgrade path if a critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level like Bitcoin as the PPCoin network matures.
 
+The checkpoints are there as a security measure, it is nothing sinister. It's actually smart. If something terrible was to happen to we have the checkpoints there as backup.
+
 ### When can I start generating proof-of-stake blocks?
 
 After 30 days the network would start seeing proof-of-stake blocks. If you have balance `ppcoind` would automatically try to generate stake for you. If you find a stake the reward is 1 cent per coin-year consumed (can be roughly understood as 1% interest annually). The reward amount is added to your stake amount and is shown together in the 'stake' field of the `ppcoin getinfo` output.
