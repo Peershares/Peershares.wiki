@@ -2,6 +2,8 @@
 
 PPCoin is a cryptocurrency project forked from [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin) in which we aim to achieve energy efficiency and keep as much as possible of the original Bitcoin's preferable properties.
 
+Bitcoin's security relies on miners. As time goes on, Bitcoin will be forced to move transactions "off block-chain". If Bitcoin moves off block-chain, miners cannot be compensated for these transactions. If miners cannot be compensated, they won't mine. If miners don't mine, network security goes down as time goes on. As time goes on, Bitcoin becomes increasingly less secure and more risky to use as a safe-haven or way to save and store very large sums of money. Peercoin's design solves this problem.
+
 ### What's stake or proof-of-stake?
 
 Stake or proof-of-stake is referring to the use of currency itself (ownership) to achieve certain goals. In PPCoin proof-of-stake is used to provide minting and transaction processing in place of proof-of-work. Please refer to our [design paper](http://www.ppcoin.org/static/ppcoin-paper.pdf) for details of this approach and our implementation.
