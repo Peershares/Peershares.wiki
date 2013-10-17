@@ -2,7 +2,7 @@
 
 PPCoin is a cryptocurrency project forked from [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin) in which we aim to achieve energy efficiency and keep as much as possible of the original Bitcoin's preferable properties.
 
-Bitcoin's security relies on miners. As time goes on, Bitcoin will be forced to move transactions "off block-chain". If Bitcoin moves off block-chain, miners cannot be compensated for these transactions. If miners cannot be compensated, they won't mine. If miners don't mine, network security goes down as time goes on. As time goes on, Bitcoin becomes increasingly less secure and more risky to use as a safe-haven or way to save and store very large sums of money. Peercoin's design solves this problem.
+Bitcoin's security relies on miners. As time goes on, Bitcoin will be forced to move transactions "off block-chain". If Bitcoin moves off block-chain, miners cannot be compensated for these transactions. If miners cannot be compensated, they won't mine. If miners don't mine, network security goes down as time goes on. As time goes on, Bitcoin becomes increasingly less secure and more risky to use as a safe-haven or way to save and store very large sums of money. PPCoin's design solves this problem.
 
 ### What's stake or proof-of-stake?
 
@@ -40,7 +40,7 @@ Unlike Bitcoin, PPCoin does not have a fixed money supply cap. This however does
 
 There is a 2-billion coins max value in the source code, but that is only used for consistency checking and is not meant to be part of the minting design. 
 
-To be clear, the actual cap on the coin size is not pre-determined to be 2-billion; it could in fact, and is likely to end up being much lower. The actual cap is totally dependent on market interest and user adoption. Given that the network is now producing less than 300k coins per month, and less per month as each month goes by, we can easily see from the math the coin's money supply size is very unlikely to ever reach the 2 billion cap. At the current adoption rate, the math proves it will likely take hundreds of years to reach the 2 billion coin cap, if ever. Furthermore, the Peercoin transaction fee is fixed at 0.01 PPC for every transaction; however, the fee does not go to miner's income, but rather destroyed in order offset inflation. 
+To be clear, the actual cap on the coin size is not pre-determined to be 2-billion; it could in fact, and is likely to end up being much lower. The actual cap is totally dependent on market interest and user adoption. Given that the network is now producing less than 300k coins per month, and less per month as each month goes by, we can easily see from the math the coin's money supply size is very unlikely to ever reach the 2 billion cap. At the current adoption rate, the math proves it will likely take hundreds of years to reach the 2 billion coin cap, if ever. Furthermore, the PPCoin transaction fee is fixed at 0.01 PPC for every transaction; however, the fee does not go to miner's income, but rather destroyed in order offset inflation. 
 
 Since 0.2 release a 'moneysupply' stat is included in the `ppcoin getinfo` output so everyone can see how many coins are in the market.
 
