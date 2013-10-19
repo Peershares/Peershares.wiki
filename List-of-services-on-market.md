@@ -81,6 +81,7 @@
 
 * [Sean's Outpost](http://seansoutpost.com/donate/)
 * [Holy Angels Church - Chicago USA](http://holyangels.com/donate)
+* [The Church of St. John the Evangelist - Goshen New York USA](http://www.stjohnsgoshen.com/ppcoin)
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/) *(2013-07-04: down?)*
 * [AnonBox - Anonymous](http://www.anonbox.tk/)
 * [Voluntary Virtues - Michael Shanklin](http://voluntaryvirtues.com/)
