@@ -44,6 +44,22 @@ To be clear, the actual cap on the coin size is not pre-determined to be 2-billi
 
 Since 0.2 release a 'moneysupply' stat is included in the `ppcoin getinfo` output so everyone can see how many coins are in the market.
 
+Since Peercoin relies on user adoption, the following examples show what we might expect with PPCoin's Total Money Supply Curve:
+
+_Note: these are just projections, to illustrate the concept, actual money supply curve results may vary._
+![Estimated Money Supply Curve 1](http://i.imgur.com/6xIq7MV.png)
+
+Under this assumption, the graph illustrates that eventually, transaction fees could effectively offset all inflationary factors altogether.
+
+
+
+
+![Estimated Money Supply Curve 2](http://i.imgur.com/3mBzvIv.jpg)
+
+Under this assumption, the graph illustrates that eventually, transaction fees could effectively offset most of the inflationary factors, but not entirely eliminate them all. It projects a minimal amount, of no more than about 1% per year inflation.
+
+
+
 ### How do I generate a vanity address containing some pattern like in a Bitcoin vanity address?
 
 `vanitygen -X 55 <pattern>`  
