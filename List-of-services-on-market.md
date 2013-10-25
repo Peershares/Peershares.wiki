@@ -5,6 +5,7 @@
 * Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
+* [Vault of Satoshi](https://www.vaultofsatoshi.com/)
 * [btcltc](https://btcltc.com/)
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
