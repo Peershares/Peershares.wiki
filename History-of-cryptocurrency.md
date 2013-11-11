@@ -84,4 +84,5 @@ zenithcoin           2013/06   solracx
 argentum             2013/06   AlphaC
 onecoin              2013/06   cre8r
 emerald              2013/06   picasso
+betacoin             2013/10   betacoindev
 ```
