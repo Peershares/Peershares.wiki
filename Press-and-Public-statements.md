@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [18-NOV-2013 - GeoffTalk - Crytocurrencies and Hayek’s Competing Currencies Have Come to Life](http://geofftalk.com/?p=5595)
 * [27-SEP-2013 - 比特时代 (btc38) - 网友点评分析：虚拟货币“八大金刚”排座次](http://www.btc38.com/altcoin/general/285.html)
 * [26-AUG-2013 - Bitcoin Magazine - What Proof of Stake Is And Why It Matters](http://bitcoinmagazine.com/6528/what-proof-of-stake-is-and-why-it-matters/)
 * [23-AUG-2013 - Let's Talk Bitcoin - The Archetypes of Virtual Currency](http://letstalkbitcoin.com/the-archetypes-of-virtual-currency/)
