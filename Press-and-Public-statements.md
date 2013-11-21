@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [20-NOV-2013 - WSJ - Fastcoin? Peercoin? Bitcoin Opens Door to New Currencies](http://live.wsj.com/video/fastcoin-peercoin-bitcoin-opens-door-to-new-currencies/F7798154-510D-4AF5-AC92-BE43F9289F56.html)
 * [20-NOV-2013 - Forbes - So What's So Special About Bitcoin?](http://www.forbes.com/sites/karlwhelan/2013/11/20/so-whats-so-special-about-bitcoin-2/)
 * [19-NOV-2013 - CNBC - Who needs bitcoin? Check out these virtual currency alternatives](http://www.cnbc.com/id/101189988/)
 * [18-NOV-2013 - GeoffTalk - Crytocurrencies and Hayek’s Competing Currencies Have Come to Life](http://geofftalk.com/?p=5595)
