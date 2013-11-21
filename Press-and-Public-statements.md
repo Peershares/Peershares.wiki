@@ -4,6 +4,7 @@
 
 ### Press Mentions
 * [20-NOV-2013 - Forbes - So What's So Special About Bitcoin?](http://www.forbes.com/sites/karlwhelan/2013/11/20/so-whats-so-special-about-bitcoin-2/)
+* [19-NOV-2013 - CNBC - Who needs bitcoin? Check out these virtual currency alternatives](http://www.cnbc.com/id/101189988/)
 * [18-NOV-2013 - GeoffTalk - Crytocurrencies and Hayek’s Competing Currencies Have Come to Life](http://geofftalk.com/?p=5595)
 * [27-SEP-2013 - 比特时代 (btc38) - 网友点评分析：虚拟货币“八大金刚”排座次](http://www.btc38.com/altcoin/general/285.html)
 * [26-AUG-2013 - Bitcoin Magazine - What Proof of Stake Is And Why It Matters](http://bitcoinmagazine.com/6528/what-proof-of-stake-is-and-why-it-matters/)
