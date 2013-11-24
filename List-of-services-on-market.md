@@ -82,7 +82,7 @@
 * [http://www.crypto4games.com/](http://www.crypto4games.com/) Buy games for PPC
 * [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
 * [http://btcpipeshop.com/](http://btcpipeshop.com/) Buy pipes(smoking) for PPC,BTC...
-
+* [http://wrol.info/](http://wrol.info/) Survival gear shop
 ### Charitable Organizations
 
 * [Sean's Outpost](http://seansoutpost.com/donate/) Feed the hungry with PPC
