@@ -83,6 +83,9 @@
 * [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
 * [http://btcpipeshop.com/](http://btcpipeshop.com/) Buy pipes(smoking) for PPC,BTC...
 * [http://wrol.info/](http://wrol.info/) Survival gear shop
+* [http://jaysjerkyandgoodies.com/](http://jaysjerkyandgoodies.com/)Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin.
+* [http://www.beesbros.com](http://www.beesbros.com) Honey and Honey Products(Toffees, roasted almonds, lotion, etc..) - To arrange payment by Peercoin email at BeesbrothersLTC@gmail.com
+
 ### Charitable Organizations
 
 * [Sean's Outpost](http://seansoutpost.com/donate/) Feed the hungry with PPC
