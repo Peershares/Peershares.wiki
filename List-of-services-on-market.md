@@ -70,21 +70,35 @@
 
 ### Shops, Retail Products and Services
 
-* [SpendPPC - Shopping Portal](http://spendppc.com/) *(2013-07-04: down?)*
+Gambling
+
 * [SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC) by SRoulette
-* [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
-* [Crypto Blackjack](http://cryptoblackjack.kicks-ass.net/index.php?coin_type=10) by Petr1fied
+* [SpendPPC - Shopping Portal](http://spendppc.com/) *(2013-07-04: down?)*
 * [CoinWin - PPCoin Simple Lottery](http://ppc.coinwin.net)
-* [Coin Gas Steam Codes](http://www.coingas.com) by fendlestick
-* [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/)
+* [Crypto Blackjack](http://cryptoblackjack.kicks-ass.net/index.php?coin_type=10) by Petr1fied
+
+Physical Goods and Games(including steam codes)
+
 * [Visa4Crypto Debit Card](http://www.visa4crypto.com/) by hendo420
-* [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
+* [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
+* [Coin Gas Steam Codes](http://www.coingas.com) by fendlestick
 * [http://www.crypto4games.com/](http://www.crypto4games.com/) Buy games for PPC
-* [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
 * [http://btcpipeshop.com/](http://btcpipeshop.com/) Buy pipes(smoking) for PPC,BTC...
 * [http://wrol.info/](http://wrol.info/) Survival gear shop
-* [http://jaysjerkyandgoodies.com/](http://jaysjerkyandgoodies.com/)Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin.
 * [http://www.beesbros.com](http://www.beesbros.com) Honey and Honey Products(Toffees, roasted almonds, lotion, etc..) - To arrange payment by Peercoin email at BeesbrothersLTC@gmail.com
+* [http://jaysjerkyandgoodies.com/](http://jaysjerkyandgoodies.com/)Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin.
+
+
+Digital Services
+
+* [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/)
+* [CrownCloud.net - Virtual Private Server and online Hosting](http://crowncloud.net/)
+
+Payment Processors
+
+* [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
+* [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
+
 
 ### Charitable Organizations
 
