@@ -90,6 +90,7 @@ Digital Services
 
 * [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/)
 * [CrownCloud.net - Virtual Private Server and online Hosting](http://crowncloud.net/)
+* [Cinipac.com- Offshore Anonymous German website provides Virtual Private Networks, Virtual Private Servers, Domains, Online Hosting, and Dedicated servers](http://www.cinipac.com/)
 
 Payment Processors
 
