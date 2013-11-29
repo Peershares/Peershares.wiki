@@ -55,9 +55,6 @@
 * [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
 * [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
 
-### Payment Processors
-
-* [Coin Payments](https://coinpayments.net/) by pr0d1gy
 
 ### Other Wallet and Financial Services
 
@@ -98,6 +95,7 @@ Payment Processors
 
 * [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
 * [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
+* [Coin Payments](https://coinpayments.net/) by pr0d1gy
 
 
 ### Charitable Organizations
