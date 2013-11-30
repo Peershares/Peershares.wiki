@@ -119,4 +119,4 @@ Payment Processors
 ### Dead/Inactive Links
 * [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
 
-* Peercoin.org - domain is victim to cyber-squatting. Official website is Peercoin.net
+* Peercoin.com - domain is victim to cyber-squatting. Official website is Peercoin.net
