@@ -8,6 +8,32 @@
 * [Vuxil's PPC Pool](http://vuxilspool.com/) by Vuxil *(2013-07-04: down?)*
 * [vPool](http://ppc.vpool.us/)
 
+
+### Exchanges and Converters
+
+* [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
+* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=ppc) [EUR](https://vircurex.com/welcome/index?base=eur&alt=ppc) [BTC](https://vircurex.com/welcome/index?base=btc&alt=ppc) [XPM](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
+* Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
+* [Cryptsy](https://www.cryptsy.com/markets/view/28)
+* [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
+* [Vault of Satoshi - A new US/Canadian exchange](https://www.vaultofsatoshi.com/)
+* [btcltc](https://btcltc.com/)
+* [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
+* [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
+* [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
+* [Toronto Bitcoin Exchange (CAD)](https://btcto.com/) (Under testing)
+* [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
+
+
+### Other Wallet and Financial Services
+
+* [Reddit Cointip Bot for BitcoinTalk](https://bitcointalk.org/index.php?topic=201018.0) by cadmium
+* [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
+* [DudeAmI's Escrow/Exchange](http://escrow.dudeami.com/) by dudeami *(2013-07-04: down?)*
+* [Koolio Escrow](http://koolioescrow.com/) by The Koolio
+
+
+
 ### Explorers, Charts, Rankings and Tickers
 
 * [PPC Block Explorer](http://ppc.cryptocoinexplorer.com/) by Robert VanHazinga (dreamwatcher)
@@ -39,31 +65,6 @@
 * [Reddit /r/PPCoin](http://www.reddit.com/r/ppcoin)
 * [CryptoCoinTalk PPCoin subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
 
-### Exchanges and Converters
-
-* [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
-* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=ppc) [EUR](https://vircurex.com/welcome/index?base=eur&alt=ppc) [BTC](https://vircurex.com/welcome/index?base=btc&alt=ppc) [XPM](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
-* Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
-* [Cryptsy](https://www.cryptsy.com/markets/view/28)
-* [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
-* [Vault of Satoshi](https://www.vaultofsatoshi.com/)
-* [btcltc](https://btcltc.com/)
-* [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/1/4) by mugen
-* [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
-* [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
-* [Toronto Bitcoin Exchange (CAD)](https://btcto.com/) (Under testing)
-* [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
-* [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
-
-
-### Other Wallet and Financial Services
-
-* [Reddit Cointip Bot for BitcoinTalk](https://bitcointalk.org/index.php?topic=201018.0) by cadmium
-* [Reddit ALTcointip Bot](http://www.reddit.com/r/ALTcointip/wiki/)
-* [DudeAmI's Escrow/Exchange](http://escrow.dudeami.com/) by dudeami *(2013-07-04: down?)*
-* [Koolio Escrow](http://koolioescrow.com/) by The Koolio
-
-
 
 ### Shops, Retail Products and Services
 
@@ -92,11 +93,14 @@ Digital Services
 * [CrownCloud.net - Virtual Private Server and online Hosting](http://crowncloud.net/)
 * [Cinipac.com- Offshore Anonymous German website provides Virtual Private Networks, Virtual Private Servers, Domains, Online Hosting, and Dedicated servers](http://www.cinipac.com/)
 
+Other Services
+
+* [Sierra Permaculture Design - consulting, project management, & Design (they created the peercoin accepted here button)](http://sierrapermaculture.com)
+
 Payment Processors
 
 * [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
-* [https://coinpayments.net/](https://coinpayments.net/) Peercoin checkout system akin to paypal
-* [Coin Payments](https://coinpayments.net/) by pr0d1gy
+* [Coin Payments](https://coinpayments.net/) Peercoin checkout system akin to paypal by pr0d1gy
 
 
 ### Charitable Organizations
@@ -107,3 +111,10 @@ Payment Processors
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/) *(2013-07-04: down?)*
 * [AnonBox - Anonymous](http://www.anonbox.tk/)
 * [Voluntary Virtues - Michael Shanklin](http://voluntaryvirtues.com/)
+
+### Misc resources
+
+* [Peercoin website Buttons - Peercoin accepted here/Tips Welcomed/Learn More/etc...](http://racko.net/?page_id=52) by agorobits of Sierra Permaculture Design
+
+### Dead/Inactive Links
+* [BuyPPCoin.org](http://www.buyppcoin.org/) (Easy way to buy PPCoins using Amazon gift cards or PayPal) *(2013-07-04: redirects to [peercoin.com](http://peercoin.com/))*
