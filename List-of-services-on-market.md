@@ -86,6 +86,7 @@ Physical Goods and Games(including steam codes)
 * [http://www.beesbros.com](http://www.beesbros.com) Honey and Honey Products(Toffees, roasted almonds, lotion, etc..) - To arrange payment by Peercoin email at BeesbrothersLTC@gmail.com
 * [http://jaysjerkyandgoodies.com/](http://jaysjerkyandgoodies.com/)Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin.
 * [All Things Luxury - British Columbia based discount fashion jewelry and luxury goods business ](http://www.allthingsluxury.biz/Pay-With-AltCoins.html)
+* [Distinguished Imports - Online home goods retailer focused on old-world quality and craftsmanship.](https://distinguishedimports.com/shop/)
 
 
 Digital Services
