@@ -14,7 +14,7 @@
 * Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
-* [Vault of Satoshi - A new US/Canadian exchange](https://www.vaultofsatoshi.com/)
+* [Vault of Satoshi](https://www.vaultofsatoshi.com/) - A new US/Canadian exchange
 * [Cryptonit CryptoCoin Exchange](https://cryptonit.net/exchange/btc/ppc) by mugen
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
@@ -31,16 +31,16 @@
 * [PPCoin Block Chain Viewer](http://blockexplorer.ppcointalk.org/) by FuzzyBear
 * [PPCoin Hashrate,Difficulty, & Price Charts] (http://bitinfocharts.com/comparison/hashrate-ppc.html)
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
-* [BitInfo Charts](http://bitinfocharts.com/)
-* [Dustcoin Mining Info and Market Cap Ranking](http://dustcoin.com/mining) by dust
-* [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
-* [CoinChoose Mining Comparison](http://www.coinchoose.com/) by sal002
+* [BitInfoCharts](http://bitinfocharts.com/)
+* [Dustcoin](http://dustcoin.com/mining) by dust - Mining Info and Market Cap Ranking
+* [Coin Market Cap](http://coinmarketcap.com/) by Gliss - Cryptocurrency Market Capitalizations
+* [CoinChoose](http://www.coinchoose.com/) by sal002 - Mining Comparison
 * [Crypto Meter](http://cryptometer.org/) by canoe
-* [Crypto Track Portfolio Manager](http://cryptotrack.com)
-* [Biticker for Chrome](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl) by Tritonio
-* [Tiny PPC Ticker for Chrome](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh) by Mahn
-* [PPCoin Ticker for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/) by asmartgoat
-* [CCTicker for iPhone](https://itunes.apple.com/us/app/ccticker/id636162322) by Simon De Schutter (SimonDS)
+* [Crypto Track](http://cryptotrack.com) - Portfolio Manager
+* [Biticker](https://chrome.google.com/webstore/detail/biticker/fblekdojabihjdhndhmloalbcnnejddl) by Tritonio - for Chrome
+* [Tiny PPC Ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh) by Mahn - for Chrome
+* [PPCoin Ticker](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/) by asmartgoat - for Firefox
+* [CCTicker](https://itunes.apple.com/us/app/ccticker/id636162322) by Simon De Schutter (SimonDS) - for iPhone
 
 ### Faucets (Free Peercoins)
 
@@ -48,54 +48,53 @@
 
 ### Forums
 
-* [PeercoinTalk](http://www.peercointalk.org/) by FuzzyBear
-* [BitcoinTalk altcoin subforum](https://bitcointalk.org/index.php?board=67.0)
+* [PeercoinTalk](http://www.peercointalk.org/) by FuzzyBear - Official Peercoin Forum
+* [BitcoinTalk Altcoin Subforum](https://bitcointalk.org/index.php?board=67.0)
 * [Reddit /r/PPCoin](http://www.reddit.com/r/ppcoin)
-* [CryptoCoinTalk PPCoin subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
+* [CryptoCoinTalk PPCoin Subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
 
 
 ### Shops, Retail Products and Services
 
 Gambling
 
-* [SatoshiRoulette - recreational gambling](http://satoshiroulette.com/jackpot-dice.php?mode=PPC) by SRoulette
+* [SatoshiRoulette](http://satoshiroulette.com/jackpot-dice.php?mode=PPC) by SRoulette - Recreational gambling
 
 Physical Goods and Games(including steam codes)
 
-* [Direct Voltage - Solar power generators and alternative energy equipment](http://DirectVoltage.com)
+* [Direct Voltage](http://DirectVoltage.com) - Solar power generators and alternative energy equipment
 * [Coin Gas Steam Codes](http://www.coingas.com) by fendlestick
-* [http://btcpipeshop.com/](http://btcpipeshop.com/) Buy pipes(smoking) for PPC,BTC...
-* [http://wrol.info/](http://wrol.info/) Survival gear shop
-* [http://www.beesbros.com](http://www.beesbros.com) Honey and Honey Products(Toffees, roasted almonds, lotion, etc..) - To arrange payment by Peercoin email at BeesbrothersLTC@gmail.com
-* [http://jaysjerkyandgoodies.com/](http://jaysjerkyandgoodies.com/)Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin.
-* [All Things Luxury - British Columbia based discount fashion jewelry and luxury goods business ](http://www.allthingsluxury.biz/Pay-With-AltCoins.html)
-* [Distinguished Imports - Online home goods retailer focused on old-world quality and craftsmanship.](https://distinguishedimports.com/shop/)
+* [BTC Pipe Shop](http://btcpipeshop.com/) - Buy pipes(smoking) for PPC,BTC...
+* [Without Rule of Law](http://wrol.info/) - Survival gear shop
+* [Bees Brothers](http://www.beesbros.com) - Honey and Honey Products (Toffees, roasted almonds, lotion, etc..) - To pay using Peercoin email BeesbrothersLTC@gmail.com
+* [Jays Jerky and Goodies](http://jaysjerkyandgoodies.com/) - Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin
+* [All Things Luxury](http://www.allthingsluxury.biz/Pay-With-AltCoins.html) - British Columbia based discount fashion jewelry and luxury goods business
+* [Distinguished Imports](https://distinguishedimports.com/shop/) - Online home goods retailer focused on old-world quality and craftsmanship
 
 Digital Services
 
-* [CrownCloud.net - Virtual Private Server and online Hosting](http://crowncloud.net/)
-* [Cinipac.com- Offshore Anonymous German website provides Virtual Private Networks, Virtual Private Servers, Domains, Online Hosting, and Dedicated servers](http://www.cinipac.com/)
+* [CrownCloud](http://crowncloud.net/) - Virtual Private Server and online Hosting
+* [CINIPAC](http://www.cinipac.com/) - Offshore Anonymous German website provides Virtual Private Networks, Virtual Private Servers, Domains, Online Hosting, and Dedicated servers
 
 Other Services
 
-* [Sierra Permaculture Design - consulting, project management, & Design (they created the peercoin accepted here button)](http://sierrapermaculture.com)
+* [Sierra Permaculture Design](http://sierrapermaculture.com) - consulting, project management, & Design (they created the peercoin accepted here button)
 
 Payment Processors
 
 * [Cryptocoin Send](http://www.cryptocoinsend.com/) by Christian Eisenberg (xchrix)
-* [Coin Payments](https://coinpayments.net/) Peercoin checkout system akin to paypal by pr0d1gy
-
+* [Coin Payments](https://coinpayments.net/) - Peercoin checkout system akin to Paypal by pr0d1gy
 
 ### Charitable Organizations
 
-* [Sean's Outpost](http://seansoutpost.com/donate/) Feed the hungry with PPC
-* [Holy Angels Church - Chicago USA](http://holyangels.com/donate)
-* [The Church of St. John the Evangelist - Goshen New York USA](http://www.stjohnsgoshen.com/ppcoin)
-* [Voluntary Virtues - Michael Shanklin](http://voluntaryvirtues.com/)
+* [Sean's Outpost](http://seansoutpost.com/donate/) - Feed the hungry with PPC
+* [Holy Angels Church](http://holyangels.com/donate) - Chicago USA
+* [The Church of St. John the Evangelist](http://www.stjohnsgoshen.com/ppcoin) - Goshen New York USA
+* [Voluntary Virtues](http://voluntaryvirtues.com/) - Michael Shanklin
 
 ### Misc resources
 
-* [Peercoin website Buttons - Peercoin accepted here/Tips Welcomed/Learn More/etc...](http://racko.net/?page_id=52) by agorobits of Sierra Permaculture Design
+* [Peercoin website Buttons](http://racko.net/?page_id=52) by agorobits of Sierra Permaculture Design - Peercoin accepted here/Tips Welcomed/Learn More/etc...
 
 ### Dead/Inactive Links
 * Peercoin.com - domain is victim to cyber-squatting. Official website is Peercoin.net
@@ -115,4 +114,4 @@ Payment Processors
 * [http://www.crypto4games.com/](http://www.crypto4games.com/) Buy games for PPC *(2013-12-22 : Site not functional)*
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/) *(2013-07-04: down?)*
 * [AnonBox - Anonymous](http://www.anonbox.tk/) *(2013-12-22: down)*
-* [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/) (2013-12-22: down?)
+* [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/) *(2013-12-22: down?)*
