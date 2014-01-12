@@ -70,6 +70,7 @@ Physical Goods and Games(including steam codes)
 * [Jays Jerky and Goodies](http://jaysjerkyandgoodies.com/) - Natural Buffalo Jerky, Beef Jerky, Seasonings and Herbs and Homemade Satin Fudge for Peercoin
 * [All Things Luxury](http://www.allthingsluxury.biz/Pay-With-AltCoins.html) - British Columbia based discount fashion jewelry and luxury goods business
 * [Distinguished Imports](https://distinguishedimports.com/shop/) - Online home goods retailer focused on old-world quality and craftsmanship
+* [BitElectronics](http://bitelectronics.net/) - Consumer electronics & PC part shop. Worldwide shipping
 
 Digital Services
 
