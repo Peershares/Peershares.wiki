@@ -2,10 +2,10 @@
 
 * [D7 Pool](http://ppcoin.d7.lt/) by chemicstry
 * [Fixx PPCoin Pool](http://ppc.fixx.ru/) by Fixx
-* [vPool](http://ppc.vpool.us/)
 * [Coinotron PPC Pool](http://coinotron.com/) by coinotron
 * [Ecoining Peercoin Pool](http://peercoin.ecoining.com/)
-* [Hynodeva Pool](https://hynodeva.com/) by hynodeva (Supposed to be back 2013-12-07)
+* [vPool](http://ppc.vpool.us/) *(2014-01-21 : 0 miners for past 2 months)*
+* [Hynodeva Pool](https://hynodeva.com/) by hynodeva *(Supposed to be back 2013-12-07)*
 
 
 ### Exchanges and Converters
