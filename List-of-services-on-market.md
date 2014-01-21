@@ -2,10 +2,11 @@
 
 * [D7 Pool](http://ppcoin.d7.lt/) by chemicstry
 * [Fixx PPCoin Pool](http://ppc.fixx.ru/) by Fixx
-* [TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/) by TheSeven
 * [vPool](http://ppc.vpool.us/)
+* [Coinotron PPC Pool](http://coinotron.com/) by coinotron
+* [Ecoining Peercoin Pool](http://peercoin.ecoining.com/)
 * [Hynodeva Pool](https://hynodeva.com/) by hynodeva (Supposed to be back 2013-12-07)
-* [Coinotron PPC Pool](http://coinotron.com/) by coinotron (Closed Temporarily - 2013-12-01)
+
 
 ### Exchanges and Converters
 
@@ -116,3 +117,4 @@ Payment Processors
 * [AnonPaste - Anonymous & PLF](http://www.anonpaste.me/) *(2013-07-04: down?)*
 * [AnonBox - Anonymous](http://www.anonbox.tk/) *(2013-12-22: down)*
 * [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/) *(2013-12-22: down?)*
+* [TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/) by TheSeven *(2014-01-18: Pool shutdown)*
