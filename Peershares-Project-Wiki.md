@@ -12,6 +12,12 @@
 1. [[Phase 3]] - _NEEDS HIGH-LEVEL DESCRIPTION / OVERVIEW_
 1. [[Phase 4]] - _NEEDS HIGH-LEVEL DESCRIPTION / OVERVIEW_
 
+#### Peercoin (Core) Testing
+1. [[Official, version 0.3.0]]
+1. [[Official, version 0.3.1]]
+1. [[Community, version 0.3.2]]
+1. [[Community, version 0.3.3]]
+1. [[Official, version 0.4.0]]
 
 #### Quality Assurance
 1. [[Test Cases]] _(link to TestRail)_
