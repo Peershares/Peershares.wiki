@@ -5,9 +5,12 @@
 * Switch from a pure proof-of-work scheme to pure proof-of-stake at block > 400
 * Proof of stake distribution equal to (TBA)
 
+## Business Use Cases / User Stories
+TBA
+
 ## Dependencies
-TBD
+TBA
 
 ## Test Cases
-TBD
+TBA
 
