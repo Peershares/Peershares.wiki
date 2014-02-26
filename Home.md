@@ -1,6 +1,6 @@
 ### Peershares Development
 
-#### Development Environments
+#### Development Environment Configurations
 1. [[Linux]]
 1. [[OS X]]
 1. [[Windows]]
