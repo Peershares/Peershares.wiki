@@ -1,6 +1,9 @@
+```
+PLEASE NOTE: THESE REQUIREMENTS ARE CURRENTLY IN DRAFT FORM AND UNTIL THEY HAVE BEEN FORMALLY PUBLISHED, WILL NOT BE CONSIDERED VALID CRITERIA FOR A BOUNTY PAYOUT. Publication of these requirements for acceptance is scheduled for the first half of March, 2014, but is subject to change.
+```
 ### Basic Implementation
 
-Extension of [bitfreak!'s bounty](https://bitcointalk.org/index.php?topic=371601.msg3970918#msg3970918)
+_Extension of [bitfreak!'s bounty](https://bitcointalk.org/index.php?topic=371601.msg3970918#msg3970918)_
 
 In order to receive this bounty you must submit a working implementation of the mini-blockchain scheme, and optionally it may include a graphical GUI. The implementation should include all of the 3 core components in order to prove that the mini-blockchain scheme does what we say it does but the implementation doesn't have to include any of the extra features described in the bonus bounties. The implementation should abide by the following specifications:
 
