@@ -1,7 +1,7 @@
-```
-PLEASE NOTE: THESE REQUIREMENTS ARE CURRENTLY IN DRAFT FORM AND UNTIL THEY HAVE BEEN FORMALLY PUBLISHED, WILL NOT BE CONSIDERED VALID CRITERIA FOR A BOUNTY PAYOUT. Publication of these requirements for acceptance is scheduled for the first half of March, 2014, but is subject to change.
-```
-### Basic Implementation
+
+> PLEASE NOTE: THESE REQUIREMENTS ARE CURRENTLY IN DRAFT FORM AND UNTIL THEY HAVE BEEN FORMALLY PUBLISHED, WILL NOT BE CONSIDERED VALID CRITERIA FOR A BOUNTY PAYOUT. Publication of these requirements for acceptance is scheduled for the first half of March, 2014, but is subject to change.
+
+## Basic Implementation
 
 _Extension of [bitfreak!'s bounty](https://bitcointalk.org/index.php?topic=371601.msg3970918#msg3970918)_
 
@@ -22,7 +22,7 @@ You may earn a bonus reward by adding support for [secure 0-confirmation transac
 * Default withdrawal limit should be unlimited
 * Withdrawal limit update delay should be at least an hour
 
-### Implementation Specifications Not Applicable to the Peershares Project
+## Implementation Specifications Not Applicable to the Peershares Project
 
 Some of the original payout criteria do not appear to be valuable to Peershares requirements for the mini block chain. If I've made assumptions incorrectly here, please let me know.
 
@@ -30,7 +30,7 @@ Some of the original payout criteria do not appear to be valuable to Peershares 
 * Max block size of 1 to 5 MB unless using dynamic system _(Need confirmation, the smaller number of Peershares transactions in a given block should not be concerned with this requirement, at least for the mid-term)
 * [Quantum-Safe](http://bitcoinmagazine.com/6021/bitcoin-is-not-quantum-safe-and-how-we-can-fix/) Signature Scheme _(Need confirmation, it is not expected that Peershare's primarily-PoS network scheme would not be affected by advances in computing power)
 
-### Possible Requirements Specific to Peershares' Implementation For Follow-up
+## Possible Requirements Specific to Peershares' Implementation For Follow-up
 
 * Period of time before the mini block chain is "pruned" equal or greater than the time between dividend payments?
 * Evaluate potential attack vectors with regards to the differences of Proof-of-Work vs. Proof-of-Stake that could occur due to block pruning
