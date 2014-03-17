@@ -23,7 +23,7 @@ $ cd ~/
 ### Clone the [Peershares Github Repository](https://github.com/Peershares/Peershares)
 
 ```
-$ git clone git@github.com:Peershares/Peershares.git
+$ git clone https://github.com/Peershares/Peershares.git
 ```
 
 > Note: If you run into an public key error while attempting to clone the repository, [follow these steps to set up a valid RSA keypair](https://help.github.com/articles/generating-ssh-keys). If you use Github, you can then add that pair to your account, for easier access in the future.
