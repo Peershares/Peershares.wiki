@@ -88,13 +88,22 @@ Edit the following lines ...
 
     static const uint256 hashGenesisBlockTestNet ("0x00000053229d58cdda911f4188240d4843f6bca1d8978d3349d87c38976463dd");
 
+**[Main.cpp:L2231](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2231)** - Change the value for _nNonceGenesis_ to the new nNonce value from debug.log:
 
-L23: Put genesis hash value from *testnet* debug.log here, after the 0x: hashGenesisBlockOfficial("0x	");
-L2231: Change nNonceGenesis=0 to nNonce value from real-net debug.log
-L2237: Change nNonceGenesis=0 to nNonce value from *testnet* debug.log
-L2281: Put merkle root value from real-net debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	"))
-L2283: Put merkle root value from *testnet* debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	")) 
-```
+    unsigned int nNonceGenesis=236800;
+
+**[Main.cpp:L2237](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2237)** - Change the value for _nNonceGenesis_ to the new nNonce value from the TestNet debug.log:
+
+    unsigned int nNonceGenesis=236800;
+
+**[Main.cpp:L2281](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2281)** - Change the value for _block.hashMerkleRoot == uint256_, to the new merkle root hash value from debug.log. Paste the value in-between the quotation marks, after the leading _0x_ :
+
+    assert(block.hashMerkleRoot == uint256("0xf0e9ac2cef9820c036e397c738ae5cea91df3724f5418eb6a7450350f2702278"));
+
+**[Main.cpp:L2283](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2283)** - Change the value for _block.hashMerkleRoot == uint256_, to the new merkle root hash value from TestNet debug.log. Paste the value in-between the quotation marks, after the leading _0x_ :
+
+    assert(block.hashMerkleRoot == uint256("0xf0e9ac2cef9820c036e397c738ae5cea91df3724f5418eb6a7450350f2702278"));
+
 Save and exit main.cpp
 
 ```
