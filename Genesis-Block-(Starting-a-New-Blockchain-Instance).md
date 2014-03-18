@@ -33,7 +33,7 @@ $ (text editor) main.cpp
 ```
 Be sure to turn on line numbering in your text editor. Edit the following lines ...
 
-**[Main.cpp:L2229](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2229)** - Change the value for the constant, _pszTimestamp_, to something unique, up to ~100 characters (Note: Technically, the limit is 100 bits in length, but that should be close to 100 characters):
+**[Main.cpp:L2229](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2229)** - Change the value for the constant, _pszTimestamp_, to something unique, up to 91 characters:
 
     const char* pszTimestamp = "YOUR CUSTOM, VERIFIABLE TIMESTAMP GOES HERE";
 
