@@ -107,11 +107,21 @@ L23: Put genesis hash value from *testnet* debug.log here, after the 0x: hashGen
 L2231: Change nNonceGenesis=0 to nNonce value from real-net debug.log
 L2237: Change nNonceGenesis=0 to nNonce value from *testnet* debug.log
 L2281: Put merkle root value from real-net debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	"))
-L2283: Put merkle root value from *testnet* debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	"))
-L2286: Comment this line out with: '//' 
-L2287: Comment this line out with: '//' 
+L2283: Put merkle root value from *testnet* debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	")) 
 ```
 Save and exit main.cpp
+
+```
+$ (text editor) kernel.cpp
+```
+nProtocolV03SwitchTime and nProtocolV03TestSwitchTime need to be set to a time in the future, after PoS starts. So just set these to a few days in advance. You may find this tool helpful for coming up with the correct epoch timestamp: http://www.epochconverter.com/
+
+Edit the number after the '=' sign ...
+```
+L13: unsigned int nProtocolV03SwitchTime     = 1394841600; // 2014-03-15 00:00:00 UTC
+L14: unsigned int nProtocolV03TestSwitchTime = 1396224000; // 2014-03-31 00:00:00 UTC
+```
+Save and exit kernel.cpp
 
 ### Recompile the daemon
 ```
