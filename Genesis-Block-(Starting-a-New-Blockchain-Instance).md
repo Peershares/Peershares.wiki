@@ -189,7 +189,7 @@ gen=1
 ```
 
 ### Run the 2nd instance of the daemon 
-We must specify the data directory so that the 2nd instance doesn't try to use '~/.peershares' and we must also specify that we want to connect to the IP address of our first instance, which, in this case, is localhost. Be sure to replace <user> with your username.
+We must specify the data directory so that the 2nd instance doesn't try to use '~/.peershares' and we must also specify that we want to connect to the IP address of our first instance, which, in this case, is localhost. Be sure to replace <user> with your username. Note that _datadir_ and _connect_ commands can be added to your conf file to simplify things.
 ```
 $ ./ppcoind2 --daemon -datadir=/home/<user>/.peershares2 -connect=127.0.0.1:9090
 ```
