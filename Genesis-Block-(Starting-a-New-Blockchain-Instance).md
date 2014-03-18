@@ -19,7 +19,7 @@ $ rm -r ~/Peershares
 $ git clone https://github.com/Peershares/Peershares.git
 ```
 
-### Get the current [unix epoch time](http://en.wikipedia.org/wiki/Unix_time) from the command line, or, from using a site like [Epoch Converter](www.epochconverter.com).
+### Get the current [unix epoch time](http://en.wikipedia.org/wiki/Unix_time) from the command line, or, from using a site like [Epoch Converter](http://www.epochconverter.com/).
 
 ```
 $ date +%s
