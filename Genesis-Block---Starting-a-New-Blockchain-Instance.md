@@ -1,0 +1,165 @@
+This guide outlines the steps to manually generate a genesis block and start a new blockchain. Once the genesis block is generated, two nodes must be used to start the blockchain. This guide will show you how to do this on one machine, using two data directories and two instances of the daemon. Please note that it is also possible to do this using two physical or virtual machines.
+
+### Install Dependencies and Mini-UPnP
+If Peershares has never been run on your machine, be sure to follow the Dependency and Mini-UPnP installation steps, located on the Linux wiki page: https://github.com/Peershares/Peershares/wiki/Linux
+
+### Clean-up Prior Work
+If you have already been using your machine to test Peershares builds, it's a good idea to delete your prior working folders and start fresh.
+
+```
+$ rm -r ~/.peershares
+$ rm -r ~/Peershares
+```
+
+### Clone the [Peershares Github Repository](https://github.com/Peershares/Peershares)
+
+```
+$ git clone https://github.com/Peershares/Peershares.git
+```
+
+### Edit main.cpp
+```
+$ cd ~/Peershares/src/
+$ (text editor) main.cpp
+```
+Be sure to turn on line numbering in your text editor. Edit the following lines ...
+```
+L2229: Change the value for pszTimestamp to something unique, up to 100 characters
+L2230: Change nTimeGenesis value to current epoch time stamp (find this with: $ date +%s)
+L2231: Make sure that nNonceGenesis=0
+L2235: Change the value for pszTimestamp to something unique, up to 100 characters
+L2236: Change nTimeGenesis value to current epoch time stamp (find this with: $ date +%s)
+L2237: Make sure that nNonceGenesis=0
+```
+Save the file and exit.
+
+### Compile the daemon
+```
+$ make -f makefile.unix
+```
+
+### Create working folder
+```
+$ mkdir ~/.peershares
+```
+### Move the newly compiled ppcoind to working folder
+```
+$ mv ppcoind ~/.peershares
+```
+
+### Run the daemon
+```
+$ cd ~/.peershares
+$ ./ppcoind --daemon
+```
+It should start and run for a few seconds then stop with an error. This error is our notification that the new genesis block has been generated. That was for real-net. Now lets generate one for testnet. 
+```
+$ ./ppcoind --daemon -testnet
+```
+It will start and run for a few seconds then stop with an error like the first one. We now have two debug.log files located at: ~/.peershares/debug.log and ~/.peershares/testnet/debug.log. You will find an entry in both of these files starting with 'PPCoin Found Genesis Block:'. Under that entry, you will find values for  'genesis hash=', 'merkle root=' and 'nNonce=' ... We need those three values from both real-net and testnet debug.log files.
+
+### Edit main.cpp
+```
+$ cd ~/Peershares/src/
+$ (text editor) main.cpp
+```
+Edit the following lines ...
+```
+L23: Put genesis hash value from real-net debug.log here, after the 0x: hashGenesisBlockOfficial("0x	");
+L23: Put genesis hash value from *testnet* debug.log here, after the 0x: hashGenesisBlockOfficial("0x	");
+L2231: Change nNonceGenesis=0 to nNonce value from real-net debug.log
+L2237: Change nNonceGenesis=0 to nNonce value from *testnet* debug.log
+L2281: Put merkle root value from real-net debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	"))
+L2283: Put merkle root value from *testnet* debug.log here, after the 0x: assert(block.hashMerkleRoot == uint256("0x	"))
+L2286: Comment this line out with: '//' 
+L2287: Comment this line out with: '//' 
+```
+Save and exit main.cpp
+
+### Recompile the daemon
+```
+$ make -f makefile.unix
+```
+
+### Remove and recreate working folder 
+
+Add a 2nd working folder for instance2, which is needed to start the blockchain.
+```
+$ rm -r ~/.peershares/
+$ mkdir ~/.peershares/
+$ mkdir ~/.peershares2/
+```
+### Move the newly recompiled daemon to working folder
+```
+$ mv ppcoind ~/.peershares
+```
+
+### Create conf file and start instance 1
+```
+$ cd ~/.peershares 
+$ touch peershares.conf
+$ (text editor) peershares.conf
+```
+
+Add the following lines to the conf file and save:
+```
+server=1
+rpcallowip=127.0.0.1
+listen=1
+rpcuser=<anything>
+rpcpassword=<anything>
+dnsseed=0
+port=9090
+rpcport=9091
+gen=1
+```
+
+### Run the daemon
+```
+$ ./ppcoind --daemon
+```
+
+If it stops with an error about blkindex.dat when it is run for the first time, simply run it again and it should work. This is a known issue on the first run attempt.
+
+### Copy and rename daemon to 2nd instance
+```
+$ cp ppcoind ~/.peershares2/ppcoind2
+```
+
+### Create conf file for 2nd instance
+```
+$ cd ~/.peershares2
+$ touch peershares.conf
+$ (text editor) peershares.conf
+```
+
+Add the following lines to the conf file and save:
+```
+server=1
+rpcuser=<anything>
+rpcpassword=<anything>
+port=19090
+rpcport=19091
+gen=1
+```
+
+### Run the 2nd instance of the daemon 
+We must specify the data directory so that the 2nd instance doesn't try to use '~/.peershares' and we must also specify that we want to connect to the IP address of our first instance, which, in this case, is localhost. Be sure to replace <user> with your username.
+```
+$ ./ppcoind2 --daemon -datadir=/home/<user>/.peershares2 -connect=127.0.0.1:9090
+```
+If either instance stops with an error about blkindex.dat when it is run for the first time, kill the instance and run again with the same command. It should work on the 2nd try. This is a known issue.
+
+At this point, your new blockchain should be started and both instances should be generating PoW blocks. Check status with:
+```
+$ ./ppcoind getinfo
+$ ./ppcoind getmininginfo
+$ (text editor) debug.log
+```
+Or from the 2nd instance dir
+```
+$ ./ppcoind2 getinfo
+$ ./ppcoind2 getmininginfo
+```
+
+If you wish to start a testnet, add testnet=1 to your conf files, stop and restart the daemons.
