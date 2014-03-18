@@ -209,4 +209,4 @@ $ ./ppcoind2 getmininginfo
 
 If you wish to start a testnet, add testnet=1 to your conf files, stop and restart the daemons.
 
-Note: If difficulty settings are changed in [Main.cpp:L37](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L37)and [Main.cpp:L38](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L38, you'll need to recreate the genesis block because the nonce/hash/merkel root will change.
+Note: If difficulty settings are changed in [Main.cpp:L37](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L37) and [Main.cpp:L38](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L38), you'll need to recreate the genesis block because the nonce/hash/merkel root will change.
