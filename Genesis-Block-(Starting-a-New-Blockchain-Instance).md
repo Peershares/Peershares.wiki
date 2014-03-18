@@ -104,18 +104,21 @@ Edit the following lines ...
 
     assert(block.hashMerkleRoot == uint256("0xf0e9ac2cef9820c036e397c738ae5cea91df3724f5418eb6a7450350f2702278"));
 
-Save and exit main.cpp
+Save and exit main.cpp ... Open kernel.cpp:
 
 ```
 $ (text editor) kernel.cpp
 ```
-nProtocolV03SwitchTime and nProtocolV03TestSwitchTime need to be set to a time in the future, after PoS starts. So just set these to a few days in advance. You may find this tool helpful for coming up with the correct epoch timestamp: http://www.epochconverter.com/
+nProtocolV03SwitchTime and nProtocolV03TestSwitchTime need to be set to a time in the future, after PoS starts. So just set these to a few days in advance. Use the [Epoch Converter](www.epochconverter.com) to get the correct value.
 
-Edit the number after the '=' sign ...
-```
-L13: unsigned int nProtocolV03SwitchTime     = 1394841600; // 2014-03-15 00:00:00 UTC
-L14: unsigned int nProtocolV03TestSwitchTime = 1396224000; // 2014-03-31 00:00:00 UTC
-```
+**[Kernel.cpp:L13](https://github.com/Peershares/Peershares/blob/master/src/kernel.cpp#L13)** - Change the value for _nProtocolV03SwitchTime_ to the to the correct future time. Edit the number after the '=' sign and update the comment to reflect what it was changed to:
+
+    unsigned int nProtocolV03SwitchTime     = 1394841600; // 2014-03-15 00:00:00 UTC
+
+**[Kernel.cpp:L14](https://github.com/Peershares/Peershares/blob/master/src/kernel.cpp#L14)** - Change the value for _nProtocolV03TestSwitchTime_ to the to the correct future time. Edit the number after the '=' sign and update the comment to reflect what it was changed to:
+
+    unsigned int nProtocolV03TestSwitchTime = 1396224000; // 2014-03-31 00:00:00 UTC
+
 Save and exit kernel.cpp
 
 ### Recompile the daemon
