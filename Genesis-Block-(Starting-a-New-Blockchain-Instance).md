@@ -79,8 +79,16 @@ $ cd ~/Peershares/src/
 $ (text editor) main.cpp
 ```
 Edit the following lines ...
-```
-L23: Put genesis hash value from real-net debug.log here, after the 0x: hashGenesisBlockOfficial("0x	");
+
+**[Main.cpp:L23](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L23)** - Change the value for the constant, _hashGenesisBlockOfficial_, to the new genesis hash value from debug.log. Paste the value in-between the quotation marks, after the leading _0x_ :
+
+    static const uint256 hashGenesisBlockOfficial("0x00000053229d58cdda911f4188240d4843f6bca1d8978d3349d87c38976463dd");
+
+**[Main.cpp:L24](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L24)** - Change the value for the constant, _hashGenesisBlockTestNet_, to the new genesis hash value from TestNet debug.log. Paste the value in-between the quotation marks, after the leading _0x_ :
+
+    static const uint256 hashGenesisBlockTestNet ("0x00000053229d58cdda911f4188240d4843f6bca1d8978d3349d87c38976463dd");
+
+
 L23: Put genesis hash value from *testnet* debug.log here, after the 0x: hashGenesisBlockOfficial("0x	");
 L2231: Change nNonceGenesis=0 to nNonce value from real-net debug.log
 L2237: Change nNonceGenesis=0 to nNonce value from *testnet* debug.log
