@@ -63,18 +63,8 @@ Save the file and exit.
 $ make -f makefile.unix
 ```
 
-### Create working folder
-```
-$ mkdir ~/.peershares
-```
-### Move the newly compiled ppcoind to working folder
-```
-$ mv ppcoind ~/.peershares
-```
-
 ### Run the daemon
 ```
-$ cd ~/.peershares
 $ ./ppcoind --daemon
 ```
 It should start and run for a few seconds then stop with an error. This error is our notification that the new genesis block has been generated. That was for real-net. Now lets generate one for testnet. 
