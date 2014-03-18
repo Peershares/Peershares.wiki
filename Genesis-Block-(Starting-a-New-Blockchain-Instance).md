@@ -17,7 +17,14 @@ $ rm -r ~/Peershares
 $ git clone https://github.com/Peershares/Peershares.git
 ```
 
-### Edit main.cpp
+### Get the current [unix epoch time](http://en.wikipedia.org/wiki/Unix_time) from the command line, or, from using a site like [Epoch Converter](www.epochconverter.com).
+
+```
+$ date +%s
+```
+We'll use this in a few minutes, so copy it down.
+
+### Edit [main.cpp](https://github.com/Peershares/Peershares/blob/master/src/main.cpp)
 ```
 $ cd ~/Peershares/src/
 $ (text editor) main.cpp
@@ -31,6 +38,36 @@ L2235: Change the value for pszTimestamp to something unique, up to 100 characte
 L2236: Change nTimeGenesis value to current epoch time stamp (find this with: $ date +%s)
 L2237: Make sure that nNonceGenesis=0
 ```
+
+-----
+Ben's recommended changes - Draft
+
+**[Main.cpp:L2229](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2229)** - Change the value for the constant, _pszTimestamp_, to something unique, up to ~100 characters (Note: Technically, the limit is 100 bits in length, but that should be close to 100 characters):
+
+    const char* pszTimestamp = "YOUR CUSTOM, VERIFIABLE TIMESTAMP GOES HERE";
+
+**[Main.cpp:L2230](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2230)** - Change _nTimeGenesis_ value to current epoch time (captured in the previous step). For example, when this guide was written, the epoch time was 1395169964, so it would be inserted as so:
+
+    unsigned int nTimeGenesis=1395169964;
+
+**[Main.cpp:L2231](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2231)** - Make sure that _nNonceGenesis_=0
+
+**[Main.cpp:L2235](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2235)** - For the TestNet genesis block, change the value for the constant, _pszTimestamp_, to something unique (same length rules apply as the previous timestamp string):
+
+**[Main.cpp:L2236](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2236)** - Change _nTimeGenesis_ value to current epoch time stamp. This can match the value you used for the previous nTimeGenesis variable, or you can use the epoch time for when you modified this step, either is appropriate.
+
+**[Main.cpp:L2237](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2237)** - Make sure that _nNonceGenesis_=0
+
+Complete set of changes from the previous steps:
+
+    if (fTestNet)
+      {
+        pszTimestamp="YOUR CUSTOM, VERIFIABLE TESTNET TIMESTAMP GOES HERE";
+        nTimeGenesis=1395170250;
+        nNonceGenesis=0;
+      }
+
+-----
 Save the file and exit.
 
 ### Compile the daemon
@@ -58,7 +95,7 @@ $ ./ppcoind --daemon -testnet
 ```
 It will start and run for a few seconds then stop with an error like the first one. We now have two debug.log files located at: ~/.peershares/debug.log and ~/.peershares/testnet/debug.log. You will find an entry in both of these files starting with 'PPCoin Found Genesis Block:'. Under that entry, you will find values for  'genesis hash=', 'merkle root=' and 'nNonce=' ... We need those three values from both real-net and testnet debug.log files.
 
-### Edit main.cpp
+### Edit [main.cpp](https://github.com/Peershares/Peershares/blob/master/src/main.cpp)
 ```
 $ cd ~/Peershares/src/
 $ (text editor) main.cpp
