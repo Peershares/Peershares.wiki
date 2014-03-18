@@ -95,7 +95,7 @@ $ ./ppcoind --daemon -testnet
 ```
 It will start and run for a few seconds then stop with an error like the first one. We now have two debug.log files located at: ~/.peershares/debug.log and ~/.peershares/testnet/debug.log. You will find an entry in both of these files starting with 'PPCoin Found Genesis Block:'. Under that entry, you will find values for  'genesis hash=', 'merkle root=' and 'nNonce=' ... We need those three values from both real-net and testnet debug.log files.
 
-### Edit [main.cpp](https://github.com/Peershares/Peershares/blob/master/src/main.cpp)
+### Edit [main.cpp](https://github.com/Peershares/Peershares/blob/master/src/main.cpp) and [kernel.cpp](https://github.com/Peershares/Peershares/blob/master/src/kernel.cpp)
 ```
 $ cd ~/Peershares/src/
 $ (text editor) main.cpp
