@@ -5,6 +5,11 @@
 1. [[OS X]]
 1. [[Windows]]
 
+#### Creating a new, unique Peershares installation
+
+This covers the creation of the custom genesis block, creating the new block chain, and setting up multiple network nodes to mine the initial IPO shares (PoW - 400 blocks @ 2,500,000 shares/block).
+
+[[Creating a new Peershares installation]]
 
 #### Development Phases
 1. [[Phase 1 (Protocol)]] - Genesis Block creation for a Peershares network instance
