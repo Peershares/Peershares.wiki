@@ -111,7 +111,7 @@ Save and exit main.cpp ... Open kernel.cpp:
 ```
 $ (text editor) kernel.cpp
 ```
-_nProtocolV03SwitchTime_ and _nProtocolV03TestSwitchTime_ need to be set to a time in the future, after PoS starts. So just set these to a few days in advance. Use the [Epoch Converter](www.epochconverter.com) to get the correct value.
+_nProtocolV03SwitchTime_ and _nProtocolV03TestSwitchTime_ need to be set to a time in the future, after PoS starts. So just set these to a few days in advance. Use the [Epoch Converter](http://www.epochconverter.com/) to get the correct value.
 
 **[Kernel.cpp:L13](https://github.com/Peershares/Peershares/blob/master/src/kernel.cpp#L13)** - Change the value for _nProtocolV03SwitchTime_ to the to the correct future time. Edit the number after the '=' sign and update the comment to reflect what it was changed to:
 
