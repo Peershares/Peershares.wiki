@@ -30,17 +30,6 @@ $ cd ~/Peershares/src/
 $ (text editor) main.cpp
 ```
 Be sure to turn on line numbering in your text editor. Edit the following lines ...
-```
-L2229: Change the value for pszTimestamp to something unique, up to 100 characters
-L2230: Change nTimeGenesis value to current epoch time stamp (find this with: $ date +%s)
-L2231: Make sure that nNonceGenesis=0
-L2235: Change the value for pszTimestamp to something unique, up to 100 characters
-L2236: Change nTimeGenesis value to current epoch time stamp (find this with: $ date +%s)
-L2237: Make sure that nNonceGenesis=0
-```
-
------
-Ben's recommended changes - Draft
 
 **[Main.cpp:L2229](https://github.com/Peershares/Peershares/blob/master/src/main.cpp#L2229)** - Change the value for the constant, _pszTimestamp_, to something unique, up to ~100 characters (Note: Technically, the limit is 100 bits in length, but that should be close to 100 characters):
 
