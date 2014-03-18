@@ -56,7 +56,6 @@ Complete set of changes from the previous steps:
         nNonceGenesis=0;
       }
 
------
 Save the file and exit.
 
 ### Compile the daemon
