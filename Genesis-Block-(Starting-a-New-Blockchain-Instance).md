@@ -1,3 +1,5 @@
+Last edited at 03-18-14, by pennybreaker - Thanks to ben, by321, and sigmike for input!
+
 This guide outlines the steps to manually generate a genesis block and start a new blockchain. Once the genesis block is generated, two nodes must be used to start the blockchain. This guide will show you how to do this on one machine, using two data directories and two instances of the daemon. Please note that it is also possible to do this using two physical or virtual machines.
 
 ### Install Dependencies and Mini-UPnP
