@@ -13,7 +13,7 @@ A company has decided to issue 1,000,000,000 of its own Peershares. They downloa
 ## Dependencies
 TBA
 
-## Test Cases
+## Test Case Summaries
 1. [[Create a new genesis block]]
 1. [[Build a working Peershares daemon]]
 1. [[Confirm that the two network nodes are able to communicate and that proof-of-work blocks are being generated at a rate of one every three minutes]]
