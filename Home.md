@@ -19,6 +19,9 @@ This covers the creation of the custom genesis block, creating the new block cha
 1. [[Phase 3 (User Interface)]] - Update Peershares-Qt client UI to display and interact with the Peershares network protocol through the server methods
 1. [[Phase 4]] - Overview TBD
 
+#### API
+1. [[Calls list]]
+
 #### Peercoin (Core) Testing
 1. [[Official, version 0.3.0]]
 1. [[Official, version 0.3.1]]
