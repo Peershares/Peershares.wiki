@@ -7,7 +7,7 @@
 
 #### Creating a new, unique Peershares installation
 
-This covers the creation of the custom genesis block, creating the new block chain, and setting up multiple network nodes to mine the initial IPO shares (PoW - 400 blocks @ 2,500,000 shares/block).
+This covers the creation of the custom genesis block, creating the new block chain, and setting up multiple network nodes to mine the initial IPO shares (PoW - 400 blocks @ 2,500 shares/block).
 
 1. [[Genesis Block (Starting a New Blockchain Instance)]]
 1. [[Creating a new Peershares installation]]
