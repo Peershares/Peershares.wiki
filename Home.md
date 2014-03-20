@@ -20,7 +20,7 @@ This covers the creation of the custom genesis block, creating the new block cha
 1. [[Phase 4]] - Overview TBD
 
 #### Services
-1. [[API calls list]]
+1. [[API Calls List]]
 
 #### Peercoin (Core) Testing
 1. [[Official, version 0.3.0]]
