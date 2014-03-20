@@ -130,6 +130,3 @@ verifymessage <ppcoinaddress> <signature> <message>
 
 -----
 
-Command | Parameters | Description | Sample Usage
---------|------------|-------------|-------------
-addmultisigaddress | <nrequired> <'["key","key"]'> [account] | Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. |
