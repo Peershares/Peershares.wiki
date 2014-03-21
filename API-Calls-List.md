@@ -74,9 +74,18 @@ $ ./peersharesd getaddressesbyaccount <account>
 ```
 Returns the list of addresses for the given account. 
 
-**getbalance** [account] [minconf=1]
+**getbalance** 
+```
+$ ./peersharesd <account> [minconf=1]
+```
+If [account] is not specified, returns the server's total available balance.
+If [account] is specified, returns the balance in the account. 
 
-**getblock** <hash> [txinfo]
+**getblock** 
+```
+$ ./peersharesd <hash> [txinfo]
+```
+Returns information about the block with the given hash. 
 
 **getblockcount**
 
