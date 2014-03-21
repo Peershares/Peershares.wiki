@@ -20,27 +20,61 @@ TODO:
 
 ## API Methods
 
-addmultisigaddress <nrequired> <'["key","key"]'> [account]
+**addmultisigaddress** 
+```
+$ ./peersharesd addmultisigaddress <nrequired> <'["key","key"]'> [account] 
+```
+Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. 
 
-backupwallet <destination>
+**backupwallet**
+```
+$ ./peersharesd backupwallet <destination> 
+```
+Copies wallet.dat to destination, which can be a directory or a path with filename.
 
-checkwallet
+**checkwallet**
+```
+$ ./peersharesd checkwallet
+```
 
-distribute <amount>
+**distribute** 
+```
+$ ./peersharesd distribute <amount>
+```
 
-dumpprivkey <ppcoinaddress>
+**dumpprivkey** 
+```
+$ ./peersharesd dumpprivkey <ppcoinaddress>
+```
+Reveals the private key corresponding to ppcoinaddress
 
-encryptwallet <passphrase>
+**encryptwallet**
+```
+$ ./peersharesd encryptwallet <passphrase>
+```
+Encrypts the wallet with passphrase
 
-exportpeercoinkeys
+**exportpeercoinkeys**
 
-getaccount <ppcoinaddress>
+**getaccount**
+```
+$ ./peersharesd getaccount <ppcoinaddress>
+```
+Returns the account associated with the given ppcoin address. 
 
-getaccountaddress <account>
+**getaccountaddress**
+```
+$ ./peersharesd getaccountaddress <account>
+```
+Returns the current ppcoin address for receiving payments to this account. 
 
-getaddressesbyaccount <account>
+**getaddressesbyaccount**
+```
+$ ./peersharesd getaddressesbyaccount <account>
+```
+Returns the list of addresses for the given account. 
 
-getbalance [account] [minconf=1]
+**getbalance** [account] [minconf=1]
 
 getblock <hash> [txinfo]
 
