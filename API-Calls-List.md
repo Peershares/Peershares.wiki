@@ -142,25 +142,25 @@ Returns the list of addresses for the given account.
 
 **sendfrom** <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
 
-sendmany <fromaccount> {address:amount,...} [minconf=1] [comment]
+**sendmany** <fromaccount> {address:amount,...} [minconf=1] [comment]
 
-sendtoaddress <ppcoinaddress> <amount> [comment] [comment-to]
+**sendtoaddress** <ppcoinaddress> <amount> [comment] [comment-to]
 
-setaccount <ppcoinaddress> <account>
+**setaccount** <ppcoinaddress> <account>
 
-setgenerate <generate> [genproclimit]
+**setgenerate** <generate> [genproclimit]
 
-settxfee <amount>
+**settxfee** <amount>
 
-signmessage <ppcoinaddress> <message>
+**signmessage** <ppcoinaddress> <message>
 
-stop
+**stop**
 
-submitblock <hex data> [optional-params-obj]
+**submitblock** <hex data> [optional-params-obj]
 
-validateaddress <ppcoinaddress>
+**validateaddress** <ppcoinaddress>
 
-verifymessage <ppcoinaddress> <signature> <message>
+**verifymessage** <ppcoinaddress> <signature> <message>
 
 -----
 
