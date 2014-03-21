@@ -55,6 +55,9 @@ $ ./peersharesd encryptwallet <passphrase>
 Encrypts the wallet with passphrase
 
 **exportpeercoinkeys**
+```
+$ ./peersharesd exportpeercoinkeys
+```
 
 **getaccount**
 ```
@@ -97,61 +100,143 @@ Returns the number of blocks in the longest block chain.
 ```
 $ ./peersharesd getblockhash <index>
 ```
-Returns hash of block in best-block-chain at <index>; index 0 is the genesis block
+Returns hash of block in best-block-chain at index. Index 0 is the genesis block.
 
 **getblocktemplate** [params]
+```
+$ ./peersharesd getblocktemplate [params]
+```
+Returns data needed to construct a block to work on. See BIP_0022 for more info on params.
 
 **getcheckpoint**
+```
+$ ./peersharesd 
+```
 
 **getconnectioncount**
+```
+$ ./peersharesd 
+```
 
 **getdifficulty**
+```
+$ ./peersharesd 
+```
 
 **getgenerate**
+```
+$ ./peersharesd 
+```
 
 **gethashespersec**
+```
+$ ./peersharesd 
+```
 
 **getinfo**
+```
+$ ./peersharesd 
+```
 
 **getmininginfo**
+```
+$ ./peersharesd 
+```
 
 **getnetworkghps**
+```
+$ ./peersharesd 
+```
 
 **getnewaddress** [account]
+```
+$ ./peersharesd 
+```
 
 **getpeercoinaddresses** <account>
+```
+$ ./peersharesd 
+```
 
 **getpeerinfo**
+```
+$ ./peersharesd 
+```
 
 **getreceivedbyaccount** <account> [minconf=1]
+```
+$ ./peersharesd 
+```
 
 **getreceivedbyaddress** <ppcoinaddress> [minconf=1]
+```
+$ ./peersharesd 
+```
 
 **gettransaction** <txid>
+```
+$ ./peersharesd 
+```
 
 **getwork** [data]
+```
+$ ./peersharesd 
+```
 
 **help** [command]
+```
+$ ./peersharesd 
+```
 
 **importprivkey** <ppcoinprivkey> [label]
+```
+$ ./peersharesd 
+```
 
 **keypoolrefill**
+```
+$ ./peersharesd 
+```
 
 **listaccounts** [minconf=1]
+```
+$ ./peersharesd 
+```
 
 **listreceivedbyaccount** [minconf=1] [includeempty=false]
+```
+$ ./peersharesd 
+```
 
 **listreceivedbyaddress** [minconf=1] [includeempty=false]
+```
+$ ./peersharesd 
+```
 
 **listsinceblock** [blockhash] [target-confirmations]
+```
+$ ./peersharesd 
+```
 
 **listtransactions** [account] [count=10] [from=0]
+```
+$ ./peersharesd 
+```
 
 **makekeypair** [prefix]
+```
+$ ./peersharesd 
+```
 
 **move** <fromaccount> <toaccount> <amount> [minconf=1] [comment]
+```
+$ ./peersharesd 
+```
 
 **repairwallet**
+```
+$ ./peersharesd 
+```
 
 **reservebalance** [<reserve> [amount]]
 
