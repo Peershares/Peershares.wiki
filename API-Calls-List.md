@@ -223,6 +223,27 @@ Returns the amount received by <ppcoinaddress> in transactions with at least [mi
 ```
 $ ./peersharesd gettransaction <txid>
 ```
+Returns an object about the given transaction containing: 
+```
+{
+    "amount" : -20000.00000000,
+    "fee" : -0.02000000,
+    "confirmations" : 8,
+    "blockhash" : "00000000e506883d90c5f3c8057ab873026b6bb75d01cf5c534f9fb15091c78f",
+    "blockindex" : 1,
+    "txid" : "9b97002a6f74dffa00ef2973a600c5c171bff78c7b118dc4879e5dc69fb675c0",
+    "time" : 1395444580,
+    "details" : [
+        {
+            "account" : "",
+            "address" : "SjTq66MHP8MUWjKTEuHmfgoRUyTdGUH6a7",
+            "category" : "send",
+            "amount" : -20000.00000000,
+            "fee" : -0.02000000
+        }
+    ]
+}
+```
 
 **getwork**
 ```
