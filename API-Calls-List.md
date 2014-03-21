@@ -76,71 +76,71 @@ Returns the list of addresses for the given account.
 
 **getbalance** [account] [minconf=1]
 
-getblock <hash> [txinfo]
+**getblock** <hash> [txinfo]
 
-getblockcount
+**getblockcount**
 
-getblockhash <index>
+**getblockhash** <index>
 
-getblocktemplate [params]
+**getblocktemplate** [params]
 
-getcheckpoint
+**getcheckpoint**
 
-getconnectioncount
+**getconnectioncount**
 
-getdifficulty
+**getdifficulty**
 
-getgenerate
+**getgenerate**
 
-gethashespersec
+**gethashespersec**
 
-getinfo
+**getinfo**
 
-getmininginfo
+**getmininginfo**
 
-getnetworkghps
+**getnetworkghps**
 
-getnewaddress [account]
+**getnewaddress** [account]
 
-getpeercoinaddresses <account>
+**getpeercoinaddresses** <account>
 
-getpeerinfo
+**getpeerinfo**
 
-getreceivedbyaccount <account> [minconf=1]
+**getreceivedbyaccount** <account> [minconf=1]
 
-getreceivedbyaddress <ppcoinaddress> [minconf=1]
+**getreceivedbyaddress** <ppcoinaddress> [minconf=1]
 
-gettransaction <txid>
+**gettransaction** <txid>
 
-getwork [data]
+**getwork** [data]
 
-help [command]
+**help** [command]
 
-importprivkey <ppcoinprivkey> [label]
+**importprivkey** <ppcoinprivkey> [label]
 
-keypoolrefill
+**keypoolrefill**
 
-listaccounts [minconf=1]
+**listaccounts** [minconf=1]
 
-listreceivedbyaccount [minconf=1] [includeempty=false]
+**listreceivedbyaccount** [minconf=1] [includeempty=false]
 
-listreceivedbyaddress [minconf=1] [includeempty=false]
+**listreceivedbyaddress** [minconf=1] [includeempty=false]
 
-listsinceblock [blockhash] [target-confirmations]
+**listsinceblock** [blockhash] [target-confirmations]
 
-listtransactions [account] [count=10] [from=0]
+**listtransactions** [account] [count=10] [from=0]
 
-makekeypair [prefix]
+**makekeypair** [prefix]
 
-move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
+**move** <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 
-repairwallet
+**repairwallet**
 
-reservebalance [<reserve> [amount]]
+**reservebalance** [<reserve> [amount]]
 
-sendalert <message> <privatekey> <minver> <maxver> <priority> <id> [cancelupto]
+**sendalert** <message> <privatekey> <minver> <maxver> <priority> <id> [cancelupto]
 
-sendfrom <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
+**sendfrom** <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
 
 sendmany <fromaccount> {address:amount,...} [minconf=1] [comment]
 
