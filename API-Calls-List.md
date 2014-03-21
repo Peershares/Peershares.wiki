@@ -93,8 +93,11 @@ $ ./peersharesd getblockcount
 ```
 Returns the number of blocks in the longest block chain. 
 
-
 **getblockhash** <index>
+```
+$ ./peersharesd getblockhash <index>
+```
+Returns hash of block in best-block-chain at <index>; index 0 is the genesis block
 
 **getblocktemplate** [params]
 
