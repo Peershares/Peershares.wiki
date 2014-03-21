@@ -141,11 +141,8 @@ Returns a recent hashes per second performance measurement while generating.
 ```
 $ ./peersharesd getinfo
 ```
-Returns an object containing various state info. 
-
-Sample output:
+Returns an object containing various state info:
 ```
-$ ./ppcoind getinfo
 {
     "version" : "v0.3.0ppc-95-g0118ef1-beta",
     "protocolversion" : 60003,
@@ -163,7 +160,7 @@ $ ./ppcoind getinfo
     "keypoololdest" : 1395443142,
     "keypoolsize" : 101,
     "paytxfee" : 0.01000000,
-    "errors" : "WARNING: Checkpoint is too old. Wait for block chain to download, or notify developers of the issue."
+    "errors" : ""
 }
 ```
 
@@ -171,6 +168,23 @@ $ ./ppcoind getinfo
 ```
 $ ./peersharesd getmininginfo
 ```
+Returns an object containing mining-related information:
+```
+{
+    "blocks" : 158,
+    "currentblocksize" : 1000,
+    "currentblocktx" : 0,
+    "difficulty" : 0.00393247,
+    "errors" : "",
+    "generate" : true,
+    "genproclimit" : -1,
+    "hashespersec" : 1600430,
+    "networkghps" : 0.00003804,
+    "pooledtx" : 0,
+    "testnet" : false
+}
+```
+
 
 **getnetworkghps**
 ```
