@@ -238,31 +238,68 @@ $ ./peersharesd move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 $ ./peersharesd repairwallet
 ```
 
-**reservebalance** [<reserve> [amount]]
+**reservebalance**
+```
+$ ./peersharesd reservebalance [<reserve> [amount]]
+```
 
-**sendalert** <message> <privatekey> <minver> <maxver> <priority> <id> [cancelupto]
+**sendalert**
+```
+$ ./peersharesd sendalert <message> <privatekey> <minver> <maxver> <priority> <id> [cancelupto]
+```
 
-**sendfrom** <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
+**sendfrom**
+```
+$ ./peersharesd sendfrom <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
+```
 
-**sendmany** <fromaccount> {address:amount,...} [minconf=1] [comment]
+**sendmany**
+```
+$ ./peersharesd sendmany <fromaccount> {address:amount,...} [minconf=1] [comment]
+```
 
-**sendtoaddress** <ppcoinaddress> <amount> [comment] [comment-to]
+**sendtoaddress**
+```
+$ ./peersharesd sendtoaddress <ppcoinaddress> <amount> [comment] [comment-to]
+```
 
-**setaccount** <ppcoinaddress> <account>
+**setaccount**
+```
+$ ./peersharesd setaccount <ppcoinaddress> <account>
+```
 
-**setgenerate** <generate> [genproclimit]
+**setgenerate**
+```
+$ ./peersharesd setgenerate <generate> [genproclimit]
+```
 
-**settxfee** <amount>
+**settxfee**
+```
+$ ./peersharesd settxfee <amount>
+```
 
-**signmessage** <ppcoinaddress> <message>
+**signmessage**
+```
+$ ./peersharesd signmessage <ppcoinaddress> <message>
+```
 
 **stop**
+```
+$ ./peersharesd stop
+```
 
-**submitblock** <hex data> [optional-params-obj]
+**submitblock**
+```
+$ ./peersharesd submitblock <hex data> [optional-params-obj]
+```
 
-**validateaddress** <ppcoinaddress>
+**validateaddress**
+```
+$ ./peersharesd validateaddress <ppcoinaddress>
+```
 
-**verifymessage** <ppcoinaddress> <signature> <message>
-
------
+**verifymessage** 
+```
+$ ./peersharesd verifymessage <ppcoinaddress> <signature> <message>
+```
 
