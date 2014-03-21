@@ -96,13 +96,13 @@ $ ./peersharesd getblockcount
 ```
 Returns the number of blocks in the longest block chain. 
 
-**getblockhash** <index>
+**getblockhash**
 ```
 $ ./peersharesd getblockhash <index>
 ```
 Returns hash of block in best-block-chain at index. Index 0 is the genesis block.
 
-**getblocktemplate** [params]
+**getblocktemplate**
 ```
 $ ./peersharesd getblocktemplate [params]
 ```
@@ -148,12 +148,12 @@ $ ./peersharesd getmininginfo
 $ ./peersharesd getnetworkghps
 ```
 
-**getnewaddress** [account]
+**getnewaddress** 
 ```
 $ ./peersharesd getnewaddress [account]
 ```
 
-**getpeercoinaddresses** <account>
+**getpeercoinaddresses** 
 ```
 $ ./peersharesd getpeercoinaddresses <account>
 ```
@@ -163,32 +163,32 @@ $ ./peersharesd getpeercoinaddresses <account>
 $ ./peersharesd getpeerinfo
 ```
 
-**getreceivedbyaccount** <account> [minconf=1]
+**getreceivedbyaccount**
 ```
 $ ./peersharesd getreceivedbyaccount <account> [minconf=1]
 ```
 
-**getreceivedbyaddress** <ppcoinaddress> [minconf=1]
+**getreceivedbyaddress**
 ```
 $ ./peersharesd getreceivedbyaddress <ppcoinaddress> [minconf=1]
 ```
 
-**gettransaction** <txid>
+**gettransaction**
 ```
 $ ./peersharesd gettransaction <txid>
 ```
 
-**getwork** [data]
+**getwork**
 ```
 $ ./peersharesd getwork [data]
 ```
 
-**help** [command]
+**help**
 ```
 $ ./peersharesd help [command]
 ```
 
-**importprivkey** <ppcoinprivkey> [label]
+**importprivkey**
 ```
 $ ./peersharesd importprivkey <ppcoinprivkey> [label]
 ```
@@ -198,37 +198,37 @@ $ ./peersharesd importprivkey <ppcoinprivkey> [label]
 $ ./peersharesd keypoolrefill
 ```
 
-**listaccounts** [minconf=1]
+**listaccounts**
 ```
 $ ./peersharesd listaccounts [minconf=1]
 ```
 
-**listreceivedbyaccount** [minconf=1] [includeempty=false]
+**listreceivedbyaccount**
 ```
 $ ./peersharesd listreceivedbyaccount [minconf=1] [includeempty=false]
 ```
 
-**listreceivedbyaddress** [minconf=1] [includeempty=false]
+**listreceivedbyaddress**
 ```
 $ ./peersharesd listreceivedbyaddress [minconf=1] [includeempty=false]
 ```
 
-**listsinceblock** [blockhash] [target-confirmations]
+**listsinceblock**
 ```
 $ ./peersharesd listsinceblock [blockhash] [target-confirmations]
 ```
 
-**listtransactions** [account] [count=10] [from=0]
+**listtransactions**
 ```
 $ ./peersharesd listtransactions [account] [count=10] [from=0]
 ```
 
-**makekeypair** [prefix]
+**makekeypair**
 ```
 $ ./peersharesd makekeypair [prefix]
 ```
 
-**move** <fromaccount> <toaccount> <amount> [minconf=1] [comment]
+**move**
 ```
 $ ./peersharesd move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 ```
