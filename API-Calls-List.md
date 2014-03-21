@@ -117,6 +117,7 @@ $ ./peersharesd getcheckpoint
 ```
 $ ./peersharesd getconnectioncount
 ```
+Returns the number of connections to other nodes. 
 
 **getdifficulty**
 ```
