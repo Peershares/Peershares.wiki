@@ -123,22 +123,46 @@ Returns the number of connections to other nodes.
 ```
 $ ./peersharesd getdifficulty
 ```
-
+Returns the proof-of-work difficulty as a multiple of the minimum difficulty. 
 **getgenerate**
 ```
 $ ./peersharesd getgenerate
 ```
-
+Returns true or false whether bitcoind is currently generating hashes.
 **gethashespersec**
 ```
 $ ./peersharesd gethashespersec
 ```
-
+Returns a recent hashes per second performance measurement while generating. 
 **getinfo**
 ```
 $ ./peersharesd getinfo
 ```
+Returns an object containing various state info. 
 
+Sample output:
+```
+$ ./ppcoind getinfo
+{
+    "version" : "v0.3.0ppc-95-g0118ef1-beta",
+    "protocolversion" : 60003,
+    "walletversion" : 60000,
+    "balance" : 0.00000000,
+    "newmint" : 122500.00000000,
+    "stake" : 0.00000000,
+    "blocks" : 92,
+    "moneysupply" : 230000.00000000,
+    "connections" : 1,
+    "proxy" : "",
+    "ip" : "0.0.0.0",
+    "difficulty" : 0.00392163,
+    "testnet" : false,
+    "keypoololdest" : 1395443142,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.01000000,
+    "errors" : "WARNING: Checkpoint is too old. Wait for block chain to download, or notify developers of the issue."
+}
+```
 **getmininginfo**
 ```
 $ ./peersharesd getmininginfo
