@@ -124,16 +124,19 @@ Returns the number of connections to other nodes.
 $ ./peersharesd getdifficulty
 ```
 Returns the proof-of-work difficulty as a multiple of the minimum difficulty. 
+
 **getgenerate**
 ```
 $ ./peersharesd getgenerate
 ```
 Returns true or false whether bitcoind is currently generating hashes.
+
 **gethashespersec**
 ```
 $ ./peersharesd gethashespersec
 ```
 Returns a recent hashes per second performance measurement while generating. 
+
 **getinfo**
 ```
 $ ./peersharesd getinfo
@@ -163,6 +166,7 @@ $ ./ppcoind getinfo
     "errors" : "WARNING: Checkpoint is too old. Wait for block chain to download, or notify developers of the issue."
 }
 ```
+
 **getmininginfo**
 ```
 $ ./peersharesd getmininginfo
