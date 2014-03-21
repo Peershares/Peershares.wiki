@@ -110,132 +110,132 @@ Returns data needed to construct a block to work on. See BIP_0022 for more info 
 
 **getcheckpoint**
 ```
-$ ./peersharesd 
+$ ./peersharesd getcheckpoint
 ```
 
 **getconnectioncount**
 ```
-$ ./peersharesd 
+$ ./peersharesd getconnectioncount
 ```
 
 **getdifficulty**
 ```
-$ ./peersharesd 
+$ ./peersharesd getdifficulty
 ```
 
 **getgenerate**
 ```
-$ ./peersharesd 
+$ ./peersharesd getgenerate
 ```
 
 **gethashespersec**
 ```
-$ ./peersharesd 
+$ ./peersharesd gethashespersec
 ```
 
 **getinfo**
 ```
-$ ./peersharesd 
+$ ./peersharesd getinfo
 ```
 
 **getmininginfo**
 ```
-$ ./peersharesd 
+$ ./peersharesd getmininginfo
 ```
 
 **getnetworkghps**
 ```
-$ ./peersharesd 
+$ ./peersharesd getnetworkghps
 ```
 
 **getnewaddress** [account]
 ```
-$ ./peersharesd 
+$ ./peersharesd getnewaddress [account]
 ```
 
 **getpeercoinaddresses** <account>
 ```
-$ ./peersharesd 
+$ ./peersharesd getpeercoinaddresses <account>
 ```
 
 **getpeerinfo**
 ```
-$ ./peersharesd 
+$ ./peersharesd getpeerinfo
 ```
 
 **getreceivedbyaccount** <account> [minconf=1]
 ```
-$ ./peersharesd 
+$ ./peersharesd getreceivedbyaccount <account> [minconf=1]
 ```
 
 **getreceivedbyaddress** <ppcoinaddress> [minconf=1]
 ```
-$ ./peersharesd 
+$ ./peersharesd getreceivedbyaddress <ppcoinaddress> [minconf=1]
 ```
 
 **gettransaction** <txid>
 ```
-$ ./peersharesd 
+$ ./peersharesd gettransaction <txid>
 ```
 
 **getwork** [data]
 ```
-$ ./peersharesd 
+$ ./peersharesd getwork [data]
 ```
 
 **help** [command]
 ```
-$ ./peersharesd 
+$ ./peersharesd help [command]
 ```
 
 **importprivkey** <ppcoinprivkey> [label]
 ```
-$ ./peersharesd 
+$ ./peersharesd importprivkey <ppcoinprivkey> [label]
 ```
 
 **keypoolrefill**
 ```
-$ ./peersharesd 
+$ ./peersharesd keypoolrefill
 ```
 
 **listaccounts** [minconf=1]
 ```
-$ ./peersharesd 
+$ ./peersharesd listaccounts [minconf=1]
 ```
 
 **listreceivedbyaccount** [minconf=1] [includeempty=false]
 ```
-$ ./peersharesd 
+$ ./peersharesd listreceivedbyaccount [minconf=1] [includeempty=false]
 ```
 
 **listreceivedbyaddress** [minconf=1] [includeempty=false]
 ```
-$ ./peersharesd 
+$ ./peersharesd listreceivedbyaddress [minconf=1] [includeempty=false]
 ```
 
 **listsinceblock** [blockhash] [target-confirmations]
 ```
-$ ./peersharesd 
+$ ./peersharesd listsinceblock [blockhash] [target-confirmations]
 ```
 
 **listtransactions** [account] [count=10] [from=0]
 ```
-$ ./peersharesd 
+$ ./peersharesd listtransactions [account] [count=10] [from=0]
 ```
 
 **makekeypair** [prefix]
 ```
-$ ./peersharesd 
+$ ./peersharesd makekeypair [prefix]
 ```
 
 **move** <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 ```
-$ ./peersharesd 
+$ ./peersharesd move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 ```
 
 **repairwallet**
 ```
-$ ./peersharesd 
+$ ./peersharesd repairwallet
 ```
 
 **reservebalance** [<reserve> [amount]]
