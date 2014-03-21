@@ -185,7 +185,6 @@ Returns an object containing mining-related information:
 }
 ```
 
-
 **getnetworkghps**
 ```
 $ ./peersharesd getnetworkghps
@@ -195,6 +194,7 @@ $ ./peersharesd getnetworkghps
 ```
 $ ./peersharesd getnewaddress [account]
 ```
+Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account]. 
 
 **getpeercoinaddresses** 
 ```
@@ -205,16 +205,19 @@ $ ./peersharesd getpeercoinaddresses <account>
 ```
 $ ./peersharesd getpeerinfo
 ```
+Returns data about each connected node. 
 
 **getreceivedbyaccount**
 ```
 $ ./peersharesd getreceivedbyaccount <account> [minconf=1]
 ```
+Returns the total amount received by addresses with [account] in transactions with at least [minconf] confirmations. If [account] not provided return will include all transactions to all accounts.
 
 **getreceivedbyaddress**
 ```
 $ ./peersharesd getreceivedbyaddress <ppcoinaddress> [minconf=1]
 ```
+Returns the amount received by <ppcoinaddress> in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. 
 
 **gettransaction**
 ```
