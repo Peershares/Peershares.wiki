@@ -76,18 +76,23 @@ Returns the list of addresses for the given account.
 
 **getbalance** 
 ```
-$ ./peersharesd <account> [minconf=1]
+$ ./peersharesd getbalance <account> [minconf=1]
 ```
 If [account] is not specified, returns the server's total available balance.
 If [account] is specified, returns the balance in the account. 
 
 **getblock** 
 ```
-$ ./peersharesd <hash> [txinfo]
+$ ./peersharesd getblock <hash> [txinfo]
 ```
 Returns information about the block with the given hash. 
 
 **getblockcount**
+```
+$ ./peersharesd getblockcount
+```
+Returns the number of blocks in the longest block chain. 
+
 
 **getblockhash** <index>
 
