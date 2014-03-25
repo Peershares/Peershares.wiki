@@ -262,41 +262,60 @@ If [data] is specified, tries to solve the block and returns true if it was succ
 ```
 $ ./peersharesd help [command]
 ```
+List commands, or get help for a command. 
 
 **importprivkey**
 ```
 $ ./peersharesd importprivkey <ppcoinprivkey> [label]
 ```
+Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a rescan is done, looking for existing transactions.
 
 **keypoolrefill**
 ```
 $ ./peersharesd keypoolrefill
 ```
+Fills the keypool, requires wallet passphrase to be set. 
 
 **listaccounts**
 ```
 $ ./peersharesd listaccounts [minconf=1]
 ```
+Returns Object that has account names as keys, account balances as values. 
 
 **listreceivedbyaccount**
 ```
 $ ./peersharesd listreceivedbyaccount [minconf=1] [includeempty=false]
 ```
+Returns an array of objects containing:
+
+    "account" : the account of the receiving addresses
+    "amount" : total amount received by addresses with this account
+    "confirmations" : number of confirmations of the most recent transaction included 
 
 **listreceivedbyaddress**
 ```
 $ ./peersharesd listreceivedbyaddress [minconf=1] [includeempty=false]
 ```
+Returns an array of objects containing:
+
+    "address" : receiving address
+    "account" : the account of the receiving address
+    "amount" : total amount received by the address
+    "confirmations" : number of confirmations of the most recent transaction included 
+
+To get a list of accounts on the system, execute ppcoind listreceivedbyaddress 0 true 
 
 **listsinceblock**
 ```
 $ ./peersharesd listsinceblock [blockhash] [target-confirmations]
 ```
+Get all transactions in blocks since block [blockhash], or all transactions if omitted.
 
 **listtransactions**
 ```
 $ ./peersharesd listtransactions [account] [count=10] [from=0]
 ```
+Returns up to [count] most recent transactions skipping the first [from] transactions for account [account]. If [account] not provided it'll return recent transactions from all accounts. 
 
 **makekeypair**
 ```
@@ -307,6 +326,7 @@ $ ./peersharesd makekeypair [prefix]
 ```
 $ ./peersharesd move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
 ```
+Move from one account in your wallet to another 
 
 **repairwallet**
 ```
