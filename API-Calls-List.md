@@ -163,8 +163,10 @@ keypoolsize
 paytxfee
 errors
 ```
+
 Example output:
 
+```
 {
     "version" : "v0.3.0ppc-95-g0118ef1-beta",
     "protocolversion" : 60003,
@@ -192,20 +194,20 @@ $ ./peersharesd getmininginfo
 ```
 Returns an object containing mining-related information:
 ```
-
-    blocks
-    currentblocksize
-    currentblocktx
-    difficulty
-    errors
-    generate
-    genproclimit
-    hashespersec
-    pooledtx
-    testnet
+blocks
+currentblocksize
+currentblocktx
+difficulty
+errors
+generate
+genproclimit
+hashespersec
+pooledtx
+testnet
 ```
 
 Example:
+
 ```
 {
     "blocks" : 158,
