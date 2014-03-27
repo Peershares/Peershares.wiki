@@ -11,7 +11,10 @@ STATUS: DRAFT
 * The other node will run with a standard _peershares.conf_
 * Between blocks 1 and 400, proof-of-work mining will commence, and pay the mining node a reward of 2500 shares per block.
 * After block 400 is paid, the mining node will control 100% of the available 1.0M shares.
-* At block 401, proof-of-stake minting will kick in
+* At block 401, proof-of-stake minting is supposed to kick in (but doesn't)
+* Stop the nodes' daemons with `./peersharesd stop`
+* Restart the nodes' daemons with `./peersharesd -daemon -testnet`
+* Network should resume, and proof-of-stake should pick up
 
 Notes:
 
@@ -142,6 +145,264 @@ Output from `listtransactions` on the mining node:
         "blockindex" : 0,
         "txid" : "6ed50cc8a307c1ecd0d2517c511087704eb3d9cb19e5ef940404342eb1f415f1",
         "time" : 1395890370
+    }
+]
+```
+
+After restart of the network, post-block 400. From `getinfo` on the node with the shares (previously the mining node, now the minting node):
+
+```
+{
+    "version" : "v0.3.0ppc-132-ge05f93f-dirty-beta",
+    "protocolversion" : 60003,
+    "walletversion" : 60000,
+    "balance" : 802500.00000000,
+    "newmint" : 190000.00000000,
+    "stake" : 7500.00000000,
+    "blocks" : 403,
+    "moneysupply" : 1000000.00000000,
+    "connections" : 2,
+    "proxy" : "",
+    "ip" : "172.15.131.27",
+    "difficulty" : 0.00024887,
+    "testnet" : true,
+    "keypoololdest" : 1395890314,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.01000000,
+    "errors" : ""
+}
+```
+
+Sample output from debug.log, showing a block solved with stake:
+
+```
+new block found  
+  hash: a9a9e693edb98dc231eaceb6fed2b5ee55a5854f83a130181ac06795f2d7f374  
+target: 0000ffff00000000000000000000000000000000000000000000000000000000
+CBlock(hash=a9a9e693edb98dc231ea, ver=1, hashPrevBlock=bd3652551a5f25106d3d, hashMerkleRoot=ccb3cd0882, nTime=1395892291, nBits=1f00ffff, nNonce=0, vtx=2, vchBlockSig=3045022100a625f502be8c41dd824f232b8c15d052f280f00e7565b6c01eac8d59bc6968df022011d0c940b314b84367fb47098f494031cf58601d22d6de36d62171f25d3b07e8)
+  Coinbase(hash=0eefbea1c4, nTime=1395892291, ver=1, vin.size=1, vout.size=1, nLockTime=0)
+    CTxIn(COutPoint(0000000000, -1), coinbase 0443a03353010c062f503253482f)
+    CTxOut(empty)
+  Coinstake(hash=6659e9853d, nTime=1395892291, ver=1, vin.size=1, vout.size=3, nLockTime=0)
+    CTxIn(COutPoint(4a620689cb, 0), scriptSig=304502206fc0958fd8fe922c)
+    CTxOut(empty)
+    CTxOut(nValue=1250.00, scriptPubKey=02702da61753e3db0e527f22018b3911c20233b8dc96b36721d5be0864c2c453e5 OP_CHECKSIG)
+    CTxOut(nValue=1250.00, scriptPubKey=02702da61753e3db0e527f22018b3911c20233b8dc96b36721d5be0864c2c453e5 OP_CHECKSIG)
+  vMerkleTree: 0eefbea1c4 6659e9853d ccb3cd0882 
+2014-03-27 03:51:31 UTC generated 0.00
+keypool keep 403
+AddToWallet 6659e9853d  new
+WalletUpdateSpent found spent coin 2500.00ppc 4a620689cb4f36ac0e96060e3501c985ae1af3bcd08b53b18ccf07ae50885e70
+SetBestChain: new best=a9a9e693edb98dc231ea  height=402  trust=131475  moneysupply=1000000.00
+ProcessBlock: ACCEPTED
+```
+
+From the minting node, `listtransactions` (post-block 400):
+
+```
+[
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 8,
+        "blockhash" : "00000e0f293365d5cced7f0ffc326e8d8a6ee6d63e2f9db9f92878acf12e0c1f",
+        "blockindex" : 0,
+        "txid" : "2fe6768da7fc9c00cbc43190317635b001bb29a87bd000fdb36f20fa32bf8298",
+        "time" : 1395890367
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 10,
+        "blockhash" : "000006f24e466a07df040295c801dc078f1527249136614b9c38087c412cecbd",
+        "blockindex" : 0,
+        "txid" : "b177b892966a9cf0e55ee8b046f48e4c43fd30859dfb4faf08fa1ed921a005b1",
+        "time" : 1395890367
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 9,
+        "blockhash" : "00000f85528eda6ee42e6c4a0d76db0511ef7ee5f2d932860670347379cb932f",
+        "blockindex" : 0,
+        "txid" : "dfc55cf40fef2e3732c8752556676a99a29131187758d1a16b6b8d45f3da41c8",
+        "time" : 1395890367
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 6,
+        "blockhash" : "0000051c4e1abe1684306d0257e4cf38dfe0747f4fab5a2f7c42334970e535b5",
+        "blockindex" : 0,
+        "txid" : "157d7e2f66aca52c4b9f6844f2fececd4b16f7670c10289ebb9338fe93f3dcc4",
+        "time" : 1395890368
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 7,
+        "blockhash" : "0000096c6ae747bf692389ecfebd5f7e94b2b37087ed42b0a28cb51f179277d9",
+        "blockindex" : 0,
+        "txid" : "3a37b4af835dbe09d1e8dd6a87026e44f581652e9bfa67ee5371ceaad011fc9e",
+        "time" : 1395890368
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 5,
+        "blockhash" : "0000027bb8b2c8ecd025a7bd091b1914e2684e36bb9f50e39bc38d26001ba403",
+        "blockindex" : 0,
+        "txid" : "e4c3e1cdde62191972205b6c76b9203307132b49f3ac4a1ea876e25f90082a22",
+        "time" : 1395890369
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 4,
+        "blockhash" : "00000f31b737fe1d2f259084298f3dd6ee755027a65d3504f13e92c24c9a0334",
+        "blockindex" : 0,
+        "txid" : "6ed50cc8a307c1ecd0d2517c511087704eb3d9cb19e5ef940404342eb1f415f1",
+        "time" : 1395890370
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 3,
+        "blockhash" : "bd3652551a5f25106d3d079d20dca5d3bf5635e206940a78dae3702150dc6035",
+        "blockindex" : 1,
+        "txid" : "d4705859196be390db2058da70b43ef89108ab3012d7c7d348f952e2ca6d871c",
+        "time" : 1395892285
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 2,
+        "blockhash" : "a9a9e693edb98dc231eaceb6fed2b5ee55a5854f83a130181ac06795f2d7f374",
+        "blockindex" : 1,
+        "txid" : "6659e9853d9fe2ce1a3b3daaac31c0c8949b5660efd6130fe51261ff654bd6d3",
+        "time" : 1395892291
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 1,
+        "blockhash" : "89916c868a19c8795ee464c732a233e74edb9e54dec3fe2c0b2026375970394e",
+        "blockindex" : 1,
+        "txid" : "46238627534c878b68d9d09accfe22c6ae427a32f1e2c188cc90f2116e52ee34",
+        "time" : 1395892331
+    }
+]
+tester@testy01:~/.peershares$ ./ppcoind listtransactions
+[
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 11,
+        "blockhash" : "00000f85528eda6ee42e6c4a0d76db0511ef7ee5f2d932860670347379cb932f",
+        "blockindex" : 0,
+        "txid" : "dfc55cf40fef2e3732c8752556676a99a29131187758d1a16b6b8d45f3da41c8",
+        "time" : 1395890367
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 8,
+        "blockhash" : "0000051c4e1abe1684306d0257e4cf38dfe0747f4fab5a2f7c42334970e535b5",
+        "blockindex" : 0,
+        "txid" : "157d7e2f66aca52c4b9f6844f2fececd4b16f7670c10289ebb9338fe93f3dcc4",
+        "time" : 1395890368
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 9,
+        "blockhash" : "0000096c6ae747bf692389ecfebd5f7e94b2b37087ed42b0a28cb51f179277d9",
+        "blockindex" : 0,
+        "txid" : "3a37b4af835dbe09d1e8dd6a87026e44f581652e9bfa67ee5371ceaad011fc9e",
+        "time" : 1395890368
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 7,
+        "blockhash" : "0000027bb8b2c8ecd025a7bd091b1914e2684e36bb9f50e39bc38d26001ba403",
+        "blockindex" : 0,
+        "txid" : "e4c3e1cdde62191972205b6c76b9203307132b49f3ac4a1ea876e25f90082a22",
+        "time" : 1395890369
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 6,
+        "blockhash" : "00000f31b737fe1d2f259084298f3dd6ee755027a65d3504f13e92c24c9a0334",
+        "blockindex" : 0,
+        "txid" : "6ed50cc8a307c1ecd0d2517c511087704eb3d9cb19e5ef940404342eb1f415f1",
+        "time" : 1395890370
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 5,
+        "blockhash" : "bd3652551a5f25106d3d079d20dca5d3bf5635e206940a78dae3702150dc6035",
+        "blockindex" : 1,
+        "txid" : "d4705859196be390db2058da70b43ef89108ab3012d7c7d348f952e2ca6d871c",
+        "time" : 1395892285
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 4,
+        "blockhash" : "a9a9e693edb98dc231eaceb6fed2b5ee55a5854f83a130181ac06795f2d7f374",
+        "blockindex" : 1,
+        "txid" : "6659e9853d9fe2ce1a3b3daaac31c0c8949b5660efd6130fe51261ff654bd6d3",
+        "time" : 1395892291
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 3,
+        "blockhash" : "89916c868a19c8795ee464c732a233e74edb9e54dec3fe2c0b2026375970394e",
+        "blockindex" : 1,
+        "txid" : "46238627534c878b68d9d09accfe22c6ae427a32f1e2c188cc90f2116e52ee34",
+        "time" : 1395892331
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 2,
+        "blockhash" : "0789d755967e954cd9d8000054645770987b8f538ac8633018c3a3ede5d1d232",
+        "blockindex" : 1,
+        "txid" : "f32dd6263713a7ea3f18cc2e417df3d0463361976bbe2edffd490c616ed3082a",
+        "time" : 1395892384
+    },
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 2500.00000000,
+        "confirmations" : 1,
+        "blockhash" : "93cd74fafff1b39579ad1a038a11c24c98c214d3999f76387e4c965cf566eec4",
+        "blockindex" : 1,
+        "txid" : "f1c312599e854afac9527970615bf972384eb12b6f828a16fa857d01a463372a",
+        "time" : 1395892394
     }
 ]
 ```
