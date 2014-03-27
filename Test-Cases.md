@@ -26,7 +26,7 @@ STATUS: DRAFT
 
 1. With relatively fast block times (on testnet) it's unclear if the current rate of "M1" inflation would be able to keep up with the deflation caused by the fixed 0.01 share TX fee _(Note: This is supposition, at this time, but we need additional modeling to validate if it is a concern)_
 
-**Notes:**
+**Test Data**:
 
 At block 400, the network "stalled" and proof-of-stake did not start up as expected. Block 400 output of `getinfo` on the mining node:
 
