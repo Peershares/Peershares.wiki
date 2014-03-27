@@ -129,7 +129,7 @@ Returns the proof-of-work difficulty as a multiple of the minimum difficulty.
 ```
 $ ./peersharesd getgenerate
 ```
-Returns true or false whether bitcoind is currently generating hashes.
+Returns true or false whether peersharesd is currently generating hashes.
 
 **gethashespersec**
 ```
@@ -141,8 +141,30 @@ Returns a recent hashes per second performance measurement while generating.
 ```
 $ ./peersharesd getinfo
 ```
-Returns an object containing various state info:
+
+Returns an object containing various state info, including:
+
 ```
+version
+protocolversion
+walletversion
+balance
+new mint
+stake
+blocks
+moneysupply
+connections
+proxy
+ip
+difficulty
+testnet
+keypoololdest
+keypoolsize
+paytxfee
+errors
+```
+Example output:
+
 {
     "version" : "v0.3.0ppc-95-g0118ef1-beta",
     "protocolversion" : 60003,
