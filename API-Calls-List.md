@@ -347,6 +347,24 @@ $ ./peersharesd listtransactions [account] [count=10] [from=0]
 ```
 Returns up to [count] most recent transactions skipping the first [from] transactions for account [account]. If [account] not provided it'll return recent transactions from all accounts. 
 
+Example output:
+```
+    {
+        "account" : "",
+        "category" : "immature",
+        "amount" : 312.50000000,
+        "confirmations" : 9,
+        "blockhash" : "ff7e17b98819b5a24548e697a85ee0be03074532cb05e184f4865c4ced1565ff",
+        "blockindex" : 1,
+        "txid" : "13070cf5b090fa5fc87fc95468276f3b6a66f1d0c75a0d48869280a78a934d0f",
+        "time" : 1395950332
+    }
+```
+To save a list of the first 500 transactions to a text file, use:
+```
+$ ./peersharesd listtransactions "" 500 0 > transactions.txt
+```
+
 **makekeypair**
 ```
 $ ./peersharesd makekeypair [prefix]
@@ -392,11 +410,14 @@ $ ./peersharesd sendtoaddress <ppcoinaddress> <amount> [comment] [comment-to]
 ```
 $ ./peersharesd setaccount <ppcoinaddress> <account>
 ```
+Sets the account associated with the given address. Assigning address that is already assigned to the same account will create a new address associated with that account. 
 
 **setgenerate**
 ```
 $ ./peersharesd setgenerate <generate> [genproclimit]
 ```
+<generate> is true or false to turn generation on or off.
+Generation is limited to [genproclimit] processors, -1 is unlimited. 
 
 **settxfee**
 ```
@@ -407,20 +428,35 @@ $ ./peersharesd settxfee <amount>
 ```
 $ ./peersharesd signmessage <ppcoinaddress> <message>
 ```
+Sign a message with the private key of an address. 
 
 **stop**
 ```
 $ ./peersharesd stop
 ```
+Stops the Peershares server.
 
 **submitblock**
 ```
 $ ./peersharesd submitblock <hex data> [optional-params-obj]
 ```
+Attempts to submit a new block to the network.  
 
 **validateaddress**
 ```
-$ ./peersharesd validateaddress <ppcoinaddress>
+$ ./peersharesd validateaddress <peersharesaddress>
+```
+Return information about <peersharesaddress>:
+```
+$ ./ppcoind validateaddress EGsYpM3kXoSjnVGMtmt3uVRMscTJ4hWjJL
+{
+    "isvalid" : true,
+    "address" : "EGsYpM3kXoSjnVGMtmt3uVRMscTJ4hWjJL",
+    "ismine" : true,
+    "pubkey" : "02646ad3498d8d024cf1e103c0a3d04b7bf34db7da30d2c6d84dc377322f3f6803",
+    "iscompressed" : true,
+    "account" : ""
+}
 ```
 
 **verifymessage** 
