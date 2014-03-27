@@ -463,4 +463,4 @@ $ ./ppcoind validateaddress EGsYpM3kXoSjnVGMtmt3uVRMscTJ4hWjJL
 ```
 $ ./peersharesd verifymessage <ppcoinaddress> <signature> <message>
 ```
-
+Verify a signed message. 
