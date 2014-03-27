@@ -16,7 +16,7 @@ STATUS: DRAFT
 * Restart the nodes' daemons with `./peersharesd -daemon -testnet`
 * Network should resume, and proof-of-stake should pick up
 
-Notes:
+**Notes:**
 
 At block 400, the network "stalled" and proof-of-stake did not start up as expected. Block 400 output of `getinfo` on the mining node:
 
@@ -407,6 +407,30 @@ tester@testy01:~/.peershares$ ./ppcoind listtransactions
         "time" : 1395892394
     }
 ]
+```
+
+After block 453, using `getinfo` on the minting node:
+
+```
+{
+    "version" : "v0.3.0ppc-132-ge05f93f-dirty-beta",
+    "protocolversion" : 60003,
+    "walletversion" : 60000,
+    "balance" : 802500.00000000,
+    "newmint" : 65000.00000000,
+    "stake" : 132500.00000000,
+    "blocks" : 453,
+    "moneysupply" : 1000000.00000000,
+    "connections" : 2,
+    "proxy" : "",
+    "ip" : "172.15.131.27",
+    "difficulty" : 0.00024887,
+    "testnet" : true,
+    "keypoololdest" : 1395890342,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.01000000,
+    "errors" : ""
+}
 ```
 
 **Multi-Miner Variation**
