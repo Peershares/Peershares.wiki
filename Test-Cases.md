@@ -16,6 +16,12 @@ STATUS: DRAFT
 * Restart the nodes' daemons with `./peersharesd -daemon -testnet`
 * Network should resume, and proof-of-stake should pick up
 
+**Identified Issues / Assumptions**
+1. Generated shares maturation isn't quick enough
+1. The protocol is allowing the transfer of immature shares
+1. If immature shares are allowed to be transferred, you can move into a situation where the network cannot sustain itself because there are no shares available to mint stake with
+1. With relatively fast block times (on testnet) it's unclear if the current rate of "M1" inflation would be able to keep up with the deflation caused by the fixed 0.01 share TX fee _(Note: This is supposition, at this time, but we need additional modeling to validate if it is a concern)_
+
 **Notes:**
 
 At block 400, the network "stalled" and proof-of-stake did not start up as expected. Block 400 output of `getinfo` on the mining node:
