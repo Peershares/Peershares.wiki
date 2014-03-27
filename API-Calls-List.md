@@ -223,7 +223,22 @@ Returns the amount received by <ppcoinaddress> in transactions with at least [mi
 ```
 $ ./peersharesd gettransaction <txid>
 ```
-Returns an object about the given transaction containing: 
+Returns an object about the given transaction containing:
+```
+
+    "amount" : total amount of the transaction
+    "confirmations" : number of confirmations of the transaction
+    "txid" : the transaction ID
+    "time" : time associated with the transaction.
+    "details" - An array of objects containing:
+        "account"
+        "address"
+        "category"
+        "amount"
+        "fee"
+```
+
+Example:
 ```
 {
     "amount" : -20000.00000000,
