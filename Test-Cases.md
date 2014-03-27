@@ -149,6 +149,8 @@ Output from `listtransactions` on the mining node:
 ]
 ```
 
+Mining node [debug.log](https://gist.github.com/pennybreak/9799558) file, at block 400.
+
 After restart of the network, post-block 400. From `getinfo` on the node with the shares (previously the mining node, now the minting node):
 
 ```
@@ -406,7 +408,5 @@ tester@testy01:~/.peershares$ ./ppcoind listtransactions
     }
 ]
 ```
-
-Mining node [debug.log](https://gist.github.com/pennybreak/9799558) file, at block 400.
 
 **Multi-Miner Variation**
