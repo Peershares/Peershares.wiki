@@ -24,7 +24,7 @@ TODO:
 ```
 $ ./peersharesd addmultisigaddress <nrequired> <'["key","key"]'> [account] 
 ```
-Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. 
+Add a nrequired-to-sign multisignature address to the wallet. Each key is a peershares address or hex-encoded public key. If [account] is specified, assign address to [account]. 
 
 **backupwallet**
 ```
