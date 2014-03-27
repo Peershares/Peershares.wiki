@@ -2,7 +2,7 @@ STATUS: DRAFT
 
 ## Scenario: "Frozen"
 
-### Steps to Replicate
+It has been observed that it is possible to shift the network into a state such that proof-of-stake stops ("frozen") with early-life transfers of shares from one node to another (or multiples). This testing protocol is designed to identify conditions that lead to this network state.
 
 **Single Miner Variation**
 
