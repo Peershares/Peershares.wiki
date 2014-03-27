@@ -4,6 +4,8 @@ STATUS: DRAFT
 
 It has been observed that it is possible to shift the network into a state such that proof-of-stake stops ("frozen") with early-life transfers of shares from one node to another (or multiples). This testing protocol is designed to identify conditions that lead to this network state.
 
+[Implemented Build](https://github.com/Peershares/Peershares/tree/4574c58aa9fb77a10ca7697f2ac0785a447895b1)(with a unique genesis block)
+
 **Single Miner Variation**
 
 * Launch a new TestNet network with at least two discrete nodes.
