@@ -170,6 +170,21 @@ $ ./peersharesd getmininginfo
 ```
 Returns an object containing mining-related information:
 ```
+
+    blocks
+    currentblocksize
+    currentblocktx
+    difficulty
+    errors
+    generate
+    genproclimit
+    hashespersec
+    pooledtx
+    testnet
+```
+
+Example:
+```
 {
     "blocks" : 158,
     "currentblocksize" : 1000,
