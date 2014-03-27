@@ -446,7 +446,7 @@ Attempts to submit a new block to the network.
 ```
 $ ./peersharesd validateaddress <peersharesaddress>
 ```
-Return information about <peersharesaddress>:
+Returns information about peersharesaddress:
 ```
 $ ./ppcoind validateaddress EGsYpM3kXoSjnVGMtmt3uVRMscTJ4hWjJL
 {
