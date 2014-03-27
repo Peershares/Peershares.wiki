@@ -433,4 +433,28 @@ After block 453, using `getinfo` on the minting node:
 }
 ```
 
+**Update**: After 2774 blocks, here is a [link to the output](https://dl.dropboxusercontent.com/u/280412883/test2.txt) of `listtransactions "" 3000 0` showing the current state of transaction maturation, and the output of `getinfo` on the minting node:
+
+```
+{
+    "version" : "v0.3.0ppc-132-ge05f93f-dirty-beta",
+    "protocolversion" : 60003,
+    "walletversion" : 60000,
+    "balance" : 957266.64000000,
+    "newmint" : 0.00000000,
+    "stake" : 42734.47000000,
+    "blocks" : 2774,
+    "moneysupply" : 1000001.11000000,
+    "connections" : 2,
+    "proxy" : "",
+    "ip" : "172.15.131.27",
+    "difficulty" : 0.00024887,
+    "testnet" : true,
+    "keypoololdest" : 1395926881,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.01000000,
+    "errors" : ""
+}
+```
+
 **Multi-Miner Variation**
