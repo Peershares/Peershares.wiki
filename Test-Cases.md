@@ -475,4 +475,30 @@ After block 453, using `getinfo` on the minting node:
 }
 ```
 
+**Update**: Block 8357 passed, `getinfo` output from mining/minting node:
+
+```
+{
+    "version" : "v0.3.0ppc-132-ge05f93f-dirty-beta",
+    "protocolversion" : 60003,
+    "walletversion" : 60000,
+    "balance" : 986798.04000000,
+    "newmint" : 0.00000000,
+    "stake" : 13203.12000000,
+    "blocks" : 8357,
+    "moneysupply" : 1000001.16000000,
+    "connections" : 1,
+    "proxy" : "",
+    "ip" : "172.15.131.27",
+    "difficulty" : 0.00024887,
+    "testnet" : true,
+    "keypoololdest" : 1395970468,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.01000000,
+    "errors" : ""
+}
+```
+
+[Debug.log](https://dl.dropboxusercontent.com/u/280412883/debug_freeze_test.log) file from around block 8753, post transfer testing.
+
 **Multi-Miner Variation**
