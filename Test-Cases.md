@@ -519,3 +519,4 @@ After block 453, using `getinfo` on the minting node:
 **Observations**
 
 * Proof-of-stake did NOT start automatically, under this configuration, and required us to stop the nodes and restart them
+* [Node 1's output](https://dl.dropboxusercontent.com/u/280412883/multi_miner_test_410height.txt) from `./peersharesd listtransactions "" 400 0`:
