@@ -17,14 +17,13 @@ It has been observed that it is possible to shift the network into a state such 
 * Stop the nodes' daemons with `./peersharesd stop`
 * Restart the nodes' daemons with `./peersharesd -daemon -testnet`
 * Network should resume, and proof-of-stake should pick up
-* Send a portion of shares to the non-mining/minting node (untested)
-  * Network should continue to process blocks with proof-of-stake (assumption)
-* Send a larger minority of shares to the non-mining/minting node (untested)
-  * Network should continue to process blocks with proof-of-stake (assumption)
-* Send a all of the mining/minting node's shares to the other node (untested)
-  * Network should freeze (assumption)
+* Send a portion of shares to the non-mining/minting node
+  * Network should continue to process blocks with proof-of-stake
+* Send a larger minority of shares to the non-mining/minting node
+  * Network should continue to process blocks with proof-of-stake
+* Send a all of the mining/minting node's shares to the other node
 
-**Observed (Potential) Issues / Hypotheses**
+**Observed (but unconfirmed) Issues / Hypotheses**
 
 1. Generated shares maturation isn't quick enough
 
