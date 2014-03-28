@@ -24,7 +24,7 @@ It has been observed that it is possible to shift the network into a state such 
 * Send a all of the mining/minting node's shares to the other node (untested)
   * Network should freeze (assumption)
 
-**Identified Issues / Assumptions**
+**Observed (Potential) Issues / Hypotheses**
 
 1. Generated shares maturation isn't quick enough
 
