@@ -500,4 +500,22 @@ After block 453, using `getinfo` on the minting node:
 
 [Debug.log](https://dl.dropboxusercontent.com/u/280412883/debug_freeze_test.log) file from around block 8753, post transfer testing.
 
+
 **Multi-Miner Variation**
+
+1. Launch three nodes on to a new network, each with the argument, `gen=1`, added to their _peershares.conf_ file.
+
+1. Competitively mine the first 400 blocks, at which point proof-of-stake will kick in
+
+1. Confirm that blocks > 400 continue to be processed using stake.
+
+1. Transfer amounts of shares between the nodes to confirm that the network can not be put into a state where there are no viable stakes that can be used to solve blocks.
+
+
+**Questions to address**
+
+* How many confirmations are required before a generated share is moved from "immature" to "mature"?
+
+* Does spreading out the mining effort affect how well the network handles spending the first few, large transactions?
+
+* Will proof-of-stake automatically start at block 401, or will the nodes need to be stopped and started up again like they have in the past?
