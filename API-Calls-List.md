@@ -41,7 +41,7 @@ $ ./peersharesd checkwallet
 ```
 $ ./peersharesd distribute <cutoff timestamp> <amount> [<proceed>]
 ```
-Distributes dividends after the [cutoff timestamp], in the specified [amount] of Peercoins, if [proceed] = true. Timestamp is in [Epoch](http://www.epochconverter.com/) time. **Note** that the method *exportpeercoinkeys* must be run before distributing dividends.
+Distributes dividends after the [cutoff timestamp], in the specified [amount] of Peercoins, if [proceed] = true. Timestamp is in [Epoch](http://www.epochconverter.com/) time. Note that the method *exportpeercoinkeys* must be run before distributing dividends.
 
 Example:
 ```
@@ -68,9 +68,9 @@ $ ./peersharesd exportpeercoinkeys
 ```
 Exports your private keys to Peercoin. This method takes all of your Peershare addresses, gets the associated private keys, converts them to Peercoin, and calls the RPC command *importprivkey* on the Peercoin daemon. 
 
-**Note** that the Peercoin daemon must be running for this to work.
+Note that the Peercoin daemon must be running for this method to work correctly.
 
-**Note** that this method must be run for dividend distribution to work. Otherwise, Peershares does not know where to find the Peercoins to distribute as dividends.
+Note that this method must be run before attempting to distribute dividends. Otherwise, Peershares does not know where to find the Peercoins to distribute as dividends.
 
 **getaccount**
 ```
