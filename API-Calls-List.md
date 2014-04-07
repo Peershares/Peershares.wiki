@@ -66,6 +66,11 @@ Encrypts the wallet with passphrase
 ```
 $ ./peersharesd exportpeercoinkeys
 ```
+Exports your private keys to Peercoin. This method takes all of your Peershare addresses, gets the associated private keys, converts them to Peercoin, and calls the RPC command *importprivkey* on the Peercoin daemon. 
+
+**Note** that the Peercoin daemon must be running for this to work.
+
+**Note** that this method must be run for dividend distribution to work. Otherwise, Peershares does not know where to find the Peercoins to distribute as dividends.
 
 **getaccount**
 ```
