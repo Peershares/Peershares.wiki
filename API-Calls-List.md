@@ -36,6 +36,7 @@ Copies wallet.dat to destination, which can be a directory or a path with filena
 ```
 $ ./peersharesd checkwallet
 ```
+Checks that the "spent" state of the transactions stored in the wallet matches the state on the current best blockchain.
 
 **distribute** 
 ```
