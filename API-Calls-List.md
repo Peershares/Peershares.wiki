@@ -39,8 +39,16 @@ $ ./peersharesd checkwallet
 
 **distribute** 
 ```
-$ ./peersharesd distribute <amount>
+$ ./peersharesd distribute <cutoff timestamp> <amount> [<proceed>]
 ```
+Distributes dividends after the [cutoff timestamp], in the specified [amount] of Peercoins, if [proceed] = true. Timestamp is in [Epoch](http://www.epochconverter.com/) time. **Note** that the method *exportpeercoinkeys* must be run before distributing dividends.
+
+Example:
+```
+$ ./peersharesd distribute 1396899364 5000 true
+```
+If successful, this will return a Peercoin txid, which can then be looked up with your Peercoin daemon, using the *gettransaction* method.
+
 
 **dumpprivkey** 
 ```
