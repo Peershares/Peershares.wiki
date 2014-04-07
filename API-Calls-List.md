@@ -241,17 +241,31 @@ Example:
 ```
 $ ./peersharesd getnetworkghps
 ```
+Returns the total network hash rate in Ghash per second.
 
 **getnewaddress** 
 ```
 $ ./peersharesd getnewaddress [account]
 ```
-Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account]. 
+Returns a new Peershares address for receiving payments. If [account] is specified, payments received with the address will be credited to [account]. 
 
 **getpeercoinaddresses** 
 ```
 $ ./peersharesd getpeercoinaddresses <account>
 ```
+This method works like *getaddressesbyaccount* except that it returns a map of Peershares addresses to their associated Peercoin address.
+
+Example:
+```
+$ ./peersharesd getpeercoinaddresses ''
+{
+    "DtJmPsz7XjqY3TRnNYGzRVkbkXtpA3AgV4" : "mg1RBTXsczSkehSdJgbAjQFkUPFLLR4qv7",
+    "E6UyVzkroQ9ZZnAckxQGVgQVCKTfgCFCrE" : "mtBdHaJcteknB2BTh6iSoaudvApBpo63sX",
+    "E89dzcm4gcsCSmiVgTUCZjZAGCbLzmpvue" : "murHnCJpmsUR41jLcbnNse4Jz3ws692zFc",
+    "EFWefRKhxPtq2BrqPt4eBXkEqQPKMaFrko" : "n3DJSzsU3eW3dRsgL2NpVSFPZFjqWbEf9V"
+}
+```
+Note that the Peershares addresses are on the left and the Peercoin addresses on the right. These are the Peercoin addresses that get exported when you run the method *exportpeercoinkeys*.
 
 **getpeerinfo**
 ```
