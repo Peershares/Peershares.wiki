@@ -34,6 +34,7 @@ C:\> set PATH=%PATH%;C:\MinGW\bin
 Install with all defaults
 
 Open a MinGW shell (MSYS) – **Start>All Programs>MinGW>MinGW Shell**
+
 Run this command: 
 ```
 $ mingw-get install msys-perl 
