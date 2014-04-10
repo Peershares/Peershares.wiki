@@ -109,7 +109,7 @@ mingw32make.bat
  
 **3.5** Download a zip file of the latest [Peershares](https://github.com/Peershares/Peershares) master
 
-Extract the files to C:\Peershares
+Extract the files to **C:\Peershares**
 
 Open **C:\Peershares\src\makefile.mingw** in a text editor and edit the following lines to match:
 ```
