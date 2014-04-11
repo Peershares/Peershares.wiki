@@ -28,7 +28,7 @@ From a Windows command prompt:
 C:\> set PATH=%PATH%;C:\MinGW\bin
 ```
 
-#### 2. Download and install [Active Pear 5.16.3 x86](http://www.activestate.com/activeperl/downloads) 
+#### 2. Download and install [Active Perl 5.16.3 x86](http://www.activestate.com/activeperl/downloads) 
 (x64 version has issues with the MinGW build that we are using)
 
 Install with all defaults
