@@ -108,7 +108,7 @@ copy *.h miniupnpc
 
 ... and make
 ```
-C:\> mingw32make.bat
+C:\Deps\miniupnpc-1.6.20120509\> mingw32make.bat
 ```
  
 **3.5** Download a zip file of the latest [Peershares master](https://github.com/Peershares/Peershares) from [https://github.com/Peershares/Peershares](https://github.com/Peershares/Peershares)
