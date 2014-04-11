@@ -1,6 +1,6 @@
 ## How to build a headless Windows daemon - peersharesd.exe
 
-#### 1. Download and install version 20120426 (mingw-get-inst-20120426.exe) of [MinGW](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/)
+#### 1. Download and install version 20120426 (mingw-get-inst-20120426.exe) of [MinGW](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/) from this link: [http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/)
 
 Double click the installer and click **Next** at the welcome screen
 
