@@ -49,7 +49,7 @@ C:\> md C:\Deps
 
 **3.1** Download [OpenSSL-1.0.1g](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) from [http://www.openssl.org/source/openssl-1.0.1g.tar.gz](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) to C:\Deps
 
-From a MinGw shell (MSYS), unpack the source archive with tar (this will avoid symlink issues) then configure and make:
+From a MinGW shell (MSYS), unpack the source archive with tar (this will avoid symlink issues) then configure and make:
 ```
 $ cd /c/Deps
 $ tar xvfz openssl-1.0.1g.tar.gz
