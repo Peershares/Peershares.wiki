@@ -1,6 +1,6 @@
 ## How to build a headless Windows daemon - peersharesd.exe
 
-#### 1. Download and install version 20120426 (mingw-get-inst-20120426.exe) of [MinGW](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/) from this link: [http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/)
+#### 1. Download and install version 20120426 (mingw-get-inst-20120426.exe) of [MinGW](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/) from [http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/](http://sourceforge.net/projects/mingw/files/OldFiles/mingw-get-inst/mingw-get-inst-20120426/)
 
 Double click the installer and click **Next** at the welcome screen
 
@@ -47,7 +47,7 @@ Create a dependencies directory on you C:\ dive ...
 C:\> md C:\Deps
 ```
 
-**3.1** Download [OpenSSL-1.0.1g](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) from this link [http://www.openssl.org/source/openssl-1.0.1g.tar.gz](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) to C:\Deps
+**3.1** Download [OpenSSL-1.0.1g](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) from [http://www.openssl.org/source/openssl-1.0.1g.tar.gz](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) to C:\Deps
 
 From a MinGw shell (MSYS), unpack the source archive with tar (this will avoid symlink issues) then configure and make:
 ```
