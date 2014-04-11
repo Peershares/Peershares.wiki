@@ -42,24 +42,28 @@ $ mingw-get install msys-perl
 
 #### 3. Download, unpack and build required dependencies. 
 
-**3.1** Download the latest version of [OpenSSL](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) to your root C:\ drive
+Create a dependencies directory on you C:\ dive ...
+```
+C:\> md C:\Deps
+```
+
+**3.1** Download [OpenSSL-1.0.1g](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) from this link [http://www.openssl.org/source/openssl-1.0.1g.tar.gz](http://www.openssl.org/source/openssl-1.0.1g.tar.gz) to C:\Deps
 
 From a MinGw shell (MSYS), unpack the source archive with tar (this will avoid symlink issues) then configure and make:
 ```
-$ cd /c
+$ cd /c/Deps
 $ tar xvfz openssl-1.0.1g.tar.gz
 $ cd openssl-1.0.1g
 $ ./config
 $ make
 ``` 
 
-**3.2** Download [Berkeley DB](http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz)
-We'll use version 4.8 to preserve binary wallet compatibility. 
+**3.2** Download [Berkeley DB 4.8.30](http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz) from [http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz](http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz) to C:\Deps 
 
 From a MinGW shell (MSYS) unpack the source archive, configure, edit line 113 of db.h then make:
 
 ```
-$ cd /c 
+$ cd /c/Deps
 $ tar xvfz db-4.8.30.NC.tar.gz
 $ cd db-4.8.30.NC/build_unix
 $ ../dist/configure --disable-replication --enable-mingw --enable-cxx 
@@ -80,51 +84,51 @@ Now you can make:
 $ make
 ```
 
-**3.3** Download [Boost](http://sourceforge.net/projects/boost/files/boost/1.55.0/)
+**3.3** Download [Boost 1.55.0](http://sourceforge.net/projects/boost/files/boost/1.55.0/) from [http://sourceforge.net/projects/boost/files/boost/1.55.0/](http://sourceforge.net/projects/boost/files/boost/1.55.0/) to C:\Deps
  
 Unzip boost inside your root C:\ folder, then bootstrap and compile from a Windows command prompt:
 ``` 
-C:\> cd C:\boost_1_55_0\
+C:\> cd C:\Deps\boost_1_55_0\
 C:\> bootstrap.bat mingw
 C:\> b2 --build-type=complete --with-chrono --with-filesystem --with-program_options –-with-system --with-thread toolset=gcc stage
 ```
 
 (go get a cup of coffee … this takes a minute)
 
-**3.4** Download [MiniUPNPC](http://miniupnp.free.fr/files/miniupnpc-1.6.20120509.tar.gz)
+**3.4** Download [MiniUPNPC-1.6.20120509](http://miniupnp.free.fr/files/miniupnpc-1.6.20120509.tar.gz) from [http://miniupnp.free.fr/files/miniupnpc-1.6.20120509.tar.gz](http://miniupnp.free.fr/files/miniupnpc-1.6.20120509.tar.gz)
 
-Untar to C:\miniupnpc-1.6.20120509 and copy all .h files to C:\miniupnpc-1.6.20120509\miniupnpc
+Untar to C:\Deps\miniupnpc-1.6.20120509 and copy all .h files to C:\miniupnpc-1.6.20120509\miniupnpc
 
 From a Windows command prompt:
 ```
-cd c:\miniupnpc-1.6.20120509
+cd c:\Deps\miniupnpc-1.6.20120509
 md miniupnpc
 copy *.h miniupnpc
 ```
 
 ... and make
 ```
-mingw32make.bat
+C:\> mingw32make.bat
 ```
  
-**3.5** Download a zip file of the latest [Peershares](https://github.com/Peershares/Peershares) master
+**3.5** Download a zip file of the latest [Peershares master](https://github.com/Peershares/Peershares) from [https://github.com/Peershares/Peershares](https://github.com/Peershares/Peershares)
 
 Extract the files to **C:\Peershares**
 
 Open **C:\Peershares\src\makefile.mingw** in a text editor and edit the following lines to match:
 ```
-L66:  -I"C:\boost_1_55_0" \
-L67:  -I"C:\db-4.8.30.NC\build_unix" \
-L68:  -I"C:\openssl-1.0.1g\include"
-L71:  -L"C:\boost_1_55_0\stage\lib" \
-L72:  -L"C:\db-4.8.30.NC\build_unix" \
-L73:  -L"C:\openssl-1.0.1g"
+L66:  -I"C:\Deps\boost_1_55_0" \
+L67:  -I"C:\Deps\db-4.8.30.NC\build_unix" \
+L68:  -I"C:\Deps\openssl-1.0.1g\include"
+L71:  -L"C:\Deps\boost_1_55_0\stage\lib" \
+L72:  -L"C:\Deps\db-4.8.30.NC\build_unix" \
+L73:  -L"C:\Deps\openssl-1.0.1g"
 L76:  -l boost_system-mgw46-mt-s-1_55 \
 L77:  -l boost_filesystem-mgw46-mt-s-1_55 \
 L78:  -l boost_program_options-mgw46-mt-s-1_55 \
 L79:  -l boost_thread-mgw46-mt-s-1_55 \
-L91:  INCLUDEPATHS += -I"C:\miniupnpc-1.6.20120509"
-L92:  LIBPATHS += -L"C:\miniupnpc-1.6.20120509"
+L91:  INCLUDEPATHS += -I"C:\Deps\miniupnpc-1.6.20120509"
+L92:  LIBPATHS += -L"C:\Deps\miniupnpc-1.6.20120509"
 ```
 
 #### 4. Compile the Peershares build 
