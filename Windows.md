@@ -101,7 +101,7 @@ Untar to C:\Deps\miniupnpc-1.6.20120509 and copy all .h files to C:\miniupnpc-1.
 
 From a Windows command prompt:
 ```
-cd c:\Deps\miniupnpc-1.6.20120509
+C:\> cd c:\Deps\miniupnpc-1.6.20120509
 md miniupnpc
 copy *.h miniupnpc
 ```
