@@ -42,7 +42,7 @@ $ mingw-get install msys-perl
 
 #### 3. Download, unpack and build required dependencies. 
 
-Create a dependencies directory on you C:\ dive ...
+Create a dependencies directory on you C:\ drive ...
 ```
 C:\> md C:\Deps
 ```
