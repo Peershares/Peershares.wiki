@@ -1,3 +1,5 @@
+###Building headless Peershares and Peershares Qt on Windows
+
 **1. Prepare your build system.**
 I strongly suggest setting up a clean Windows 7 virtual machine via Virtualbox or similar, with 7zip and Notepad++ installed.
 
