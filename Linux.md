@@ -33,7 +33,7 @@ $ git clone https://github.com/Peershares/Peershares.git
 
 ```
 $ cd Peershares/src
-$ make -f makefile.unix USE_UPNP=
+$ make -f makefile.unix
 # daemon will be compiled, then move to newly created directory
 $ mv peersharesd ~/.Peershares/
 $ cd ~/.Peershares/
