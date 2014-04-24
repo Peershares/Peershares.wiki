@@ -13,6 +13,7 @@ Install the MacPorts package manager, if you haven't already. If you have, you m
 -mmacosx-version-min=10.6 -arch i386 -isysroot $(xcode-select --print-path)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
 ```
 
+
 The makefile and QT project file assume a build for a 32-bit target for maximum compatibility, so you will need to edit _/opt/local/etc/macports/macports.conf_ to include the `macosx_deployment_target` and uncomment the `build_arch` setting:
 
 ```
@@ -27,6 +28,7 @@ macosx_deployment_target 10.6
 build_arch                      i386
 ```
 
+
 > **Note**: If you had already installed dependencies, prior to updating the build flags, you'll need to clear out your current installed ports and then compile them. Following this step will clear out ALL existing MacPorts ports, so use with caution. You may be better suited individually targeting the dependencies used to build Peershares, if you have specific environmental settings for other development work.
 > ```
 > port list installed | cut -f 1 -d' ' | uniq > /tmp/portsinstalled
@@ -36,22 +38,27 @@ build_arch                      i386
 > Once any ports have been identified and cleaned out, go ahead and recompile the dependencies with the correct flags.
 
 ```
-sudo port install db48@+no_java openssl miniupnpc qrencode
+sudo port install db48@+no_java openssl miniupnpc qrencode wget
 ```
 
-**Also Important**: The current version of boost (1.55.01 at time of writing) does not work with i386 builds. You will need to install 1.47.0 from MacPorts' SVN (svn co --revision 85591 http://svn.macports.org/repository/macports/trunk/dports/devel/boost). Ref: [Installing an older port](https://trac.macports.org/wiki/howto/InstallingOlderPort)
 
-Install Subversion. This step is optional for Mac OS X 10.5 Leopard and later, which already include a Subversion client, but you may want to install it from MacPorts anyway because its version is likely newer than the one included with your operating system:
-
-```
-sudo port install subversion
-```
-Check out the port with Subversion:
+**Also Important**: As of December 2012, the boost port does not obey `macosx_deployment_target`. Gavin Andresen of the Bitcoin development has created a [fixed version of the boost portfile](http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip). From the _README.txt_ (located inside the zip file that you'll download):
 
 ```
-svn co --revision 85591 http://svn.macports.org/repository/macports/trunk/dports/devel/boost
+mkdir -p $HOME/macports/devel
+cd $HOME/macports/devel
+wget http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip
+unzip boost_macports_fix.zip
+
+cd boost
+sudo port install
 ```
-This will create a _boost_ directory in your current location, and populates that with everything the port needs to build. 
+Once Boost is installed, you'll need to configure MacPorts to look in $HOME/macports, so edit _/opt/local/etc/macports/sources.conf_ and add:
+
+```
+file:///Users/... your login name .../macports
+```
+
 
 Install the QT 4.8 framework libraries for OS X:
 
