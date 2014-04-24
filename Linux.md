@@ -13,9 +13,9 @@ $ sudo apt-get install git build-essential g++ libssl-dev libdb-dev libdb++-dev 
 ```
 $ mkdir miniupnpc
 $ cd miniupnpc
-$ wget "http://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-1.8.20131209.tar.gz"
-$ tar -zxvf download.php?file=miniupnpc-1.8.20131209.tar.gz
-$ cd miniupnpc-1.8.20131209/
+$ wget "http://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-1.9.tar.gz"
+$ tar -zxvf download.php?file=miniupnpc-1.9.tar.gz
+$ cd miniupnpc-1.9/
 $ sudo make install
 $ cd ~/
 ```
