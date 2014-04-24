@@ -1,3 +1,7 @@
+Tested and confirmed to work under OS X 10.8.5 "Mountain Lion". 
+
+In testing, OS X 10.9.x "Mavericks," could be used to build the daemon, but problems were encountered while building the QT client.
+
 # Install XCode
 (tested under 4.6.2)
 
