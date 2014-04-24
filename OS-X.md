@@ -7,7 +7,8 @@
 # Environment Setup
 1. with MacPorts
 1. with Homebrew
-1. by hand (have fun, you're on your own!)
+1. Manually
+
 ## MacPorts 
 
 Install the MacPorts package manager, if you haven't already. If you have, you may need to update the installed libraries to match the required compilation flags. All dependencies should be compiled with these flags:
