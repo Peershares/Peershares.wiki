@@ -1,10 +1,14 @@
-# Install XCode (tested under 4.6.2)
+# Install XCode
+(tested under 4.6.2)
 
 1. Once installed, active the Xcode Command Line Tools extension
 1. Install the Mac OS X 10.6 Core Library
 
 # Environment Setup
-## Using MacPorts 
+1. with MacPorts
+1. with Homebrew
+1. by hand (have fun, you're on your own!)
+## MacPorts 
 
 Install the MacPorts package manager, if you haven't already. If you have, you may need to update the installed libraries to match the required compilation flags. All dependencies should be compiled with these flags:
 
@@ -43,7 +47,7 @@ sudo port install db48@+no_java openssl miniupnpc qrencode wget
 This may take a while, and, depending on how your system is set up, you may be prompted to install an update to Java (which, presumably is for one of the dependencies other than Berkeley-DB 4.8).
 
 ### Install Boost
-**Also Important**: As of December 2012, the boost port does not obey `macosx_deployment_target`. Gavin Andresen of the Bitcoin development has created a [fixed version of the boost portfile](http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip). From the _README.txt_ (located inside the zip file that you'll download):
+**Important**: As of December 2012, the boost port does not obey `macosx_deployment_target`. Gavin Andresen of the Bitcoin development has created a [fixed version of the boost portfile](http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip). From the _README.txt_ (located inside the zip file that you'll download):
 
 ```
 mkdir -p $HOME/macports/devel
