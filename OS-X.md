@@ -1,10 +1,9 @@
-# Install Dependencies
-
-## Install XCode (tested under 4.6.2)
+# Install XCode (tested under 4.6.2)
 
 1. Once installed, active the Xcode Command Line Tools extension
 1. Install the Mac OS X 10.6 Core Library
 
+# Environment Setup
 ## Using MacPorts 
 
 Install the MacPorts package manager, if you haven't already. If you have, you may need to update the installed libraries to match the required compilation flags. All dependencies should be compiled with these flags:
@@ -13,7 +12,7 @@ Install the MacPorts package manager, if you haven't already. If you have, you m
 -mmacosx-version-min=10.6 -arch i386 -isysroot $(xcode-select --print-path)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
 ```
 
-
+### Configure MacPorts to compile dependencies with the correct flags
 The makefile and QT project file assume a build for a 32-bit target for maximum compatibility, so you will need to edit _/opt/local/etc/macports/macports.conf_ to include the `macosx_deployment_target` and uncomment the `build_arch` setting:
 
 ```
@@ -37,11 +36,13 @@ build_arch                      i386
 > ```
 > Once any ports have been identified and cleaned out, go ahead and recompile the dependencies with the correct flags.
 
+### Install Dependencies
 ```
 sudo port install db48@+no_java openssl miniupnpc qrencode wget
 ```
+This may take a while, and, depending on how your system is set up, you may be prompted to install an update to Java (which, presumably is for one of the dependencies other than Berkeley-DB 4.8).
 
-
+### Install Boost
 **Also Important**: As of December 2012, the boost port does not obey `macosx_deployment_target`. Gavin Andresen of the Bitcoin development has created a [fixed version of the boost portfile](http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip). From the _README.txt_ (located inside the zip file that you'll download):
 
 ```
@@ -59,10 +60,14 @@ Once Boost is installed, you'll need to configure MacPorts to look in $HOME/macp
 file:///Users/... your login name .../macports
 ```
 
+### Install QT 4.8 framework libraries for OS X
 
-Install the QT 4.8 framework libraries for OS X:
+Problem 3: macdeployqt created an App bundle that crashed on startup.
 
-    port install qt4-mac +framework
+Solution 3: When you 'port install qt4-mac', it installs a shared-library version of Qt. macdeployqt seems to work with a shared-library version of Qt... but it really doesn't. It wants the 'Framework' version. So the solution: 'port deactivate qt4-mac' then 'port install qt4-mac +framework'.
+```
+port install qt4-mac +framework
+```
 
 # Building ppcoind
 
