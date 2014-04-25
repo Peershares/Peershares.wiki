@@ -13,3 +13,8 @@ This covers the creation of the custom genesis block, creating the new block cha
 
 #### Services
 1. [[API Calls List]]
+
+#### How Peershares Work
+1. [[Interaction Between the Peershares and Peercoin Networks]]
+1. [[Peershares Dividends]]
+1. [[Peershares Frequently Asked Questions]]
