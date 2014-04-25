@@ -238,15 +238,14 @@ Flag for static build:
 CONFIG += static
 ```
 
-**Note** that if you skipped peersharesd compilation or if you have cleaned up your source folder you will need to compile libleveldb.a and libmemenv.a libraries before proceeding. Skip this step if you did compile peersharesd.exe. 
+### 4.5 Compile peershares-qt.exe
 
-From MinGW shell:
-```
-cd /C/Peershares-master/src/leveldb
-TARGET_OS=NATIVE_WINDOWS make libleveldb.a libmemenv.a
-``` 
-
-### 4.5 Compile peershares-qt.exe 
+>Note that if you skipped peersharesd compilation or if you have cleaned up your source folder you will need to compile libleveldb.a and libmemenv.a libraries before proceeding. Skip this step if you did compile peersharesd.exe. 
+>From MinGW shell:
+>```
+>cd /C/Peershares-master/src/leveldb
+>TARGET_OS=NATIVE_WINDOWS make libleveldb.a libmemenv.a
+>``` 
 
 From a Windows command prompt configure and make:
 ```
