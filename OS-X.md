@@ -28,9 +28,31 @@ Install the MacPorts package manager, if you haven't already.
 
 ### Install Dependencies
 ```
-sudo port install db48 openssl miniupnpc qrencode boost
+sudo port install db48 openssl miniupnpc qrencode
 ```
-This may take a while, and, depending on how your system is set up, you may be prompted to install an update to Java (which, presumably is for one of the dependencies other than Berkeley-DB 4.8).
+
+**Important**: The current version of Boost (1.55 at time of writing) has proven troublesome (compilation errors due to changes that conflict with OS X's native compiler). To correct this, you will need to install 1.47.0 from MacPorts' SVN (svn co --revision 85591 http://svn.macports.org/repository/macports/trunk/dports/devel/boost). Ref: [Installing an older port](https://trac.macports.org/wiki/howto/InstallingOlderPort)
+
+(NOTE: I'M RUNNING INTO AN INSTALLATION ERROR, AN UPDATE TO THESE INSTRUCTIONS IS COMING SOON -- You can install boost 1.55 if you want to just build the daemon, but you will run into problems building the QT client)
+
+Install Subversion. This step is optional for Mac OS X 10.5 Leopard and later, which already include a Subversion client, but you may want to install it from MacPorts anyway because its version is likely newer than the one included with your operating system:
+
+```
+sudo port install subversion
+```
+
+Check out the port with Subversion:
+
+```
+svn co --revision 85591 http://svn.macports.org/repository/macports/trunk/dports/devel/boost
+```
+
+This will create a boost directory in your current location, and populates that with everything the port needs to build. Set your context on this directory, and then install, making sure to not use a port name (if you include "boost" in the `port install` command, it will pick up the reference version (1.55), rather than the one you just downloaded:
+
+```
+cd boost
+sudo port install
+```
 
 ### Install QT 4.8 framework libraries for OS X
 
@@ -56,4 +78,5 @@ After this step, you should find PPcoin-Qt.dmg in your working directory.
 References:
 
 http://gavintech.blogspot.com/2011/11/deploying-bitcoin-qt-on-osx.html
+
 https://github.com/bitcoin/bitcoin/blob/master/doc/build-osx.md
