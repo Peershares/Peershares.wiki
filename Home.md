@@ -1,6 +1,6 @@
 ## Getting Started With Peershares
 
-#### Peershares Binaries
+#### Peershares Binaries (Pre-compiled)
 ALPHA BUILDS
 
 1. [Linux (32 & 64-bit)](http://peershares.net/builds/linux/peershares-alpha-linux.tar.gz)
