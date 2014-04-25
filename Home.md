@@ -1,6 +1,12 @@
 ## Getting Started With Peershares
 
-### Development Environment Configurations
+#### Peershares Binaries
+ALPHA BUILDS
+1. [Linux (32 & 64-bit)](http://peershares.net/builds/linux/peershares-alpha-linux.tar.gz)
+1. [Windows (32 & 64-bit)](http://peershares.net/builds/windows/Peershares.zip)
+1. OS X (_in development_)
+
+#### Compiling Peershares from Source
 1. [[Linux]]
 1. [[OS X]]
 1. [[Windows]]
