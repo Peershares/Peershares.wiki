@@ -5,7 +5,8 @@ I strongly suggest setting up a clean Windows 7 virtual machine via Virtualbox o
 
 ### 1.1 Install MinGW (MSYS) shell
 
-http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download
+http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe
+
 From MinGW installation manager -> All packages -> MSYS -> mark the following for installation:
 
 *msys-base-bin*
