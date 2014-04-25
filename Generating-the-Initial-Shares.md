@@ -60,3 +60,4 @@ Run:
 $ ./peersharesd getinfo
 ```
 
+If everything is working correctly, you will start seeing the "blocks" field increase. Run the same command again to refresh.
