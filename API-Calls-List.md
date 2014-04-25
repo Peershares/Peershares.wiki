@@ -448,6 +448,8 @@ $ ./peersharesd sendalert <message> <privatekey> <minver> <maxver> <priority> <i
 $ ./peersharesd sendfrom <fromaccount> <toppcoinaddress> <amount> [minconf=1] [comment] [comment-to]
 ```
 
+<amount> is a real and is rounded to 4 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful.
+
 **sendmany**
 ```
 $ ./peersharesd sendmany <fromaccount> {address:amount,...} [minconf=1] [comment]
@@ -457,6 +459,8 @@ $ ./peersharesd sendmany <fromaccount> {address:amount,...} [minconf=1] [comment
 ```
 $ ./peersharesd sendtoaddress <ppcoinaddress> <amount> [comment] [comment-to]
 ```
+
+<amount> is a real and is rounded to 4 decimal places. Returns the transaction ID <txid> if successful. 
 
 **setaccount**
 ```
