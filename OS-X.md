@@ -15,28 +15,16 @@ In testing, OS X 10.9.x "Mavericks," could be used to build the daemon, but prob
 
 ## MacPorts 
 
-Install the MacPorts package manager, if you haven't already. If you have, you may need to update the installed libraries to match the required compilation flags. All dependencies should be compiled with these flags:
-
-```
--mmacosx-version-min=10.6 -arch x86_64 -isysroot $(xcode-select --print-path)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
-```
+Install the MacPorts package manager, if you haven't already.
 
 ### Configure MacPorts to compile dependencies with the correct flags
-The makefile and QT project file assume a build for a 32-bit target for maximum compatibility, so you will need to edit _/opt/local/etc/macports/macports.conf_ to include the `macosx_deployment_target` flag:
 
-```
-# Building for lowest-common denominator OSX 10.6, 64-bit
-macosx_deployment_target 10.6
-```
-
-
-> **Note**: If you had already installed dependencies, prior to updating the build flags, you'll need to clear out your current installed ports and then compile them. Following this step will clear out ALL existing MacPorts ports, so use with caution. You may be better suited individually targeting the dependencies used to build Peershares, if you have specific environmental settings for other development work.
+> **Note (potential optional, confirming)**: If you had already installed dependencies, prior to updating the build flags, you'll need to clear out your current installed ports and then compile them. Following this step will clear out ALL existing MacPorts ports, so use with caution. You may be better suited individually targeting the dependencies used to build Peershares, if you have specific environmental settings for other development work.
 > ```
 > port list installed | cut -f 1 -d' ' | uniq > /tmp/portsinstalled
 > sudo port uninstall installed
 > sudo port install $(cat /tmp/portsinstalled)
 > ```
-> Once any ports have been identified and cleaned out, go ahead and recompile the dependencies with the correct flags.
 
 ### Install Dependencies
 ```
