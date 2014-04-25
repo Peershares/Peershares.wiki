@@ -40,7 +40,7 @@ macosx_deployment_target 10.6
 
 ### Install Dependencies
 ```
-sudo port install db48@+no_java openssl miniupnpc qrencode boost
+sudo port install db48 openssl miniupnpc qrencode boost
 ```
 This may take a while, and, depending on how your system is set up, you may be prompted to install an update to Java (which, presumably is for one of the dependencies other than Berkeley-DB 4.8).
 
