@@ -3,7 +3,7 @@
 ## 1. Prepare your build system
 I strongly suggest setting up a clean Windows 7 virtual machine via Virtualbox or similar, with 7zip and Notepad++ installed.
 
-### 1.1 Install MinGW (MSYS) shell:
+### 1.1 Install MinGW (MSYS) shell
 
 http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download
 From MinGW installation manager -> All packages -> MSYS -> mark the following for installation:
@@ -14,11 +14,11 @@ From MinGW installation manager -> All packages -> MSYS -> mark the following fo
 
 Make sure no MinGW packages are checked for installation or present from a previous install. Only the above MSYS package should be installed. Also make sure that *msys-gcc* and *msys-w32api* packages are not installed.
 
-### 1.2 Install Perl:
+### 1.2 Install Perl
 
 http://downloads.activestate.com/ActivePerl/releases/5.18.2.1802/ActivePerl-5.18.2.1802-MSWin32-x86-64int-298023.msi - use defaults
 
-### 1.3 Install Python:
+### 1.3 Install Python
 
 http://www.python.org/ftp/python/3.3.3/python-3.3.3.amd64.msi - use defaults
 
@@ -33,7 +33,7 @@ Ensure that mingw-builds, MSYS, Perl and Python bin folders are set in your PATH
 C:\MinGW\msys\1.0\bin;C:\mingw32\bin;C:\Python33;C:\Perl\site\bin;C:\Perl\bin;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\
 ```
 
-### 1.6 Additional checks:
+### 1.6 Additional checks
 
 C:\MinGW\bin should contain nothing but mingw-get.exe.
 Your gcc -v output should be:
@@ -50,7 +50,7 @@ gcc version 4.8.2 (i686-posix-dwarf-rev3, Built by MinGW-W64 project)
 
 ## 2. Download, unpack and build required dependencies
 
-### 2.1 OpenSSL: 
+### 2.1 OpenSSL 
 
 http://www.openssl.org/source/openssl-1.0.1g.tar.gz
 
