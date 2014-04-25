@@ -1,4 +1,4 @@
-Tested and confirmed to work under OS X 10.8.5 "Mountain Lion". 
+**DRAFT -- TESTING HAS NOT BEEN COMPLETED ON THIS SECTION!**
 
 In testing, OS X 10.9.x "Mavericks," could be used to build the daemon, but problems were encountered while building the QT client.
 
@@ -18,22 +18,15 @@ In testing, OS X 10.9.x "Mavericks," could be used to build the daemon, but prob
 Install the MacPorts package manager, if you haven't already. If you have, you may need to update the installed libraries to match the required compilation flags. All dependencies should be compiled with these flags:
 
 ```
--mmacosx-version-min=10.6 -arch i386 -isysroot $(xcode-select --print-path)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
+-mmacosx-version-min=10.6 -arch x86_64 -isysroot $(xcode-select --print-path)/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
 ```
 
 ### Configure MacPorts to compile dependencies with the correct flags
-The makefile and QT project file assume a build for a 32-bit target for maximum compatibility, so you will need to edit _/opt/local/etc/macports/macports.conf_ to include the `macosx_deployment_target` and uncomment the `build_arch` setting:
+The makefile and QT project file assume a build for a 32-bit target for maximum compatibility, so you will need to edit _/opt/local/etc/macports/macports.conf_ to include the `macosx_deployment_target` flag:
 
 ```
-# Building for lowest-common denominator OSX 10.6, 32-bit
-# (see build_arch i386 later in this file)
+# Building for lowest-common denominator OSX 10.6, 64-bit
 macosx_deployment_target 10.6
-
-# CPU architecture to compile for. Defaults to i386 or ppc on Mac OS X 10.5
-# and earlier, depending on the CPU type detected at runtime. On Mac OS X 10.6
-# the default is x86_64 if the CPU supports it, i386 otherwise.
-# PEERSHARES: overrode to default to 32-bit i386 build
-build_arch                      i386
 ```
 
 
@@ -47,36 +40,13 @@ build_arch                      i386
 
 ### Install Dependencies
 ```
-sudo port install db48@+no_java openssl miniupnpc qrencode wget
+sudo port install db48@+no_java openssl miniupnpc qrencode boost
 ```
 This may take a while, and, depending on how your system is set up, you may be prompted to install an update to Java (which, presumably is for one of the dependencies other than Berkeley-DB 4.8).
 
-### Install Boost
-**Important**: As of December 2012, the boost port does not obey `macosx_deployment_target`. Gavin Andresen of the Bitcoin development has created a [fixed version of the boost portfile](http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip). From the _README.txt_ (located inside the zip file that you'll download):
-
-```
-mkdir -p $HOME/macports/devel
-cd $HOME/macports/devel
-wget http://gavinandresen-bitcoin.s3.amazonaws.com/boost_macports_fix.zip
-unzip boost_macports_fix.zip
-
-cd boost
-sudo port install
-```
-Once Boost is installed, you'll need to configure MacPorts to look in $HOME/macports, so edit _/opt/local/etc/macports/sources.conf_ and add:
-
-```
-file:///Users/... your login name .../macports
-```
-
 ### Install QT 4.8 framework libraries for OS X
 
-Problem 3: macdeployqt created an App bundle that crashed on startup.
-
-Solution 3: When you 'port install qt4-mac', it installs a shared-library version of Qt. macdeployqt seems to work with a shared-library version of Qt... but it really doesn't. It wants the 'Framework' version. So the solution: 'port deactivate qt4-mac' then 'port install qt4-mac +framework'.
-```
-port install qt4-mac +framework
-```
+TBA - Link to download and then installation instructions
 
 # Building ppcoind
 
