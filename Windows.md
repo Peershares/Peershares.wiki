@@ -1,9 +1,10 @@
-###Building headless Peershares and Peershares Qt on Windows
+#Building headless Peershares and Peershares Qt on Windows
 
-**1. Prepare your build system.**
+## 1. Prepare your build system
 I strongly suggest setting up a clean Windows 7 virtual machine via Virtualbox or similar, with 7zip and Notepad++ installed.
 
-**1.1 Install MinGW (MSYS) shell:**
+### 1.1 Install MinGW (MSYS) shell:
+
 http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download
 From MinGW installation manager -> All packages -> MSYS -> mark the following for installation:
 
@@ -13,22 +14,27 @@ From MinGW installation manager -> All packages -> MSYS -> mark the following fo
 
 Make sure no MinGW packages are checked for installation or present from a previous install. Only the above MSYS package should be installed. Also make sure that *msys-gcc* and *msys-w32api* packages are not installed.
 
-**1.2 Install Perl:**
+### 1.2 Install Perl:
+
 http://downloads.activestate.com/ActivePerl/releases/5.18.2.1802/ActivePerl-5.18.2.1802-MSWin32-x86-64int-298023.msi - use defaults
 
-**1.3 Install Python:**
+### 1.3 Install Python:
+
 http://www.python.org/ftp/python/3.3.3/python-3.3.3.amd64.msi - use defaults
 
-**1.4 Install a toolchain from MinGW-builds project:**
+### 1.4 Install a toolchain from MinGW-builds project:
 Download and unpack *i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z* to C:\
 http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z/download
 
-**1.5** Ensure that mingw-builds, MSYS, Perl and Python bin folders are set in your PATH environment variable. On Windows 7, your path should look something like:
+### 1.5 Set system PATH environment variable
+
+Ensure that mingw-builds, MSYS, Perl and Python bin folders are set in your PATH environment variable. On Windows 7, your path should look something like:
 ```
 C:\MinGW\msys\1.0\bin;C:\mingw32\bin;C:\Python33;C:\Perl\site\bin;C:\Perl\bin;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\
 ```
 
-**1.6 Additional checks:**
+### 1.6 Additional checks:
+
 C:\MinGW\bin should contain nothing but mingw-get.exe.
 Your gcc -v output should be:
 ```
@@ -42,9 +48,12 @@ Thread model: posix
 gcc version 4.8.2 (i686-posix-dwarf-rev3, Built by MinGW-W64 project)
 ```
 
-**2. Download, unpack and build required dependencies.**
+## 2. Download, unpack and build required dependencies
 
-**2.1 OpenSSL:** http://www.openssl.org/source/openssl-1.0.1g.tar.gz
+### 2.1 OpenSSL: 
+
+http://www.openssl.org/source/openssl-1.0.1g.tar.gz
+
 From an MinGW shell (C:\MinGW\msys\1.0\msys.bat), unpack the source archive to C:\, rename the folder, then configure and make:
 
 ```
@@ -56,7 +65,10 @@ Configure mingw
 make
 ```
 
-**2.2 Berkeley DB:** http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+### 2.2 Berkeley DB
+
+http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+
 We'll use version 4.8 to preserve binary wallet compatibility.
 From a MinGW shell unpack the source archive, configure and make:
 
@@ -69,7 +81,10 @@ cd /c/db-4.8.30.NC-mgw/build_unix
 make
 ```
 
-**2.3 Boost:** http://sourceforge.net/projects/boost/files/boost/1.55.0/
+### 2.3 Boost
+
+http://sourceforge.net/projects/boost/files/boost/1.55.0/
+
 Download either the zip or the 7z archive, unpack Boost to C:\, rename, then bootstrap and compile from a Windows command prompt:
 
 ```
@@ -83,8 +98,9 @@ b2 --build-type=complete --with-chrono --with-filesystem --with-program_options 
 This will compile the required Boost libraries and put them into the stage folder (C:\boost_1_55_0\stage).
 Note: make sure you don't use tarballs, as unix EOL markers can break batch files.
 
-**2.4 Miniupnpc:** Download http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.9.tar.gz
-unpack to C:\, then from a Windows command prompt:
+### 2.4 Miniupnpc
+
+Download http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.9.tar.gz and unpack to C:\, then from a Windows command prompt:
 
 ```
 cd C:\
@@ -95,7 +111,8 @@ mkdir C:\miniupnpc-1.9-mgw\miniupnpc
 copy C:\miniupnpc-1.9-mgw\*.h C:\miniupnpc-1.9-mgw\miniupnpc
 ```
 
-**2.5 qrencode:**
+### 2.5 Qrencode
+
 Download http://prdownloads.sourceforge.net/libpng/libpng-1.6.9.tar.gz then, from a MinGW shell, unpack, configure and make:
 
 ```
@@ -122,7 +139,9 @@ configure --enable-static --disable-shared
 make
 ```
 
-**3. Compile peersharesd:** Download the Peershares master at https://github.com/Peershares/Peershares/archive/master.zip and unzip to C:\
+## 3. Compile peersharesd
+ 
+Download the Peershares master at https://github.com/Peershares/Peershares/archive/master.zip and unzip to C:\
 
 With a text editor, edit INCLUDEPATHS, LIBPATHS, and LIBS in your C:\Peershares-master\src\makefile.mingw according to your dependency versions and locations:
 
@@ -170,9 +189,11 @@ make -f makefile.mingw
 strip peersharesd.exe
 ```
 
-**4. Compile peershares-qt.exe with Qt 4.8:**
+## 4. Compile peershares-qt.exe with Qt 4.8
 
-**4.1 Download and unpack Qt 4.8:** http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-everywhere-opensource-src-4.8.5.zip
+### 4.1 Download and unpack Qt 4.8
+
+http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-everywhere-opensource-src-4.8.5.zip
 
 Assuming qt sources are unpacked to C:\Qt\4.8.5, from a Windows command prompt:
 
@@ -181,10 +202,11 @@ cd C:\Qt\4.8.5
 configure -release -opensource -confirm-license -static -no-sql-sqlite -no-qt3support -no-opengl -qt-zlib -no-gif -qt-libpng -qt-libmng -no-libtiff -qt-libjpeg -no-dsp -no-vcproj -no-openssl -no-dbus -no-phonon -no-phonon-backend -no-multimedia -no-audio-backend -no-webkit -no-script -no-scripttools -no-declarative -no-declarative-debug -no-style-plastique -no-style-cleanlooks -no-style-motif -no-style-cde -nomake demos -nomake examples
 mingw32-make
 ```
+Now add **"C:\Qt\4.8.5\bin;"** to your system Path.
 
-**4.2** Add "C:\Qt\4.8.5\bin;" to your system Path.
+### 4.3 Edit C:\Peershares-master\peershares-qt.pro 
 
-**4.3** Edit C:\Peershares-master\peershares-qt.pro with your favorite text editor and add dependency library locations:
+With your favorite text editor, add dependency library locations:
 
 ```
 # Dependency library locations can be customized with:
@@ -204,12 +226,12 @@ QRENCODE_INCLUDE_PATH=C:/qrencode-3.4.3-mgw
 QRENCODE_LIB_PATH=C:/qrencode-3.4.3-mgw/.libs
 ```
 
-flag for static build:
+Flag for static build:
 ```
 CONFIG += static
 ```
 
-**4.4** Note that if you skipped peersharesd compilation or if you have cleaned up your source folder you will need to compile libleveldb.a and libmemenv.a libraries before proceeding. Skip this step if you did compile peersharesd.exe. 
+**Note** that if you skipped peersharesd compilation or if you have cleaned up your source folder you will need to compile libleveldb.a and libmemenv.a libraries before proceeding. Skip this step if you did compile peersharesd.exe. 
 
 From MinGW shell:
 ```
@@ -217,7 +239,9 @@ cd /C/Peershares-master/src/leveldb
 TARGET_OS=NATIVE_WINDOWS make libleveldb.a libmemenv.a
 ``` 
 
-**4.5 Compile peershares-qt.exe** From a Windows command prompt configure and make:
+### 4.5 Compile peershares-qt.exe 
+
+From a Windows command prompt configure and make:
 ```
 cd C:\Peershares-master\
 qmake "USE_UPNP=-" peershares-qt.pro
