@@ -17,15 +17,21 @@ Make sure no MinGW packages are checked for installation or present from a previ
 
 ### 1.2 Install Perl
 
-http://downloads.activestate.com/ActivePerl/releases/5.18.2.1802/ActivePerl-5.18.2.1802-MSWin32-x86-64int-298023.msi - use defaults
+http://downloads.activestate.com/ActivePerl/releases/5.18.2.1802/ActivePerl-5.18.2.1802-MSWin32-x86-64int-298023.msi
+
+Install with defaults.
 
 ### 1.3 Install Python
 
-http://www.python.org/ftp/python/3.3.3/python-3.3.3.amd64.msi - use defaults
+http://www.python.org/ftp/python/3.3.3/python-3.3.3.amd64.msi
+
+Install with defaults.
 
 ### 1.4 Install a toolchain from MinGW-builds project:
+
 Download and unpack *i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z* to C:\
-http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z/download
+
+http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z
 
 ### 1.5 Set system PATH environment variable
 
