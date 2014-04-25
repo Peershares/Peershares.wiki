@@ -1,20 +1,19 @@
-### Peershares Development
+## Getting Started With Peershares
 
-#### Development Environment Configurations
+### Development Environment Configurations
 1. [[Linux]]
 1. [[OS X]]
 1. [[Windows]]
 
-#### Creating a new, unique Peershares installation
-
-This covers the creation of the custom genesis block, creating the new block chain, and setting up multiple network nodes to mine the initial IPO shares (PoW - 400 blocks @ 2,500 shares/block).
-
+### Launching A New Peershares Offering
 1. [[Genesis Block (Starting a New Blockchain Instance)]]
+1. [[Generating the Initial Shares]]
+1. [[Securing A Peershares Network]]
 
-#### Services
-1. [[API Calls List]]
-
-#### How Peershares Work
+## How Peershares Work
 1. [[Interaction Between the Peershares and Peercoin Networks]]
 1. [[Peershares Dividends]]
 1. [[Peershares Frequently Asked Questions]]
+
+### Services
+1. [[API Calls List]]
