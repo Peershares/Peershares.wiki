@@ -1,1 +1,39 @@
 Draft
+
+Resources: 
+https://github.com/tpoechtrager/osxcross
+
+## Configure a Virtual Machine
+1. Download and install VirtualBox
+1. Download Ubuntu 14.02 image
+1. Configure a new virtual machine
+1. Set up a network shared drive
+1. Install Ubuntu
+1. From Terminal, `sudo apt-get update`
+1. `sudo apt-get install git`
+1. Confirm network drive, `sudo adduser USERNAME vboxsf`
+1. Restart
+1. Devices: Computer > Media > sf_SHAREDFOLDER
+
+## Clone the OSXCross repo into the shared drive
+
+https://github.com/tpoechtrager/osxcross
+
+`git clone https://github.com/tpoechtrager/osxcross`
+
+## Load Linux-side dependencies
+
+```
+cd /media/sf_SHAREDFOLDER/osxcross/tools
+sudo ./get_dependencies.sh
+```
+
+## Download the Apple Xcode SDK
+
+1. Boot into OS X
+1. [Download Xcode (used 5.1)]
+1. [Mount Xcode.dmg (Open With -> DiskImageMounter)]
+1. Run: ./tools/gen_sdk_package.sh (from the OSXCross package)
+1. Copy the packaged SDK (*.tar.* or *.pkg) on a USB Stick
+1. Reboot back into Linux
+1. Copy or move the SDK into the tarball/ directory of OSXCross
