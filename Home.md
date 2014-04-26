@@ -20,7 +20,7 @@ ALPHA BUILDS
 ## How Peershares Work
 1. [[Interaction Between the Peershares and Peercoin Networks]]
 1. [[Peershares Dividends]]
-1. Peershares Frequently Asked Questions - coming soon
+1. Peershares Frequently Asked Questions (coming soon)
 
 ### Services
 1. [[API Calls List]]
