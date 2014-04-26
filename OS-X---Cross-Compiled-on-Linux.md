@@ -33,7 +33,11 @@ sudo ./get_dependencies.sh
 1. Boot into OS X
 1. [Download Xcode (used 5.1)]
 1. [Mount Xcode.dmg (Open With -> DiskImageMounter)]
-1. Run: ./tools/gen_sdk_package.sh (from the OSXCross package)
+1. Run: ./tools/gen_sdk_package.sh (from the OSXCross package). This script will generate a packaged SDK for each version of OS X that is contained in the Xcode disk image. You only need to move the one you need in the next step (todo: need to specify if it's going to be 10.8 or 10.9)
 1. Copy the packaged SDK (*.tar.* or *.pkg) on a USB Stick
 1. Reboot back into Linux
 1. Copy or move the SDK into the tarball/ directory of OSXCross
+
+## Build the toolchain
+
+1. From /media/sf_SHAREDFOLDER/osxcross, run `./build.sh` (It will search 'tarballs' for your SDK and then build in its own directory)
