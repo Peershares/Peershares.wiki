@@ -40,7 +40,7 @@ sudo ./get_dependencies.sh
 
 ## Build the toolchain
 
-(FIRST TEST PASS: OSX10.9SDK with min version 10.6)
+(FIRST TEST PASS: OSX10.9SDK with min version 10.7)
 
 1. From /media/sf_SHAREDFOLDER/osxcross, run `OSX_VERSION_MIN=10.7 ./build.sh` (It will search 'tarballs' for your SDK and then build in its own directory)
 
