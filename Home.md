@@ -5,7 +5,7 @@ ALPHA BUILDS
 
 1. [Linux (32 & 64-bit)](http://peershares.net/builds/linux/peershares-alpha-linux.tar.gz)
 1. [Windows (32 & 64-bit)](http://peershares.net/builds/windows/Peershares.zip)
-1. OS X (_in development_)
+1. OS X (coming soon)
 
 #### Compiling Peershares from Source
 1. [[Linux]]
@@ -20,7 +20,7 @@ ALPHA BUILDS
 ## How Peershares Work
 1. [[Interaction Between the Peershares and Peercoin Networks]]
 1. [[Peershares Dividends]]
-1. [[Peershares Frequently Asked Questions]]
+1. Peershares Frequently Asked Questions - coming soon
 
 ### Services
 1. [[API Calls List]]
