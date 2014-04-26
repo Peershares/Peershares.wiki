@@ -61,3 +61,4 @@ $ ./peersharesd getinfo
 ```
 
 If everything is working correctly, you will start seeing the "blocks" field increase. Run the same command again to refresh.
+> Pro tip: Use *'watch -n 30 ./peersharesd getinfo'* to automatically refresh the status every 30 seconds.
