@@ -42,5 +42,9 @@ sudo ./get_dependencies.sh
 
 (FIRST TEST PASS: OSX10.9SDK with min version 10.6)
 
-1. Set the environment variable for the right minimum version of OS X with `export MACOSX_DEPLOYMENT_TARGET=10.6`
-1. From /media/sf_SHAREDFOLDER/osxcross, run `./build.sh` (It will search 'tarballs' for your SDK and then build in its own directory)
+1. From /media/sf_SHAREDFOLDER/osxcross, run `OSX_VERSION_MIN=10.7 ./build.sh` (It will search 'tarballs' for your SDK and then build in its own directory)
+
+## Building GCC
+
+1. `sudo apt-get install libmpc-dev libmpfr-dev libgmp-dev`
+1. `./build_gcc.sh`
