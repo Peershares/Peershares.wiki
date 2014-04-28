@@ -70,9 +70,10 @@ sudo port install
 > 1. Ensure the Boost headers are available from /usr/local/include/boost. If they aren't, link them from the boost_1_55_0 directory with `ln -s boost /usr/local/include/boost`
 
 1. TESTING Boost from Homebrew -- seems to be working, at least for building the daemon
+
 > 1. brew install boost boost-build
 
-TODO: TEST
+TODO: Test Qt compilation
 
 
 ### Install QT 4.8 framework libraries for OS X
