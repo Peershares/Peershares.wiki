@@ -9,8 +9,8 @@ In testing, OS X 10.9.x "Mavericks," could be used to build the daemon, but prob
 1. Install the Mac OS X 10.6 Core Library
 
 # Environment Setup
-1. [with MacPorts](#MacPorts)
-1. [with Homebrew](#Homebrew)
+1. [with MacPorts](##MacPorts)
+1. [with Homebrew](##Homebrew)
 1. Manually
 
 ## MacPorts 
