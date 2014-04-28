@@ -68,7 +68,6 @@ sudo port install
 > 1. Finally, to finish this step, build the Boost libs with a set of special flags (as they say on the Dogecoin boards, "[Because...REASONS!](https://github.com/dogecoin/dogecoin/blob/master-1.6/doc/build-osx.md)"). `./b2 --toolset=clang cxxflags="-stdlib=libstdc++" linkflags="-stdlib=libstdc++"   variant=release link=static threading=multi runtime-link=static --build-dir=build   --build-type=minimal stage --with-program_options --with-system --with-filesystem   --with-chrono --with-thread`
 > 1. From the boost_1_55_0 directory, link the static libraries to /usr/local/lib with `ln -s libs /usr/local/lib`
 > 1. Ensure the Boost headers are available from /usr/local/include/boost. If they aren't, link them from the boost_1_55_0 directory with `ln -s boost /usr/local/include/boost`
-
 1. TESTING Boost from Homebrew -- seems to be working, at least for building the daemon
 > 1. brew install boost boost-build
 
