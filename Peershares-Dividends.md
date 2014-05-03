@@ -2,7 +2,7 @@ _**Work in progress - information here is still being added/changed**_
 
 # Working with dividends in Peershares
 
-To work with dividends in peershares, click on the "Shares" drop down menu in the top left. Find the "Distribute dividends" mention options and click it.
+To work with dividends in peershares, click on the "Shares" drop down menu in the top left. Find the "Distribute dividends" options and click it.
 
 ![View of how to access peershares dividends window](http://i.imgur.com/ix639oz.png)
 
