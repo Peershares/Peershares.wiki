@@ -1,5 +1,9 @@
 _**Work in progress - information here is still being added/changed**_
 
+# Peershares Dividends 
+
+Peershares provides functionality to automate distribution of dividends to owners of Peershares. When a new Peershares blockchain is generated dividends can only be paid out to shares which originated from that blockchain. The blockchain serves as a public ledger to record which Peershares addresses own shares. A listing of the share distribution can be viewed from the client. Dividends are paid out in the form of Peercoins to each shareholder based on the number of shares they own. The client does not send out dividends itself. It must be used with a Peercoin or Peerunity wallet, with both running at the same time. Peershares will automate sending dividends through the coin wallet using RPC commands.
+
 # Working with dividends in Peershares
 
 To work with dividends in peershares, click on the "Shares" drop down menu in the top left. Find the "Distribute dividends" options and click it.
