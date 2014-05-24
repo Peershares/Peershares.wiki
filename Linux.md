@@ -5,7 +5,7 @@ Compilation and Usage Notes - Updated Feb. 25, 2014
 
 ```
 $ sudo apt-get update
-$ sudo apt-get install git build-essential g++ libssl-dev libdb-dev libdb++-dev libboost-all-dev libqrencode-dev qt4-qmake libqt4-dev
+$ sudo apt-get install git build-essential g++ libssl-dev libdb-dev libdb4.8++-dev libboost-all-dev libqrencode-dev qt4-qmake libqt4-dev
 ```
 
 ### Download and Install Mini-UPnPC
