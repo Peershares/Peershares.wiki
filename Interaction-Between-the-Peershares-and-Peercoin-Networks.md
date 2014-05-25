@@ -2,7 +2,7 @@ Work in progress - information here is still being added/changed
 
 # Peershares Network
 
-When an entity decides to use Peershares for distribution of shares they will need to create their own blockchain. This is essentially starting their own Peershares network that will operate independently of other Peershares blockhains/networks. Peershares only needs it's own network to manage the sending and receiving of shares Though it cannot send dividends through the Peershares network. 
+When someone decides to use Peershares they will need to create their own blockchain. This stars their own Peershares network that will operate independently of other Peershares blockhains/networks. The network operates similar to the way a Proof-of-Stake coin network operates, like Peercoin. It is a decentralized ledger for manaing the ownerrship of shares between peers. Though it cannot send dividends through the Peershares network. It uses the Peercoin or Peerunity client to help it send dividends out through the Peercoin network. 
 
 # Peershares and Peercoins network
 
