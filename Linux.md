@@ -1,5 +1,4 @@
-## Peershares Daemon
-Compilation and Usage Notes - Updated Feb. 25, 2014
+## Peershares Daemon and QT Client
 
 ### Retrieve Dependency Packages
 
