@@ -1,11 +1,8 @@
 ## Getting Started With Peershares
 
 #### Peershares Binaries (Pre-compiled)
-ALPHA BUILDS
 
-1. [Linux (32 & 64-bit)](http://peershares.net/builds/linux/peershares-alpha-linux.tar.gz)
-1. [Windows (32 & 64-bit)](http://peershares.net/builds/windows/Peershares.zip)
-1. OS X (coming soon)
+Visit the [release page] (https://github.com/Peershares/Peershares/releases) for the lastest OS X, Linux, and Windows builds.
 
 #### Compiling Peershares from Source
 1. [[Linux]]
