@@ -50,6 +50,7 @@ $ git clone https://github.com/Peershares/Peershares.git
 ```
 $ cd ~/Peershares/src
 $ make -f makefile.unix BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
+
 # daemon will be compiled, and can be started from the command line
 ```
 
@@ -59,8 +60,9 @@ $ make -f makefile.unix BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB
 
 ```
 $ cd ~/Peershares
-$ qmake
-$ make BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
+$ qmake BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
+$ make 
+
 #qt wallet will be compiled, and can be run by double clicking peershares executable
 ```
 
