@@ -28,5 +28,6 @@ ALPHA BUILDS
 ### Peershares Resources
 1. [Peershares.net](http://www.peershares.net)
 1. [Peershares Forum](http://www.peercointalk.org/index.php?board=61.0) on PeercoinTalk.org
+1. [Reddit.com/r/peershares](http://www.reddit.com/r/peershares)
 1. [Open Issues / Submit a New Issue, Enhancement Request, or Question](https://github.com/Peershares/Peershares/issues?page=1&state=open)
 1. [Pulse](https://github.com/Peershares/Peershares/pulse)
