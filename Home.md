@@ -1,6 +1,6 @@
 ## Getting Started With Peershares
 
-#### Peershares Binaries (Pre-compiled)
+#### Peershares Releases (Pre-compiled)
 
 Visit the [release page] (https://github.com/Peershares/Peershares/releases) for the lastest OS X, Linux, and Windows builds.
 
