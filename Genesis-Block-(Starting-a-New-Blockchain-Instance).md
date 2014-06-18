@@ -124,7 +124,7 @@ Save and exit kernel.cpp
 
 ### Recompile the daemon
 ```
-$ make -f makefile.unix
+$ make -f makefile.unix BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
 ```
 
 ### Remove and recreate working folder 
