@@ -10,10 +10,11 @@ Visit the [release page] (https://github.com/Peershares/Peershares/releases) for
 1. [[Windows]]
 
 ### Launching A New Peershares Offering
+1. [[Offering Customization]]
 1. [[Genesis Block (Starting a New Blockchain Instance)]]
 1. [[Generating the Initial Shares]]
 1. [[Securing A Peershares Network]]
-1. [[Offering Customization]]
+
 
 ## How Peershares Work
 1. [[Interaction Between the Peershares and Peercoin Networks]]
