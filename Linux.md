@@ -28,8 +28,8 @@ $ sudo ln -s /usr/local/BerkeleyDB.4.8/lib/libdb_cxx-4.8.so /usr/lib/libdb_cxx-4
 ```
 $ mkdir miniupnpc
 $ cd miniupnpc
-$ wget "http://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-1.9.tar.gz"
-$ tar -zxvf download.php?file=miniupnpc-1.9.tar.gz
+$ wget "http://miniupnp.tuxfamily.org/files/miniupnpc-1.9.tar.gz"
+$ tar -zxvf miniupnpc-1.9.tar.gz
 $ cd miniupnpc-1.9/
 $ sudo make install
 $ cd ~/
