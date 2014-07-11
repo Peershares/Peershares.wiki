@@ -432,6 +432,7 @@ Move from one account in your wallet to another
 ```
 $ ./peersharesd repairwallet
 ```
+Checks wallet against the transaction index, fixes spent states if necessary, and removes orphans.
 
 **reservebalance**
 ```
