@@ -1,0 +1,1 @@
+07 Aug 2018 Bitcoin ATMs come to USA
